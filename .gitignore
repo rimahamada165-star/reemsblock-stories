@@ -1,0 +1,12 @@
+node_modules/
+out/
+assets/fonts/
+assets/faces/
+assets/sfx/
+films/*/audio/
+kit.config.json
+__pycache__/
+*.pyc
+.DS_Store
+*.blend
+*.blend1

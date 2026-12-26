@@ -1,0 +1,21 @@
+{
+  "name": "block-story-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Narrated 3D story shorts with block characters, made entirely in code: Python scripts drive Blender (sets, characters, lighting, camera), the narration's word times drive every cut, and ffmpeg assembles the captioned video.",
+  "scripts": {
+    "doctor": "node tools/doctor.mjs",
+    "new": "node tools/new-film.mjs",
+    "sheet": "node tools/sheet.mjs",
+    "render": "node tools/render.mjs",
+    "finish": "node tools/finish.mjs",
+    "fonts": "node tools/fonts.mjs",
+    "faces": "node tools/faces.mjs",
+    "sounds": "node tools/sounds.mjs"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "5.3.0",
+    "@fontsource/archivo-black": "5.3.0",
+    "@fontsource/nunito": "5.3.0"
+  }
+}

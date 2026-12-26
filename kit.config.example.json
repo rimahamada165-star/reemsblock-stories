@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "setupDate": "YYYY-MM-DD",
+  "blender": null,
+  "defaults": {
+    "format": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "loudness": -14,
+    "truePeak": -1.5
+  },
+  "render": {
+    "processes": null,
+    "samples": 32
+  },
+  "captions": {
+    "font": "Nunito Black",
+    "size": 112,
+    "y": 1306
+  },
+  "voice": {
+    "source": "none",
+    "provider": "",
+    "tool": "",
+    "model": "",
+    "voice": "",
+    "speed": "auto",
+    "params": {},
+    "notes": "filled in after the first test line: which voice landed in range, and the speed factor used"
+  },
+  "music": {
+    "source": "code",
+    "provider": "",
+    "tool": "",
+    "model": "",
+    "params": {},
+    "notes": "code = the kit's own beds (tools/py/sounds.py). A music tool is only used when the user asks, after showing the cost"
+  }
+}
