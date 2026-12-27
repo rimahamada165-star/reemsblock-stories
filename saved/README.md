@@ -2,6 +2,7 @@
 
 | File | What it is |
 |---|---|
+| `Dont-Look-Up-animated-draft.mp4` | the animated video: characters moving, camera moves, voice, captions, music and effects (540×960, 30 fps draft) |
 | `Dont-Look-Up-animatic-draft.mp4` | the test video of Don't Look Up: stills timed to the narration, captions, music and effects |
 | `Dont-Look-Up-stills.jpg` | the contact sheet: one still of every shot (54) |
 | `Dont-Look-Up-narration.wav` | the narration (free Kokoro voice "Eric", shaped by the kit) |

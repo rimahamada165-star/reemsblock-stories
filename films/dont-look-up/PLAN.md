@@ -54,3 +54,4 @@ Kokoro am_eric (free, local), read at 0.72, sped x1.31: 250 wpm, 200 Hz, VOICE i
 ## Log
 - 2026-12-26: created from the starter; script v1 approved; sets, cast and shot list built (54 shots); first contact sheet
 - 2026-12-27: voice (Kokoro am_eric), word times, animatic with voice
+- 2026-12-27: animated draft render (540x960, 30 fps, 8 samples; CPU, rendered in batches after memory crashes; frames 944 and 1305 replaced by neighbours)
