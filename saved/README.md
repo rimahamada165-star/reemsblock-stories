@@ -8,6 +8,9 @@
 | `Dont-Look-Up-narration.wav` | the narration (free Kokoro voice "Eric", shaped by the kit) |
 | `hijabi-avatar-pfp.png` | the blocky hijabi avatar profile picture, 1080×1080 |
 | `kit.config.json` | the kit's settings (voice: Kokoro am_eric, read at 0.72) |
+| `The-Quiet-Hour-animated-draft.mp4` | The Quiet Hour, fully animated draft (540×960, 30 fps, 52 s, −14 LUFS) |
+| `The-Quiet-Hour-stills.jpg` | The Quiet Hour: all 54 stills in order |
+| `The-Quiet-Hour-narration.wav` | The Quiet Hour narration (free Kokoro voice "Eric", shaped by the kit) |
 
 The film's code is in `films/dont-look-up/` and the avatar's in `films/hijabi-avatar/`.
 
