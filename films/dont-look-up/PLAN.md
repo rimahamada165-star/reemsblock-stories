@@ -49,7 +49,8 @@ v1, approved word for word by the user on 2026-12-26. 217 words, 46 caption line
 | 43–45 | the hall → the mayor still gazing up → night: the mayor on his balcony, the fountain below him full of stars |
 
 ## Voice
-(not recorded yet: Higgsfield or the user's own recording)
+Kokoro am_eric (free, local), read at 0.72, sped x1.31: 250 wpm, 200 Hz, VOICE in range. words.json: 212/217 exact; "bellies" heard as "bellas" (check by ear).
 
 ## Log
 - 2026-12-26: created from the starter; script v1 approved; sets, cast and shot list built (54 shots); first contact sheet
+- 2026-12-27: voice (Kokoro am_eric), word times, animatic with voice

@@ -32,7 +32,7 @@ if (apple) {
 } else {
   const model = o.model || "large-v3-turbo";
   console.log(`transcribing with faster-whisper (${model})…`);
-  const r = spawnSync(UV(), ["run", "--quiet", "--no-project", "--with", "faster-whisper", "python", path.join(ROOT, "tools/py/fw_words.py"), F.vo, heardFile, "--model", model], { encoding: "utf8" });
+  const r = spawnSync(UV(), ["run", "--quiet", "--no-project", "--with", "faster-whisper", "--with", "av<17", "python", path.join(ROOT, "tools/py/fw_words.py"), F.vo, heardFile, "--model", model], { encoding: "utf8" });
   if (r.status !== 0 || !fs.existsSync(heardFile)) fail(`faster-whisper failed (exit ${r.status}):\n${(r.stderr || "").trim().split("\n").slice(-6).join("\n")}`);
 }
 py("tools/py/align.py", [F.dir, heardFile]);
