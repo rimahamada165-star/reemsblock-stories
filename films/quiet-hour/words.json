@@ -1,0 +1,1493 @@
+[
+{
+"word": "In",
+"line": 0,
+"take": 0,
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "this",
+"line": 0,
+"take": 0,
+"start": 0.14,
+"end": 0.3
+},
+{
+"word": "town,",
+"line": 0,
+"take": 0,
+"start": 0.3,
+"end": 0.62
+},
+{
+"word": "from",
+"line": 0,
+"take": 0,
+"start": 0.78,
+"end": 0.86
+},
+{
+"word": "three",
+"line": 0,
+"take": 0,
+"start": 0.86,
+"end": 1.04
+},
+{
+"word": "to",
+"line": 0,
+"take": 0,
+"start": 1.04,
+"end": 1.18
+},
+{
+"word": "four,",
+"line": 0,
+"take": 0,
+"start": 1.18,
+"end": 1.4
+},
+{
+"word": "nobody",
+"line": 0,
+"take": 0,
+"start": 1.5,
+"end": 1.82
+},
+{
+"word": "makes",
+"line": 0,
+"take": 0,
+"start": 1.82,
+"end": 2.12
+},
+{
+"word": "a",
+"line": 0,
+"take": 0,
+"start": 2.12,
+"end": 2.24
+},
+{
+"word": "sound.",
+"line": 0,
+"take": 0,
+"start": 2.24,
+"end": 2.5
+},
+{
+"word": "You",
+"line": 1,
+"take": 1,
+"start": 2.66,
+"end": 2.8
+},
+{
+"word": "see,",
+"line": 1,
+"take": 1,
+"start": 2.8,
+"end": 2.92
+},
+{
+"word": "the",
+"line": 1,
+"take": 1,
+"start": 2.92,
+"end": 3.06
+},
+{
+"word": "clock",
+"line": 1,
+"take": 1,
+"start": 3.06,
+"end": 3.32
+},
+{
+"word": "on",
+"line": 1,
+"take": 1,
+"start": 3.32,
+"end": 3.46
+},
+{
+"word": "the",
+"line": 1,
+"take": 1,
+"start": 3.46,
+"end": 3.54
+},
+{
+"word": "town",
+"line": 1,
+"take": 1,
+"start": 3.54,
+"end": 3.76
+},
+{
+"word": "hall",
+"line": 1,
+"take": 1,
+"start": 3.76,
+"end": 3.98
+},
+{
+"word": "listens.",
+"line": 1,
+"take": 1,
+"start": 3.98,
+"end": 4.34
+},
+{
+"word": "One",
+"line": 2,
+"take": 1,
+"start": 4.5,
+"end": 4.68
+},
+{
+"word": "peep,",
+"line": 2,
+"take": 1,
+"start": 4.68,
+"end": 4.96
+},
+{
+"word": "and",
+"line": 2,
+"take": 1,
+"start": 4.96,
+"end": 5.06
+},
+{
+"word": "your",
+"line": 2,
+"take": 1,
+"start": 5.06,
+"end": 5.16
+},
+{
+"word": "voice",
+"line": 2,
+"take": 1,
+"start": 5.16,
+"end": 5.42
+},
+{
+"word": "is",
+"line": 2,
+"take": 1,
+"start": 5.42,
+"end": 5.56
+},
+{
+"word": "gone",
+"line": 2,
+"take": 1,
+"start": 5.56,
+"end": 5.76
+},
+{
+"word": "for",
+"line": 2,
+"take": 1,
+"start": 5.76,
+"end": 5.96
+},
+{
+"word": "a",
+"line": 2,
+"take": 1,
+"start": 5.96,
+"end": 6.1
+},
+{
+"word": "week.",
+"line": 2,
+"take": 1,
+"start": 6.1,
+"end": 6.28
+},
+{
+"word": "My",
+"line": 3,
+"take": 2,
+"start": 6.42,
+"end": 6.58
+},
+{
+"word": "dad",
+"line": 3,
+"take": 2,
+"start": 6.58,
+"end": 6.84
+},
+{
+"word": "sneezed",
+"line": 3,
+"take": 2,
+"start": 6.84,
+"end": 7.3
+},
+{
+"word": "at",
+"line": 3,
+"take": 2,
+"start": 7.3,
+"end": 7.42
+},
+{
+"word": "three",
+"line": 3,
+"take": 2,
+"start": 7.42,
+"end": 7.66
+},
+{
+"word": "fifteen.",
+"line": 3,
+"take": 2,
+"start": 7.66,
+"end": 7.9
+},
+{
+"word": "He",
+"line": 4,
+"take": 2,
+"start": 8.04,
+"end": 8.14
+},
+{
+"word": "mimed",
+"line": 4,
+"take": 2,
+"start": 8.14,
+"end": 8.46
+},
+{
+"word": "until",
+"line": 4,
+"take": 2,
+"start": 8.46,
+"end": 8.66
+},
+{
+"word": "Tuesday.",
+"line": 4,
+"take": 2,
+"start": 8.66,
+"end": 9.04
+},
+{
+"word": "Now",
+"line": 5,
+"take": 2,
+"start": 9.28,
+"end": 9.4
+},
+{
+"word": "he",
+"line": 5,
+"take": 2,
+"start": 9.4,
+"end": 9.54
+},
+{
+"word": "claps",
+"line": 5,
+"take": 2,
+"start": 9.54,
+"end": 9.8
+},
+{
+"word": "with",
+"line": 5,
+"take": 2,
+"start": 9.8,
+"end": 9.98
+},
+{
+"word": "jazz",
+"line": 5,
+"take": 2,
+"start": 9.98,
+"end": 10.24
+},
+{
+"word": "hands.",
+"line": 5,
+"take": 2,
+"start": 10.24,
+"end": 10.62
+},
+{
+"word": "Grandma's",
+"line": 6,
+"take": 3,
+"start": 10.82,
+"end": 11.18
+},
+{
+"word": "cat",
+"line": 6,
+"take": 3,
+"start": 11.18,
+"end": 11.38
+},
+{
+"word": "wears",
+"line": 6,
+"take": 3,
+"start": 11.38,
+"end": 11.64
+},
+{
+"word": "tiny",
+"line": 6,
+"take": 3,
+"start": 11.64,
+"end": 12.0
+},
+{
+"word": "socks.",
+"line": 6,
+"take": 3,
+"start": 12.0,
+"end": 12.44
+},
+{
+"word": "For",
+"line": 7,
+"take": 3,
+"start": 12.44,
+"end": 12.64
+},
+{
+"word": "the",
+"line": 7,
+"take": 3,
+"start": 12.64,
+"end": 12.76
+},
+{
+"word": "tiles.",
+"line": 7,
+"take": 3,
+"start": 12.76,
+"end": 13.12
+},
+{
+"word": "The",
+"line": 8,
+"take": 4,
+"start": 13.28,
+"end": 13.36
+},
+{
+"word": "guards",
+"line": 8,
+"take": 4,
+"start": 13.36,
+"end": 13.62
+},
+{
+"word": "wear",
+"line": 8,
+"take": 4,
+"start": 13.62,
+"end": 13.84
+},
+{
+"word": "slippers.",
+"line": 8,
+"take": 4,
+"start": 13.84,
+"end": 14.3
+},
+{
+"word": "Fluffy",
+"line": 9,
+"take": 4,
+"start": 14.5,
+"end": 14.76
+},
+{
+"word": "ones.",
+"line": 9,
+"take": 4,
+"start": 14.76,
+"end": 15.06
+},
+{
+"word": "The",
+"line": 10,
+"take": 5,
+"start": 15.22,
+"end": 15.32
+},
+{
+"word": "ice",
+"line": 10,
+"take": 5,
+"start": 15.32,
+"end": 15.6
+},
+{
+"word": "cream",
+"line": 10,
+"take": 5,
+"start": 15.6,
+"end": 15.86
+},
+{
+"word": "truck",
+"line": 10,
+"take": 5,
+"start": 15.86,
+"end": 16.16
+},
+{
+"word": "still",
+"line": 10,
+"take": 5,
+"start": 16.16,
+"end": 16.42
+},
+{
+"word": "comes",
+"line": 10,
+"take": 5,
+"start": 16.42,
+"end": 16.76
+},
+{
+"word": "at",
+"line": 10,
+"take": 5,
+"start": 16.76,
+"end": 16.92
+},
+{
+"word": "three.",
+"line": 10,
+"take": 5,
+"start": 16.92,
+"end": 17.12
+},
+{
+"word": "It",
+"line": 11,
+"take": 5,
+"start": 17.14,
+"end": 17.46
+},
+{
+"word": "just",
+"line": 11,
+"take": 5,
+"start": 17.46,
+"end": 17.62
+},
+{
+"word": "can't",
+"line": 11,
+"take": 5,
+"start": 17.62,
+"end": 17.9
+},
+{
+"word": "play",
+"line": 11,
+"take": 5,
+"start": 17.9,
+"end": 18.06
+},
+{
+"word": "its",
+"line": 11,
+"take": 5,
+"start": 18.06,
+"end": 18.22
+},
+{
+"word": "song.",
+"line": 11,
+"take": 5,
+"start": 18.22,
+"end": 18.52
+},
+{
+"word": "Nobody",
+"line": 12,
+"take": 5,
+"start": 18.68,
+"end": 18.98
+},
+{
+"word": "knows",
+"line": 12,
+"take": 5,
+"start": 18.98,
+"end": 19.34
+},
+{
+"word": "when",
+"line": 12,
+"take": 5,
+"start": 19.34,
+"end": 19.48
+},
+{
+"word": "to",
+"line": 12,
+"take": 5,
+"start": 19.48,
+"end": 19.6
+},
+{
+"word": "run.",
+"line": 12,
+"take": 5,
+"start": 19.6,
+"end": 19.82
+},
+{
+"word": "My",
+"line": 13,
+"take": 6,
+"start": 19.96,
+"end": 20.08
+},
+{
+"word": "big",
+"line": 13,
+"take": 6,
+"start": 20.08,
+"end": 20.28
+},
+{
+"word": "sister",
+"line": 13,
+"take": 6,
+"start": 20.28,
+"end": 20.58
+},
+{
+"word": "Noor",
+"line": 13,
+"take": 6,
+"start": 20.58,
+"end": 20.76
+},
+{
+"word": "has",
+"line": 13,
+"take": 6,
+"start": 20.76,
+"end": 20.94
+},
+{
+"word": "one",
+"line": 13,
+"take": 6,
+"start": 20.94,
+"end": 21.14
+},
+{
+"word": "dream.",
+"line": 13,
+"take": 6,
+"start": 21.14,
+"end": 21.42
+},
+{
+"word": "To",
+"line": 14,
+"take": 6,
+"start": 21.42,
+"end": 21.64
+},
+{
+"word": "win",
+"line": 14,
+"take": 6,
+"start": 21.64,
+"end": 21.76
+},
+{
+"word": "the",
+"line": 14,
+"take": 6,
+"start": 21.76,
+"end": 21.88
+},
+{
+"word": "town's",
+"line": 14,
+"take": 6,
+"start": 21.88,
+"end": 22.24
+},
+{
+"word": "Best",
+"line": 14,
+"take": 6,
+"start": 22.24,
+"end": 22.46
+},
+{
+"word": "Idea",
+"line": 14,
+"take": 6,
+"start": 22.46,
+"end": 22.78
+},
+{
+"word": "prize.",
+"line": 14,
+"take": 6,
+"start": 22.78,
+"end": 23.18
+},
+{
+"word": "The",
+"line": 15,
+"take": 7,
+"start": 23.34,
+"end": 23.42
+},
+{
+"word": "judge",
+"line": 15,
+"take": 7,
+"start": 23.42,
+"end": 23.68
+},
+{
+"word": "is",
+"line": 15,
+"take": 7,
+"start": 23.68,
+"end": 23.84
+},
+{
+"word": "the",
+"line": 15,
+"take": 7,
+"start": 23.84,
+"end": 23.96
+},
+{
+"word": "mayor.",
+"line": 15,
+"take": 7,
+"start": 23.96,
+"end": 24.22
+},
+{
+"word": "And",
+"line": 16,
+"take": 7,
+"start": 24.36,
+"end": 24.46
+},
+{
+"word": "this",
+"line": 16,
+"take": 7,
+"start": 24.46,
+"end": 24.6
+},
+{
+"word": "year,",
+"line": 16,
+"take": 7,
+"start": 24.6,
+"end": 24.78
+},
+{
+"word": "he",
+"line": 16,
+"take": 7,
+"start": 24.78,
+"end": 24.88
+},
+{
+"word": "put",
+"line": 16,
+"take": 7,
+"start": 24.88,
+"end": 25.02
+},
+{
+"word": "the",
+"line": 16,
+"take": 7,
+"start": 25.02,
+"end": 25.12
+},
+{
+"word": "speeches",
+"line": 16,
+"take": 7,
+"start": 25.12,
+"end": 25.4
+},
+{
+"word": "at",
+"line": 16,
+"take": 7,
+"start": 25.4,
+"end": 25.64
+},
+{
+"word": "three",
+"line": 16,
+"take": 7,
+"start": 25.64,
+"end": 25.88
+},
+{
+"word": "thirty.",
+"line": 16,
+"take": 7,
+"start": 25.88,
+"end": 26.12
+},
+{
+"word": "Sharp.",
+"line": 17,
+"take": 7,
+"start": 26.26,
+"end": 26.52
+},
+{
+"word": "Noor",
+"line": 18,
+"take": 8,
+"start": 26.66,
+"end": 26.89
+},
+{
+"word": "practised",
+"line": 18,
+"take": 8,
+"start": 26.89,
+"end": 27.12
+},
+{
+"word": "for",
+"line": 18,
+"take": 8,
+"start": 27.12,
+"end": 27.3
+},
+{
+"word": "a",
+"line": 18,
+"take": 8,
+"start": 27.3,
+"end": 27.4
+},
+{
+"word": "month.",
+"line": 18,
+"take": 8,
+"start": 27.4,
+"end": 27.6
+},
+{
+"word": "Out",
+"line": 19,
+"take": 8,
+"start": 27.74,
+"end": 27.86
+},
+{
+"word": "loud.",
+"line": 19,
+"take": 8,
+"start": 27.86,
+"end": 28.12
+},
+{
+"word": "In",
+"line": 20,
+"take": 8,
+"start": 28.26,
+"end": 28.3
+},
+{
+"word": "the",
+"line": 20,
+"take": 8,
+"start": 28.3,
+"end": 28.4
+},
+{
+"word": "bathroom.",
+"line": 20,
+"take": 8,
+"start": 28.4,
+"end": 28.78
+},
+{
+"word": "But",
+"line": 21,
+"take": 9,
+"start": 28.78,
+"end": 28.98
+},
+{
+"word": "you",
+"line": 21,
+"take": 9,
+"start": 28.98,
+"end": 29.1
+},
+{
+"word": "can't",
+"line": 21,
+"take": 9,
+"start": 29.1,
+"end": 29.3
+},
+{
+"word": "give",
+"line": 21,
+"take": 9,
+"start": 29.3,
+"end": 29.4
+},
+{
+"word": "a",
+"line": 21,
+"take": 9,
+"start": 29.4,
+"end": 29.5
+},
+{
+"word": "speech",
+"line": 21,
+"take": 9,
+"start": 29.5,
+"end": 29.78
+},
+{
+"word": "without",
+"line": 21,
+"take": 9,
+"start": 29.78,
+"end": 29.96
+},
+{
+"word": "a",
+"line": 21,
+"take": 9,
+"start": 29.96,
+"end": 30.12
+},
+{
+"word": "voice.",
+"line": 21,
+"take": 9,
+"start": 30.12,
+"end": 30.42
+},
+{
+"word": "Then",
+"line": 22,
+"take": 10,
+"start": 30.56,
+"end": 30.72
+},
+{
+"word": "Noor",
+"line": 22,
+"take": 10,
+"start": 30.72,
+"end": 30.88
+},
+{
+"word": "read",
+"line": 22,
+"take": 10,
+"start": 30.88,
+"end": 31.12
+},
+{
+"word": "the",
+"line": 22,
+"take": 10,
+"start": 31.12,
+"end": 31.24
+},
+{
+"word": "rule",
+"line": 22,
+"take": 10,
+"start": 31.24,
+"end": 31.44
+},
+{
+"word": "again.",
+"line": 22,
+"take": 10,
+"start": 31.44,
+"end": 31.72
+},
+{
+"word": "It",
+"line": 23,
+"take": 10,
+"start": 31.92,
+"end": 31.98
+},
+{
+"word": "says",
+"line": 23,
+"take": 10,
+"start": 31.98,
+"end": 32.16
+},
+{
+"word": "no",
+"line": 23,
+"take": 10,
+"start": 32.16,
+"end": 32.38
+},
+{
+"word": "sound.",
+"line": 23,
+"take": 10,
+"start": 32.38,
+"end": 32.78
+},
+{
+"word": "Paper",
+"line": 24,
+"take": 10,
+"start": 32.92,
+"end": 33.14
+},
+{
+"word": "doesn't",
+"line": 24,
+"take": 10,
+"start": 33.14,
+"end": 33.48
+},
+{
+"word": "make",
+"line": 24,
+"take": 10,
+"start": 33.48,
+"end": 33.6
+},
+{
+"word": "a",
+"line": 24,
+"take": 10,
+"start": 33.6,
+"end": 33.7
+},
+{
+"word": "sound.",
+"line": 24,
+"take": 10,
+"start": 33.7,
+"end": 33.96
+},
+{
+"word": "Three",
+"line": 25,
+"take": 11,
+"start": 34.16,
+"end": 34.36
+},
+{
+"word": "thirty.",
+"line": 25,
+"take": 11,
+"start": 34.36,
+"end": 34.56
+},
+{
+"word": "Stage.",
+"line": 26,
+"take": 11,
+"start": 34.68,
+"end": 34.88
+},
+{
+"word": "Cards.",
+"line": 27,
+"take": 11,
+"start": 35.16,
+"end": 35.44
+},
+{
+"word": "Hello.",
+"line": 28,
+"take": 12,
+"start": 35.56,
+"end": 35.76
+},
+{
+"word": "My",
+"line": 29,
+"take": 12,
+"start": 35.86,
+"end": 36.0
+},
+{
+"word": "idea.",
+"line": 29,
+"take": 12,
+"start": 36.0,
+"end": 36.34
+},
+{
+"word": "Let",
+"line": 30,
+"take": 12,
+"start": 36.52,
+"end": 36.62
+},
+{
+"word": "the",
+"line": 30,
+"take": 12,
+"start": 36.62,
+"end": 36.72
+},
+{
+"word": "ice",
+"line": 30,
+"take": 12,
+"start": 36.72,
+"end": 36.96
+},
+{
+"word": "cream",
+"line": 30,
+"take": 12,
+"start": 36.96,
+"end": 37.22
+},
+{
+"word": "truck",
+"line": 30,
+"take": 12,
+"start": 37.22,
+"end": 37.46
+},
+{
+"word": "sing.",
+"line": 30,
+"take": 12,
+"start": 37.46,
+"end": 37.76
+},
+{
+"word": "The",
+"line": 31,
+"take": 13,
+"start": 37.88,
+"end": 37.96
+},
+{
+"word": "crowd",
+"line": 31,
+"take": 13,
+"start": 37.96,
+"end": 38.22
+},
+{
+"word": "laughed.",
+"line": 31,
+"take": 13,
+"start": 38.22,
+"end": 38.6
+},
+{
+"word": "Silently.",
+"line": 32,
+"take": 13,
+"start": 38.6,
+"end": 39.04
+},
+{
+"word": "Shoulders",
+"line": 33,
+"take": 13,
+"start": 39.24,
+"end": 39.44
+},
+{
+"word": "only.",
+"line": 33,
+"take": 13,
+"start": 39.44,
+"end": 39.76
+},
+{
+"word": "Thank",
+"line": 34,
+"take": 14,
+"start": 39.94,
+"end": 40.0
+},
+{
+"word": "you.",
+"line": 34,
+"take": 14,
+"start": 40.0,
+"end": 40.18
+},
+{
+"word": "Then",
+"line": 35,
+"take": 14,
+"start": 40.22,
+"end": 40.28
+},
+{
+"word": "a",
+"line": 35,
+"take": 14,
+"start": 40.28,
+"end": 40.38
+},
+{
+"word": "thousand",
+"line": 35,
+"take": 14,
+"start": 40.38,
+"end": 40.68
+},
+{
+"word": "jazz",
+"line": 35,
+"take": 14,
+"start": 40.68,
+"end": 40.94
+},
+{
+"word": "hands.",
+"line": 35,
+"take": 14,
+"start": 40.94,
+"end": 41.28
+},
+{
+"word": "The",
+"line": 36,
+"take": 15,
+"start": 41.48,
+"end": 41.56
+},
+{
+"word": "mayor",
+"line": 36,
+"take": 15,
+"start": 41.56,
+"end": 41.8
+},
+{
+"word": "read",
+"line": 36,
+"take": 15,
+"start": 41.8,
+"end": 42.0
+},
+{
+"word": "the",
+"line": 36,
+"take": 15,
+"start": 42.0,
+"end": 42.1
+},
+{
+"word": "cards",
+"line": 36,
+"take": 15,
+"start": 42.1,
+"end": 42.36
+},
+{
+"word": "twice.",
+"line": 36,
+"take": 15,
+"start": 42.36,
+"end": 42.62
+},
+{
+"word": "He",
+"line": 37,
+"take": 15,
+"start": 42.82,
+"end": 42.9
+},
+{
+"word": "held",
+"line": 37,
+"take": 15,
+"start": 42.9,
+"end": 43.08
+},
+{
+"word": "up",
+"line": 37,
+"take": 15,
+"start": 43.08,
+"end": 43.2
+},
+{
+"word": "one",
+"line": 37,
+"take": 15,
+"start": 43.2,
+"end": 43.32
+},
+{
+"word": "of",
+"line": 37,
+"take": 15,
+"start": 43.32,
+"end": 43.38
+},
+{
+"word": "his",
+"line": 37,
+"take": 15,
+"start": 43.38,
+"end": 43.5
+},
+{
+"word": "own.",
+"line": 37,
+"take": 15,
+"start": 43.5,
+"end": 43.72
+},
+{
+"word": "Winner.",
+"line": 38,
+"take": 15,
+"start": 43.86,
+"end": 44.02
+},
+{
+"word": "Now",
+"line": 39,
+"take": 16,
+"start": 44.14,
+"end": 44.26
+},
+{
+"word": "the",
+"line": 39,
+"take": 16,
+"start": 44.26,
+"end": 44.42
+},
+{
+"word": "truck",
+"line": 39,
+"take": 16,
+"start": 44.42,
+"end": 44.62
+},
+{
+"word": "plays",
+"line": 39,
+"take": 16,
+"start": 44.62,
+"end": 44.88
+},
+{
+"word": "its",
+"line": 39,
+"take": 16,
+"start": 44.88,
+"end": 44.98
+},
+{
+"word": "song",
+"line": 39,
+"take": 16,
+"start": 44.98,
+"end": 45.2
+},
+{
+"word": "at",
+"line": 39,
+"take": 16,
+"start": 45.2,
+"end": 45.32
+},
+{
+"word": "one",
+"line": 39,
+"take": 16,
+"start": 45.32,
+"end": 45.44
+},
+{
+"word": "minute",
+"line": 39,
+"take": 16,
+"start": 45.44,
+"end": 45.58
+},
+{
+"word": "past",
+"line": 39,
+"take": 16,
+"start": 45.58,
+"end": 45.84
+},
+{
+"word": "four.",
+"line": 39,
+"take": 16,
+"start": 45.84,
+"end": 46.16
+},
+{
+"word": "Every",
+"line": 40,
+"take": 16,
+"start": 46.32,
+"end": 46.56
+},
+{
+"word": "kid",
+"line": 40,
+"take": 16,
+"start": 46.56,
+"end": 46.8
+},
+{
+"word": "in",
+"line": 40,
+"take": 16,
+"start": 46.8,
+"end": 46.94
+},
+{
+"word": "town",
+"line": 40,
+"take": 16,
+"start": 46.94,
+"end": 47.16
+},
+{
+"word": "is",
+"line": 40,
+"take": 16,
+"start": 47.16,
+"end": 47.34
+},
+{
+"word": "already",
+"line": 40,
+"take": 16,
+"start": 47.34,
+"end": 47.62
+},
+{
+"word": "running.",
+"line": 40,
+"take": 16,
+"start": 47.62,
+"end": 47.98
+},
+{
+"word": "And",
+"line": 41,
+"take": 17,
+"start": 48.16,
+"end": 48.2
+},
+{
+"word": "Dad?",
+"line": 41,
+"take": 17,
+"start": 48.2,
+"end": 48.44
+},
+{
+"word": "He",
+"line": 42,
+"take": 17,
+"start": 48.6,
+"end": 48.68
+},
+{
+"word": "still",
+"line": 42,
+"take": 17,
+"start": 48.68,
+"end": 48.88
+},
+{
+"word": "claps",
+"line": 42,
+"take": 17,
+"start": 48.88,
+"end": 49.26
+},
+{
+"word": "with",
+"line": 42,
+"take": 17,
+"start": 49.26,
+"end": 49.44
+},
+{
+"word": "jazz",
+"line": 42,
+"take": 17,
+"start": 49.44,
+"end": 49.74
+},
+{
+"word": "hands.",
+"line": 42,
+"take": 17,
+"start": 49.74,
+"end": 50.16
+},
+{
+"word": "He",
+"line": 43,
+"take": 17,
+"start": 50.3,
+"end": 50.36
+},
+{
+"word": "says",
+"line": 43,
+"take": 17,
+"start": 50.36,
+"end": 50.56
+},
+{
+"word": "it's",
+"line": 43,
+"take": 17,
+"start": 50.56,
+"end": 50.76
+},
+{
+"word": "louder.",
+"line": 43,
+"take": 17,
+"start": 50.76,
+"end": 50.98
+}
+]
