@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "setupDate": "2026-12-26",
+  "blender": null,
+  "defaults": {
+    "format": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "loudness": -14,
+    "truePeak": -1.5
+  },
+  "render": {
+    "processes": null,
+    "samples": 32
+  },
+  "captions": {
+    "font": "Nunito Black",
+    "size": 112,
+    "y": 1306
+  },
+  "voice": {
+    "source": "tool",
+    "provider": "kokoro (local, free, Apache-2.0)",
+    "tool": "kokoro-onnx 0.7 in .kokoro/",
+    "model": "kokoro-v1.0",
+    "voice": "am_eric",
+    "speed": "auto (x1.31)",
+    "params": {
+      "kokoro_speed": 0.72
+    },
+    "notes": "am_eric read at 0.72 then sped x1.31 by voice.mjs: 250 wpm, 200 Hz, in range. Faster male voices (michael, adam, puck, liam, echo, fenrir, fable) all landed 107-151 Hz: too deep. Higgsfield had 0.43 credits (needs ~3.6)."
+  },
+  "music": {
+    "source": "code",
+    "provider": "",
+    "tool": "",
+    "model": "",
+    "params": {},
+    "notes": "code = the kit's own beds (tools/py/sounds.py). A music tool is only used when the user asks, after showing the cost"
+  }
+}
