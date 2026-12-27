@@ -40,9 +40,12 @@ def build(k):
     # the trophy drawing: BEST IDEA PRIZE
     g = k.group("poster", (-1.2, 5.95, 8.4), rot=(90, -3, 0))
     k.add("ps_paper", k.box(3.6, 4.4, 0.04), M["paper"], (0, 0, 0), parent=g)
-    k.add("ps_cup", k.cone(0.9, 1.3, 20, r2=0.45), M["gold"], (0, 0.15, 0.05), rot=(-90, 0, 0), parent=g)
-    k.add("ps_base", k.box(1.0, 0.35, 0.05), M["gold"], (0, -0.75, 0.05), parent=g)
-    k.text("BEST IDEA\nPRIZE", 0.36, "#c93a2f", (0, 1.45, 0.06), parent=g, extrude=0.004, line=0.95)
+    k.add("ps_cup", k.box(1.4, 1.2, 0.03), M["gold"], (0, 0.0, 0.04), parent=g)
+    k.add("ps_stem", k.box(0.3, 0.6, 0.03), M["gold"], (0, -0.85, 0.04), parent=g)
+    k.add("ps_base", k.box(1.1, 0.3, 0.03), M["gold"], (0, -1.25, 0.04), parent=g)
+    for sx in (-1, 1):
+        k.add("ps_handle", k.box(0.25, 0.7, 0.03), M["gold"], (sx * 0.85, 0.15, 0.04), parent=g)
+    k.text("BEST IDEA\nPRIZE", 0.36, "#c93a2f", (0, 1.45, 0.06), rot=(0, 0, 0), parent=g, extrude=0.004, line=0.95)
     k.add("pin", k.ball(0.09), k.mat("hm_pin", "#d7262b", 0.4), (0, 2.0, 0.06), parent=g)
     # the desk with blank cards
     k.add("desk", k.box(5.0, 2.6, 0.3), M["wood"], (5.0, 4.4, 3.0), bevel=0.05)
@@ -111,8 +114,8 @@ def build(k):
         k.add("cat_sock", k.box(0.42, 0.5, 0.55), k.mat_tex("hm_sock%d" % i, "stripes", c1, c2, 3.0, plane="xz"),
               (sx * 0.38, sy * 0.85 - 0.05, 0.28), parent=cat, bevel=0.08)
     props["cat"] = cat
-    anchors.update(cat_a=(X - 10.0, -1.5, 0, 90), cat_b=(X + 6.0, -1.5, 0, 90), cat_mid=(X - 1.0, -1.5, 0, 90),
-                   cat_c=(X - 4.0, -1.5, 0, 90))
+    anchors.update(cat_far=(X, 4.0, 0, 0), cat_near=(X, -1.0, 0, 0), cat_paws=(X, -1.5, 0, 0),
+                   cat_k1=(X - 6.5, -0.9, 0, 90), cat_k2=(X - 1.5, -0.9, 0, 90))
     k.point_light("k_light", (X, -3.0, 10.0), energy=1200, color="#fff1d6", radius=1.5)
 
     NOOR_BED = (-4.6, 2.4, 0, 0.85)
@@ -123,11 +126,11 @@ def build(k):
                     marks={"noor": NOOR_BED, "kid": (1.6, 0.4, -30)}, poses={"noor": "sit"}),
         "bed": dict(cam=(-2.6, -7.0, 4.2), look=(-4.4, 2.4, 3.6), lens=40, fstop=2.4, light="indoor",
                     marks={"noor": NOOR_BED}, poses={"noor": "sit"}),
-        "bath": dict(cam=(60.4, -9.0, 5.2), look=(60.0, 1.8, 5.4), lens=36, fstop=2.6, light="indoor",
+        "bath": dict(cam=(60.4, -5.6, 5.6), look=(60.0, 1.8, 5.2), lens=34, fstop=2.6, light="indoor",
                      marks={"noor": (60.0, 1.8, 0)}),
         "kitchen": dict(cam=(118.0, -11.0, 5.2), look=(117.0, 1.0, 4.4), lens=32, light="indoor",
-                        marks={"dad": (117.0, -0.6, 0), "gma": (113.0, 2.8, -30), "kid": (122.0, 0.6, 30)}),
-        "cat": dict(cam=(119.0, -8.0, 1.4), look=(119.0, -1.5, 1.2), lens=32, fstop=2.0, light="indoor", marks={}),
-        "socks": dict(cam=(120.0, -5.0, 0.55), look=(120.0, -1.5, 0.45), lens=28, fstop=1.8, light="indoor", marks={}),
+                        marks={"dad": (117.0, -0.6, 0), "gma": (114.6, 3.0, -25), "kid": (122.0, 0.6, 30)}),
+        "cat": dict(cam=(120.4, -8.5, 2.2), look=(120.0, 1.0, 1.6), lens=32, fstop=2.0, light="indoor", marks={}),
+        "socks": dict(cam=(120.9, -5.6, 0.7), look=(120.0, -2.2, 0.5), lens=30, fstop=2.0, light="indoor", marks={}),
     }
     return {"views": views, "props": props, "anchors": anchors}

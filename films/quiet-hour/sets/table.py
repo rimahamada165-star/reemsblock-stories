@@ -49,7 +49,7 @@ def build(k):
     st = k.group("stamp_week", (0.3, -2.3, 0.09), rot=(0, 0, 6), parent=g)
     k.add("sw_box", k.box(4.6, 1.5, 0.012), red, (0, 0, 0), parent=st)
     k.add("sw_in", k.box(4.3, 1.2, 0.014), k.mat("tb_vcard", "#fff6d8", 0.75), (0, 0, 0.002), parent=st)
-    k.text("1 WEEK", 0.85, "#d7262b", (0, 0, 0.02), parent=st, extrude=0.004)
+    k.text("1 WEEK", 0.85, "#d7262b", (0, 0, 0.02), rot=(0, 0, 0), parent=st, extrude=0.004)
     props["stamp_week"] = st
 
     # --- Dad's calendar: TUESDAY circled
@@ -81,7 +81,7 @@ def build(k):
     st = k.group("stamp_sharp", (0.2, -2.4, 0.09), rot=(0, 0, -5), parent=g)
     k.add("ss_box", k.box(4.0, 1.4, 0.012), red, (0, 0, 0), parent=st)
     k.add("ss_in", k.box(3.7, 1.1, 0.014), k.mat("tb_scard", "#fbf8ee", 0.75), (0, 0, 0.002), parent=st)
-    k.text("SHARP.", 0.8, "#d7262b", (0, 0, 0.02), parent=st, extrude=0.004)
+    k.text("SHARP.", 0.8, "#d7262b", (0, 0, 0.02), rot=(0, 0, 0), parent=st, extrude=0.004)
     props["stamp_sharp"] = st
 
     # --- the rule page: QUIET HOUR, NO SOUND (SOUND gets a red ring)

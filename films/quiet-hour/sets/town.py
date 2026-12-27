@@ -202,9 +202,9 @@ def build(k):
     red = k.mat("tk_red", "#e0262b", 0.4)
     for a in (45, -45):
         k.add("tk_x", k.box(0.16, 2.2, 0.34), red, (0, 0, 0), rot=(a, 0, 0), parent=mute)
-    notes = k.group("notes", (-1.2, -3.6, 9.2), parent=truck)
+    notes = k.group("notes", (-1.6, -0.6, 9.0), parent=truck)
     nm = k.mat("tk_note", "#2b2b7a", 0.4)
-    for i, (y, z, s) in enumerate(((0.0, 0.0, 1.0), (-1.6, 0.9, 0.8), (-3.0, 0.2, 1.1), (-4.4, 1.3, 0.9))):
+    for i, (y, z, s) in enumerate(((0.0, 0.0, 1.0), (-1.2, 0.9, 0.8), (-2.3, 0.2, 1.1), (1.2, 1.1, 0.9))):
         n = k.group("note", (0, y, z), parent=notes)
         k.add("note_head", k.ball(0.32 * s, 1, 1.3, 0.9), nm, (0, 0, 0), rot=(25, 0, 0), parent=n, smooth=True)
         k.add("note_stem", k.box(0.08, 0.08, 1.2 * s), nm, (0, 0.28 * s, 0.6 * s), parent=n)
@@ -224,7 +224,7 @@ def build(k):
                     marks={"dad": (5.0, -9.5, -10), "e1": (11.0, -3.0, 160), "e3": (-1.0, -1.0, 200)}),
         "guards": dict(cam=(-2.0, 2.5, 4.0), look=(-5.0, 14.0, 4.0), lens=40, fstop=2.6, light="day",
                        marks={"guard": (-7.0, 13.0, 20), "guard2": (-4.0, 15.0, -20)}),
-        "slippers": dict(cam=(-5.2, 7.0, 1.0), look=(-5.6, 13.6, 0.7), lens=35, fstop=2.0, light="day",
+        "slippers": dict(cam=(-5.0, 5.6, 1.3), look=(-5.6, 13.6, 0.9), lens=30, fstop=2.0, light="day",
                          marks={"guard": (-7.0, 13.0, 20), "guard2": (-4.0, 15.0, -20)}),
         "street": dict(cam=(0, -48, 4.0), look=(0, -28, 4.5), lens=30, light="day",
                        marks={"k1": (-3.2, -36.5, 15), "kid": (0.0, -35.8, 0), "k2": (3.2, -36.5, -15)}),
@@ -232,15 +232,15 @@ def build(k):
         "board": dict(cam=(10.0, 8.0, 5.0), look=(12.0, 18.0, 5.6), lens=40, light="day", marks={}),
         "stage": dict(cam=(0, -8.0, 7.2), look=(0, 14.0, 5.0), lens=32, light="day",
                       marks=dict(crowd, noor=STAGE(0, 14.4, 0), mayor=STAGE(4.8, 15.6, -25))),
-        "noor": dict(cam=(0.6, 9.0, 5.6), look=(0, 14.4, 5.6), lens=40, fstop=2.4, light="day",
+        "noor": dict(cam=(0.6, 6.6, 5.4), look=(0, 14.4, 4.4), lens=32, fstop=2.4, light="day",
                      marks=dict(noor=STAGE(0, 14.4, 0), mayor=STAGE(4.8, 15.6, -25))),
-        "mayor": dict(cam=(2.6, 9.0, 6.0), look=(4.8, 15.6, 6.0), lens=45, fstop=2.4, light="day",
+        "mayor": dict(cam=(2.0, 7.2, 5.8), look=(4.2, 15.6, 4.6), lens=32, fstop=2.4, light="day",
                       marks=dict(noor=STAGE(0, 14.4, 0), mayor=STAGE(4.8, 15.6, -25))),
         "crowd": dict(cam=(0, 13.0, 6.2), look=(0, 5.0, 3.4), lens=30, light="day", marks=crowd),
         "dadclose": dict(cam=(1.9, 11.4, 4.6), look=(1.5, 7.6, 4.3), lens=42, fstop=2.2, light="day", marks=crowd),
     }
     anchors = {"truck_a": (-52.0, -28.0, 0.0, 90), "truck_b": (52.0, -28.0, 0.0, 90), "truck_park": (0.0, -28.0, 0.0, 90),
-               "truck_mid": (-8.0, -28.0, 0.0, 90)}
+               "truck_mid": (-1.0, -28.0, 0.0, 90)}
     props = {"rule": rule, "fine": fine, "stage": stage, "truck": truck, "mute": mute, "notes": notes, "ear": ear}
     props.update(clock_hands)
     return {"views": views, "props": props, "anchors": anchors}

@@ -30,7 +30,7 @@ def hijab(D, who, cloth_col, band_col):
         m.operation, m.object, m.solver = "DIFFERENCE", c, "EXACT"
 
     face = cutter("hj_cut_" + who, 0.5, 3.0, -0.8)
-    dome = k.add("hj_dome_" + who, k.ball(0.82, 1.0, 0.95, 1.12), cloth, (0, 0.04, 0.0), parent=g, smooth=True)
+    dome = k.add("hj_dome_" + who, k.ball(0.76, 1.0, 1.0, 1.1), cloth, (0, 0.03, 0.02), parent=g, smooth=True)
     cut(dome, face)
     rim = k.add("hj_rim_" + who, k.cyl(0.54, 0.12, 64), band, (0, -0.64, -0.03), rot=(90, 0, 0), parent=g)
     rim.scale = (0.98, 1.1, 1.0)
@@ -64,17 +64,17 @@ def card_prop(D, who, faces, fwd=SH.CARD_FWD, gold=False):
     av = D.CAST[who]
     k.use_collection(av.coll)
     g = k.group("card_" + who, (0, 0, 0), rot=(fwd, 0, 0), parent=av.hand_r)
-    paper = k.group("card_paper_" + who, (-1.5, -0.45, -0.35), rot=(90, 0, 0), parent=g)
-    k.add("cd_sheet_" + who, k.box(3.6, 2.5, 0.06), k.mat("cd_sheet", "#fffdf6", 0.8), (0, 0, 0), parent=paper, bevel=0.02)
+    paper = k.group("card_paper_" + who, (-1.5, -0.45, -0.25), rot=(90, 0, 0), parent=g)
+    k.add("cd_sheet_" + who, k.box(2.5, 1.75, 0.06), k.mat("cd_sheet", "#fffdf6", 0.8), (0, 0, 0), parent=paper, bevel=0.02)
     if gold:
-        k.add("cd_border_" + who, k.box(3.4, 2.3, 0.02), k.mat("cd_gold", "#f2c230", 0.4), (0, 0, 0.035), parent=paper)
-        k.add("cd_inner_" + who, k.box(3.15, 2.05, 0.02), k.mat("cd_sheet", "#fffdf6", 0.8), (0, 0, 0.045), parent=paper)
+        k.add("cd_border_" + who, k.box(2.36, 1.6, 0.02), k.mat("cd_gold", "#f2c230", 0.4), (0, 0, 0.035), parent=paper)
+        k.add("cd_inner_" + who, k.box(2.16, 1.4, 0.02), k.mat("cd_sheet", "#fffdf6", 0.8), (0, 0, 0.045), parent=paper)
     objs = {}
     for name, (body, size, color) in faces.items():
         if not body:
             objs[name] = None
             continue
-        objs[name] = k.text(body, size, color, (0, 0, 0.07), parent=paper, extrude=0.01, line=0.92, name="cd_%s_%s" % (who, name))
+        objs[name] = k.text(body, size, color, (0, 0, 0.07), rot=(0, 0, 0), parent=paper, extrude=0.01, line=0.92, name="cd_%s_%s" % (who, name))
     CARDS[who] = dict(group=g, faces=objs)
 
 
@@ -85,9 +85,9 @@ def build(D):
     for g in ("guard", "guard2"):
         slippers(D, g)
     ink = "#1c1c22"
-    card_prop(D, "noor", {"blank": ("", 0, ""), "hello": ("HELLO.", 0.78, ink), "idea": ("MY IDEA:", 0.7, "#2f4f8f"),
-                          "truck": ("LET THE\nICE CREAM\nTRUCK SING!", 0.44, "#d7266b"), "thanks": ("THANK\nYOU.", 0.66, ink)})
-    card_prop(D, "mayor", {"blank": ("", 0, ""), "winner": ("WINNER", 0.72, "#c8961a")}, gold=True)
+    card_prop(D, "noor", {"blank": ("", 0, ""), "hello": ("HELLO.", 0.52, ink), "idea": ("MY IDEA:", 0.44, "#2f4f8f"),
+                          "truck": ("LET THE\nICE CREAM\nTRUCK SING!", 0.27, "#d7266b"), "thanks": ("THANK\nYOU.", 0.46, ink)})
+    card_prop(D, "mayor", {"blank": ("", 0, ""), "winner": ("WINNER", 0.46, "#c8961a")}, gold=True)
 
 
 def begin(D, sh, t):

@@ -116,10 +116,10 @@ def build_shots():
     shot((5, 0), "home", "kitchen", {"dad": dict(mark="dad", pose=JAZZ, anim="wave2", face="laugh"),
                                      "gma": dict(mark="gma", pose="stand", face="flat"), "kid": dict(mark="kid", pose="stand", face="flat")},
          cam=dict(dolly=0.3, push=0.12))
-    shot((6, 0), "home", "cat", fx=[cat("cat_a", "cat_mid", t0(6), T(6, 3))], cam=dict(push=0.06))
-    shot((6, 3), "home", "socks", fx=[cat("cat_c", "cat_b", t0(6, 3), T(7, 0) + 0.3)], cam=dict(push=0.05), peek=0.4)
+    shot((6, 0), "home", "cat", fx=[cat("cat_far", "cat_near", t0(6), T(6, 3) + 0.2)], cam=dict(push=0.06))
+    shot((6, 3), "home", "socks", fx=[cat("cat_paws", "cat_paws", 0, 1)], cam=dict(push=0.08), peek=0.6)
     shot((7, 0), "home", "kitchen", {"gma": dict(mark="gma", pose="proud", face="happy")},
-         fx=[cat("cat_a", "cat_b", t0(7) - 0.8, T(8, 0) + 0.4)], cam=dict(dolly=-0.1))
+         fx=[cat("cat_k1", "cat_k2", t0(7), T(8, 0) + 0.3)], cam=dict(dolly=0.1))
     shot((8, 0), "town", "guards", guards, cam=dict(push=0.1))
     shot((9, 0), "town", "slippers", {"guard": dict(mark="guard", pose="stand", anim="walk", face="set"),
                                       "guard2": dict(mark="guard2", pose="stand", anim="walk", face="set")}, cam=dict(push=0.08), peek=0.5)
@@ -153,18 +153,18 @@ def build_shots():
     shot((22, 0), "table", "rules", cam=dict(push=0.1))
     shot((23, 0), "table", "rules", cam=dict(dolly=0.3, push=0.1), fx=[show("ring_sound", T(23, 3))], peek=0.9)
     shot((24, 0), "home", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face=[(0, "set"), (T(24, 2), "laugh")], card="blank")},
-         cam=dict(dolly=0.3, push=0.12))
+         cam=dict(dolly=-0.1, push=0.12))
     # ---------------------------------------------------------------- 6 · the doing
     shot((25, 0), "town", "clock", cam=dict(dolly=0.3, push=0.14), fx=[show("hands_330"), show("ear")])
     shot((26, 0), "town", "stage", dict(crowd(), noor=dict(mark="noor", pose=HOLD_CARD, face="set", card="blank"),
                                         mayor=dict(mark="mayor", pose="proud", face="flat")), fx=[show("stage")], cam=dict(push=0.1))
     shot((27, 0), "town", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face="set", card="blank")}, fx=[show("stage")], cam=dict(push=0.1))
-    shot((28, 0), "town", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face="laugh", card="hello")}, fx=[show("stage")], cam=dict(dolly=0.1, push=0.08))
-    shot((29, 0), "town", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face="happy", card="idea")}, fx=[show("stage")], cam=dict(dolly=0.18, push=0.08))
-    shot((30, 0), "town", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face="laugh", card="truck")}, fx=[show("stage")], cam=dict(dolly=0.25, push=0.14))
+    shot((28, 0), "town", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face="laugh", card="hello")}, fx=[show("stage")], cam=dict(push=0.08))
+    shot((29, 0), "town", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face="happy", card="idea")}, fx=[show("stage")], cam=dict(dolly=0.05, push=0.08))
+    shot((30, 0), "town", "noor", {"noor": dict(mark="noor", pose=HOLD_CARD, face="laugh", card="truck")}, fx=[show("stage")], cam=dict(dolly=-0.05, push=0.12))
     shot((31, 0), "town", "crowd", crowd(face="laugh", anim="tremble"), fx=[show("stage")], cam=dict(push=0.1))
     shot((32, 0), "town", "dadclose", crowd(face="laugh", anim="tremble"), fx=[show("stage")], cam=dict(push=0.08))
-    shot((33, 0), "town", "dadclose", crowd(face="laugh", anim="tremble"), fx=[show("stage")], cam=dict(dolly=0.25, d=(0, 0, -0.6), look_d=(0, 0, -0.8)))
+    shot((33, 0), "town", "dadclose", crowd(face="laugh", anim="tremble"), fx=[show("stage")], cam=dict(dolly=-0.25))
     shot((34, 0), "town", "noor", {"noor": dict(mark="noor", pose=[(0, HOLD_CARD), (T(34, 1), BOW)], face="laugh", card="thanks")},
          fx=[show("stage")], cam=dict(dolly=0.1))
     shot((35, 0), "town", "crowd", crowd(pose=JAZZ, face="grin", anim="wave2"), fx=[show("stage")], cam=dict(push=0.12))
@@ -178,7 +178,7 @@ def build_shots():
     tw = T(38, 0)
     shot((38, 0), "town", "mayor", {"mayor": dict(mark="mayor", pose=HOLD_CARD, face="grin", card="winner"),
                                     "noor": dict(mark="noor", pose=[(0, "shock"), (tw + 0.3, "arms_up")], face="laugh", anim="hop")},
-         fx=[show("stage")], cam=dict(dolly=0.2, shake=(tw + 0.05, 0.3)))
+         fx=[show("stage")], cam=dict(dolly=0.05, shake=(tw + 0.05, 0.3)))
     # ---------------------------------------------------------------- 7 · the world after
     shot((39, 0), "town", "truck", fx=[truck("truck_park", "truck_park", 0, 1), show("notes", T(39, 3))], cam=dict(push=0.12), peek=0.9)
     shot((39, 6), "town", "clock", cam=dict(dolly=0.2, push=0.1), fx=[show("hands_401"), show("ear")])
