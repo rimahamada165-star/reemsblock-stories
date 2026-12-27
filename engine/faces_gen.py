@@ -110,6 +110,7 @@ EXPRESSIONS = {
     "talk":    ("oval",    "none",    "o"),
     "sleepy":  ("lid",     "none",    "flat"),
     "yell":    ("squeeze", "angry",   "scream"),
+    "wish":    ("squeeze", "worried", "flat"),      # eyes squeezed shut, wishing hard
 }
 
 
