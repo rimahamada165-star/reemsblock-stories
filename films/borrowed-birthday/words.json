@@ -1,0 +1,1416 @@
+[
+{
+"word": "In",
+"line": 0,
+"take": 0,
+"start": 0.0,
+"end": 0.1
+},
+{
+"word": "this",
+"line": 0,
+"take": 0,
+"start": 0.1,
+"end": 0.22
+},
+{
+"word": "town,",
+"line": 0,
+"take": 0,
+"start": 0.22,
+"end": 0.46
+},
+{
+"word": "you",
+"line": 0,
+"take": 0,
+"start": 0.56,
+"end": 0.66
+},
+{
+"word": "only",
+"line": 0,
+"take": 0,
+"start": 0.66,
+"end": 0.8
+},
+{
+"word": "get",
+"line": 0,
+"take": 0,
+"start": 0.8,
+"end": 0.9
+},
+{
+"word": "a",
+"line": 0,
+"take": 0,
+"start": 0.9,
+"end": 0.98
+},
+{
+"word": "birthday",
+"line": 0,
+"take": 0,
+"start": 0.98,
+"end": 1.22
+},
+{
+"word": "every",
+"line": 0,
+"take": 0,
+"start": 1.22,
+"end": 1.5
+},
+{
+"word": "four",
+"line": 0,
+"take": 0,
+"start": 1.5,
+"end": 1.7
+},
+{
+"word": "years.",
+"line": 0,
+"take": 0,
+"start": 1.7,
+"end": 1.98
+},
+{
+"word": "You",
+"line": 1,
+"take": 1,
+"start": 2.16,
+"end": 2.3
+},
+{
+"word": "see,",
+"line": 1,
+"take": 1,
+"start": 2.3,
+"end": 2.4
+},
+{
+"word": "the",
+"line": 1,
+"take": 1,
+"start": 2.48,
+"end": 2.54
+},
+{
+"word": "whole",
+"line": 1,
+"take": 1,
+"start": 2.54,
+"end": 2.68
+},
+{
+"word": "town",
+"line": 1,
+"take": 1,
+"start": 2.68,
+"end": 2.92
+},
+{
+"word": "has",
+"line": 1,
+"take": 1,
+"start": 2.92,
+"end": 3.14
+},
+{
+"word": "one",
+"line": 1,
+"take": 1,
+"start": 3.14,
+"end": 3.32
+},
+{
+"word": "cake",
+"line": 1,
+"take": 1,
+"start": 3.32,
+"end": 3.58
+},
+{
+"word": "oven.",
+"line": 1,
+"take": 1,
+"start": 3.58,
+"end": 3.84
+},
+{
+"word": "And",
+"line": 2,
+"take": 1,
+"start": 3.88,
+"end": 4.12
+},
+{
+"word": "it's",
+"line": 2,
+"take": 1,
+"start": 4.12,
+"end": 4.26
+},
+{
+"word": "very,",
+"line": 2,
+"take": 1,
+"start": 4.26,
+"end": 4.5
+},
+{
+"word": "very",
+"line": 2,
+"take": 1,
+"start": 4.66,
+"end": 4.8
+},
+{
+"word": "small.",
+"line": 2,
+"take": 1,
+"start": 4.8,
+"end": 5.1
+},
+{
+"word": "My",
+"line": 3,
+"take": 2,
+"start": 5.34,
+"end": 5.52
+},
+{
+"word": "dad",
+"line": 3,
+"take": 2,
+"start": 5.52,
+"end": 5.72
+},
+{
+"word": "turned",
+"line": 3,
+"take": 2,
+"start": 5.72,
+"end": 6.0
+},
+{
+"word": "forty",
+"line": 3,
+"take": 2,
+"start": 6.0,
+"end": 6.3
+},
+{
+"word": "last",
+"line": 3,
+"take": 2,
+"start": 6.3,
+"end": 6.54
+},
+{
+"word": "year.",
+"line": 3,
+"take": 2,
+"start": 6.54,
+"end": 6.8
+},
+{
+"word": "Officially,",
+"line": 4,
+"take": 2,
+"start": 7.0,
+"end": 7.34
+},
+{
+"word": "he's",
+"line": 4,
+"take": 2,
+"start": 7.46,
+"end": 7.64
+},
+{
+"word": "ten.",
+"line": 4,
+"take": 2,
+"start": 7.64,
+"end": 7.84
+},
+{
+"word": "Grandma's",
+"line": 5,
+"take": 3,
+"start": 8.18,
+"end": 8.58
+},
+{
+"word": "candles",
+"line": 5,
+"take": 3,
+"start": 8.58,
+"end": 8.86
+},
+{
+"word": "are",
+"line": 5,
+"take": 3,
+"start": 8.86,
+"end": 9.04
+},
+{
+"word": "counted",
+"line": 5,
+"take": 3,
+"start": 9.04,
+"end": 9.3
+},
+{
+"word": "by",
+"line": 5,
+"take": 3,
+"start": 9.3,
+"end": 9.48
+},
+{
+"word": "the",
+"line": 5,
+"take": 3,
+"start": 9.48,
+"end": 9.6
+},
+{
+"word": "mayor.",
+"line": 5,
+"take": 3,
+"start": 9.6,
+"end": 9.82
+},
+{
+"word": "One",
+"line": 6,
+"take": 3,
+"start": 10.06,
+"end": 10.2
+},
+{
+"word": "candle.",
+"line": 6,
+"take": 3,
+"start": 10.2,
+"end": 10.54
+},
+{
+"word": "One",
+"line": 7,
+"take": 3,
+"start": 10.72,
+"end": 10.94
+},
+{
+"word": "wish.",
+"line": 7,
+"take": 3,
+"start": 10.94,
+"end": 11.2
+},
+{
+"word": "No",
+"line": 8,
+"take": 3,
+"start": 11.44,
+"end": 11.64
+},
+{
+"word": "blowing",
+"line": 8,
+"take": 3,
+"start": 11.64,
+"end": 11.92
+},
+{
+"word": "twice.",
+"line": 8,
+"take": 3,
+"start": 11.92,
+"end": 12.2
+},
+{
+"word": "Singing",
+"line": 9,
+"take": 4,
+"start": 12.52,
+"end": 12.84
+},
+{
+"word": "needs",
+"line": 9,
+"take": 4,
+"start": 12.84,
+"end": 13.1
+},
+{
+"word": "a",
+"line": 9,
+"take": 4,
+"start": 13.1,
+"end": 13.2
+},
+{
+"word": "permit.",
+"line": 9,
+"take": 4,
+"start": 13.2,
+"end": 13.48
+},
+{
+"word": "Balloons",
+"line": 10,
+"take": 4,
+"start": 13.66,
+"end": 13.96
+},
+{
+"word": "need",
+"line": 10,
+"take": 4,
+"start": 13.96,
+"end": 14.26
+},
+{
+"word": "two.",
+"line": 10,
+"take": 4,
+"start": 14.26,
+"end": 14.46
+},
+{
+"word": "My",
+"line": 11,
+"take": 5,
+"start": 14.7,
+"end": 14.82
+},
+{
+"word": "little",
+"line": 11,
+"take": 5,
+"start": 14.82,
+"end": 15.0
+},
+{
+"word": "cousin",
+"line": 11,
+"take": 5,
+"start": 15.0,
+"end": 15.3
+},
+{
+"word": "Lina",
+"line": 11,
+"take": 5,
+"start": 15.3,
+"end": 15.5
+},
+{
+"word": "turns",
+"line": 11,
+"take": 5,
+"start": 15.5,
+"end": 15.84
+},
+{
+"word": "six",
+"line": 11,
+"take": 5,
+"start": 15.84,
+"end": 16.04
+},
+{
+"word": "today.",
+"line": 11,
+"take": 5,
+"start": 16.04,
+"end": 16.32
+},
+{
+"word": "But",
+"line": 12,
+"take": 5,
+"start": 16.52,
+"end": 16.66
+},
+{
+"word": "it",
+"line": 12,
+"take": 5,
+"start": 16.66,
+"end": 16.74
+},
+{
+"word": "isn't",
+"line": 12,
+"take": 5,
+"start": 16.74,
+"end": 16.9
+},
+{
+"word": "her",
+"line": 12,
+"take": 5,
+"start": 16.9,
+"end": 17.0
+},
+{
+"word": "year.",
+"line": 12,
+"take": 5,
+"start": 17.0,
+"end": 17.26
+},
+{
+"word": "Her",
+"line": 13,
+"take": 5,
+"start": 17.42,
+"end": 17.54
+},
+{
+"word": "next",
+"line": 13,
+"take": 5,
+"start": 17.54,
+"end": 17.74
+},
+{
+"word": "birthday",
+"line": 13,
+"take": 5,
+"start": 17.74,
+"end": 18.08
+},
+{
+"word": "is",
+"line": 13,
+"take": 5,
+"start": 18.08,
+"end": 18.28
+},
+{
+"word": "when",
+"line": 13,
+"take": 5,
+"start": 18.28,
+"end": 18.38
+},
+{
+"word": "she's",
+"line": 13,
+"take": 5,
+"start": 18.38,
+"end": 18.6
+},
+{
+"word": "eight.",
+"line": 13,
+"take": 5,
+"start": 18.6,
+"end": 18.76
+},
+{
+"word": "She",
+"line": 14,
+"take": 6,
+"start": 19.0,
+"end": 19.16
+},
+{
+"word": "already",
+"line": 14,
+"take": 6,
+"start": 19.16,
+"end": 19.38
+},
+{
+"word": "wrote",
+"line": 14,
+"take": 6,
+"start": 19.38,
+"end": 19.56
+},
+{
+"word": "her",
+"line": 14,
+"take": 6,
+"start": 19.56,
+"end": 19.7
+},
+{
+"word": "wish",
+"line": 14,
+"take": 6,
+"start": 19.7,
+"end": 19.9
+},
+{
+"word": "list.",
+"line": 14,
+"take": 6,
+"start": 19.9,
+"end": 20.1
+},
+{
+"word": "It",
+"line": 15,
+"take": 6,
+"start": 20.26,
+"end": 20.4
+},
+{
+"word": "has",
+"line": 15,
+"take": 6,
+"start": 20.4,
+"end": 20.5
+},
+{
+"word": "one",
+"line": 15,
+"take": 6,
+"start": 20.5,
+"end": 20.68
+},
+{
+"word": "line.",
+"line": 15,
+"take": 6,
+"start": 20.68,
+"end": 21.0
+},
+{
+"word": "A",
+"line": 16,
+"take": 6,
+"start": 21.2,
+"end": 21.34
+},
+{
+"word": "party.",
+"line": 16,
+"take": 6,
+"start": 21.34,
+"end": 21.64
+},
+{
+"word": "Then",
+"line": 17,
+"take": 7,
+"start": 21.88,
+"end": 22.02
+},
+{
+"word": "Noor",
+"line": 17,
+"take": 7,
+"start": 22.02,
+"end": 22.24
+},
+{
+"word": "read",
+"line": 17,
+"take": 7,
+"start": 22.24,
+"end": 22.46
+},
+{
+"word": "the",
+"line": 17,
+"take": 7,
+"start": 22.46,
+"end": 22.58
+},
+{
+"word": "rule",
+"line": 17,
+"take": 7,
+"start": 22.58,
+"end": 22.76
+},
+{
+"word": "book",
+"line": 17,
+"take": 7,
+"start": 22.76,
+"end": 22.96
+},
+{
+"word": "again.",
+"line": 17,
+"take": 7,
+"start": 22.96,
+"end": 23.2
+},
+{
+"word": "It",
+"line": 18,
+"take": 7,
+"start": 23.38,
+"end": 23.5
+},
+{
+"word": "says",
+"line": 18,
+"take": 7,
+"start": 23.5,
+"end": 23.64
+},
+{
+"word": "you",
+"line": 18,
+"take": 7,
+"start": 23.64,
+"end": 23.76
+},
+{
+"word": "get",
+"line": 18,
+"take": 7,
+"start": 23.76,
+"end": 23.9
+},
+{
+"word": "one",
+"line": 18,
+"take": 7,
+"start": 23.9,
+"end": 24.1
+},
+{
+"word": "birthday",
+"line": 18,
+"take": 7,
+"start": 24.1,
+"end": 24.44
+},
+{
+"word": "every",
+"line": 18,
+"take": 7,
+"start": 24.44,
+"end": 24.72
+},
+{
+"word": "four",
+"line": 18,
+"take": 7,
+"start": 24.72,
+"end": 24.92
+},
+{
+"word": "years.",
+"line": 18,
+"take": 7,
+"start": 24.92,
+"end": 25.24
+},
+{
+"word": "It",
+"line": 19,
+"take": 7,
+"start": 25.44,
+"end": 25.56
+},
+{
+"word": "says",
+"line": 19,
+"take": 7,
+"start": 25.56,
+"end": 25.72
+},
+{
+"word": "nothing",
+"line": 19,
+"take": 7,
+"start": 25.72,
+"end": 25.92
+},
+{
+"word": "about",
+"line": 19,
+"take": 7,
+"start": 25.92,
+"end": 26.12
+},
+{
+"word": "keeping",
+"line": 19,
+"take": 7,
+"start": 26.12,
+"end": 26.38
+},
+{
+"word": "it.",
+"line": 19,
+"take": 7,
+"start": 26.38,
+"end": 26.58
+},
+{
+"word": "So",
+"line": 20,
+"take": 8,
+"start": 26.7,
+"end": 26.82
+},
+{
+"word": "we",
+"line": 20,
+"take": 8,
+"start": 26.82,
+"end": 26.92
+},
+{
+"word": "borrowed.",
+"line": 20,
+"take": 8,
+"start": 26.92,
+"end": 27.24
+},
+{
+"word": "Dad",
+"line": 21,
+"take": 9,
+"start": 27.44,
+"end": 27.66
+},
+{
+"word": "gave",
+"line": 21,
+"take": 9,
+"start": 27.66,
+"end": 27.88
+},
+{
+"word": "his",
+"line": 21,
+"take": 9,
+"start": 27.88,
+"end": 28.02
+},
+{
+"word": "candle.",
+"line": 21,
+"take": 9,
+"start": 28.02,
+"end": 28.34
+},
+{
+"word": "Grandma",
+"line": 22,
+"take": 9,
+"start": 28.56,
+"end": 28.8
+},
+{
+"word": "gave",
+"line": 22,
+"take": 9,
+"start": 28.8,
+"end": 29.08
+},
+{
+"word": "hers,",
+"line": 22,
+"take": 9,
+"start": 29.08,
+"end": 29.38
+},
+{
+"word": "and",
+"line": 22,
+"take": 9,
+"start": 29.38,
+"end": 29.54
+},
+{
+"word": "her",
+"line": 22,
+"take": 9,
+"start": 29.54,
+"end": 29.66
+},
+{
+"word": "song.",
+"line": 22,
+"take": 9,
+"start": 29.66,
+"end": 29.88
+},
+{
+"word": "Noor",
+"line": 23,
+"take": 9,
+"start": 30.0,
+"end": 30.24
+},
+{
+"word": "gave",
+"line": 23,
+"take": 9,
+"start": 30.24,
+"end": 30.48
+},
+{
+"word": "hers,",
+"line": 23,
+"take": 9,
+"start": 30.48,
+"end": 30.8
+},
+{
+"word": "and",
+"line": 23,
+"take": 9,
+"start": 30.8,
+"end": 30.98
+},
+{
+"word": "her",
+"line": 23,
+"take": 9,
+"start": 30.98,
+"end": 31.08
+},
+{
+"word": "balloon.",
+"line": 23,
+"take": 9,
+"start": 31.08,
+"end": 31.38
+},
+{
+"word": "I",
+"line": 24,
+"take": 9,
+"start": 31.56,
+"end": 31.74
+},
+{
+"word": "gave",
+"line": 24,
+"take": 9,
+"start": 31.74,
+"end": 31.92
+},
+{
+"word": "mine,",
+"line": 24,
+"take": 9,
+"start": 31.92,
+"end": 32.22
+},
+{
+"word": "and",
+"line": 24,
+"take": 9,
+"start": 32.22,
+"end": 32.38
+},
+{
+"word": "my",
+"line": 24,
+"take": 9,
+"start": 32.38,
+"end": 32.52
+},
+{
+"word": "cake.",
+"line": 24,
+"take": 9,
+"start": 32.52,
+"end": 32.76
+},
+{
+"word": "The",
+"line": 25,
+"take": 10,
+"start": 32.96,
+"end": 33.06
+},
+{
+"word": "guards",
+"line": 25,
+"take": 10,
+"start": 33.06,
+"end": 33.3
+},
+{
+"word": "gave",
+"line": 25,
+"take": 10,
+"start": 33.3,
+"end": 33.52
+},
+{
+"word": "theirs.",
+"line": 25,
+"take": 10,
+"start": 33.52,
+"end": 33.76
+},
+{
+"word": "And",
+"line": 26,
+"take": 10,
+"start": 33.76,
+"end": 33.98
+},
+{
+"word": "their",
+"line": 26,
+"take": 10,
+"start": 33.98,
+"end": 34.08
+},
+{
+"word": "party",
+"line": 26,
+"take": 10,
+"start": 34.08,
+"end": 34.32
+},
+{
+"word": "hats.",
+"line": 26,
+"take": 10,
+"start": 34.32,
+"end": 34.6
+},
+{
+"word": "Then",
+"line": 27,
+"take": 11,
+"start": 34.86,
+"end": 34.98
+},
+{
+"word": "the",
+"line": 27,
+"take": 11,
+"start": 34.98,
+"end": 35.08
+},
+{
+"word": "mayor",
+"line": 27,
+"take": 11,
+"start": 35.08,
+"end": 35.26
+},
+{
+"word": "showed",
+"line": 27,
+"take": 11,
+"start": 35.26,
+"end": 35.52
+},
+{
+"word": "up.",
+"line": 27,
+"take": 11,
+"start": 35.52,
+"end": 35.72
+},
+{
+"word": "He",
+"line": 28,
+"take": 11,
+"start": 35.84,
+"end": 35.94
+},
+{
+"word": "looked",
+"line": 28,
+"take": 11,
+"start": 35.94,
+"end": 36.08
+},
+{
+"word": "at",
+"line": 28,
+"take": 11,
+"start": 36.08,
+"end": 36.2
+},
+{
+"word": "the",
+"line": 28,
+"take": 11,
+"start": 36.2,
+"end": 36.26
+},
+{
+"word": "cake.",
+"line": 28,
+"take": 11,
+"start": 36.26,
+"end": 36.48
+},
+{
+"word": "He",
+"line": 29,
+"take": 11,
+"start": 36.64,
+"end": 36.74
+},
+{
+"word": "looked",
+"line": 29,
+"take": 11,
+"start": 36.74,
+"end": 36.88
+},
+{
+"word": "at",
+"line": 29,
+"take": 11,
+"start": 36.88,
+"end": 37.0
+},
+{
+"word": "Lina.",
+"line": 29,
+"take": 11,
+"start": 37.0,
+"end": 37.16
+},
+{
+"word": "He",
+"line": 30,
+"take": 12,
+"start": 37.4,
+"end": 37.48
+},
+{
+"word": "took",
+"line": 30,
+"take": 12,
+"start": 37.48,
+"end": 37.6
+},
+{
+"word": "out",
+"line": 30,
+"take": 12,
+"start": 37.6,
+"end": 37.74
+},
+{
+"word": "his",
+"line": 30,
+"take": 12,
+"start": 37.74,
+"end": 37.86
+},
+{
+"word": "own",
+"line": 30,
+"take": 12,
+"start": 37.86,
+"end": 38.0
+},
+{
+"word": "candle.",
+"line": 30,
+"take": 12,
+"start": 38.0,
+"end": 38.36
+},
+{
+"word": "Six",
+"line": 31,
+"take": 13,
+"start": 38.56,
+"end": 38.76
+},
+{
+"word": "candles.",
+"line": 31,
+"take": 13,
+"start": 38.76,
+"end": 39.14
+},
+{
+"word": "And",
+"line": 32,
+"take": 13,
+"start": 39.14,
+"end": 39.36
+},
+{
+"word": "one",
+"line": 32,
+"take": 13,
+"start": 39.36,
+"end": 39.5
+},
+{
+"word": "to",
+"line": 32,
+"take": 13,
+"start": 39.5,
+"end": 39.62
+},
+{
+"word": "grow",
+"line": 32,
+"take": 13,
+"start": 39.62,
+"end": 39.76
+},
+{
+"word": "on.",
+"line": 32,
+"take": 13,
+"start": 39.76,
+"end": 40.06
+},
+{
+"word": "Lina",
+"line": 33,
+"take": 14,
+"start": 40.24,
+"end": 40.44
+},
+{
+"word": "wished",
+"line": 33,
+"take": 14,
+"start": 40.44,
+"end": 40.66
+},
+{
+"word": "on",
+"line": 33,
+"take": 14,
+"start": 40.66,
+"end": 40.82
+},
+{
+"word": "every",
+"line": 33,
+"take": 14,
+"start": 40.82,
+"end": 40.98
+},
+{
+"word": "one.",
+"line": 33,
+"take": 14,
+"start": 40.98,
+"end": 41.14
+},
+{
+"word": "She",
+"line": 34,
+"take": 14,
+"start": 41.48,
+"end": 41.54
+},
+{
+"word": "still",
+"line": 34,
+"take": 14,
+"start": 41.54,
+"end": 41.74
+},
+{
+"word": "won't",
+"line": 34,
+"take": 14,
+"start": 41.74,
+"end": 41.98
+},
+{
+"word": "tell",
+"line": 34,
+"take": 14,
+"start": 41.98,
+"end": 42.1
+},
+{
+"word": "me",
+"line": 34,
+"take": 14,
+"start": 42.1,
+"end": 42.22
+},
+{
+"word": "what",
+"line": 34,
+"take": 14,
+"start": 42.22,
+"end": 42.38
+},
+{
+"word": "for.",
+"line": 34,
+"take": 14,
+"start": 42.38,
+"end": 42.56
+},
+{
+"word": "Now",
+"line": 35,
+"take": 15,
+"start": 42.76,
+"end": 42.9
+},
+{
+"word": "nobody",
+"line": 35,
+"take": 15,
+"start": 42.9,
+"end": 43.24
+},
+{
+"word": "in",
+"line": 35,
+"take": 15,
+"start": 43.24,
+"end": 43.46
+},
+{
+"word": "town",
+"line": 35,
+"take": 15,
+"start": 43.46,
+"end": 43.66
+},
+{
+"word": "waits",
+"line": 35,
+"take": 15,
+"start": 43.66,
+"end": 43.94
+},
+{
+"word": "four",
+"line": 35,
+"take": 15,
+"start": 43.94,
+"end": 44.14
+},
+{
+"word": "years.",
+"line": 35,
+"take": 15,
+"start": 44.14,
+"end": 44.44
+},
+{
+"word": "We",
+"line": 36,
+"take": 15,
+"start": 44.62,
+"end": 44.76
+},
+{
+"word": "just",
+"line": 36,
+"take": 15,
+"start": 44.76,
+"end": 44.92
+},
+{
+"word": "borrow.",
+"line": 36,
+"take": 15,
+"start": 44.92,
+"end": 45.24
+},
+{
+"word": "And",
+"line": 37,
+"take": 16,
+"start": 45.4,
+"end": 45.46
+},
+{
+"word": "Dad?",
+"line": 37,
+"take": 16,
+"start": 45.46,
+"end": 45.7
+},
+{
+"word": "He",
+"line": 38,
+"take": 16,
+"start": 45.7,
+"end": 45.98
+},
+{
+"word": "gave",
+"line": 38,
+"take": 16,
+"start": 45.98,
+"end": 46.14
+},
+{
+"word": "his",
+"line": 38,
+"take": 16,
+"start": 46.14,
+"end": 46.28
+},
+{
+"word": "birthday",
+"line": 38,
+"take": 16,
+"start": 46.28,
+"end": 46.56
+},
+{
+"word": "away.",
+"line": 38,
+"take": 16,
+"start": 46.56,
+"end": 46.86
+},
+{
+"word": "So",
+"line": 39,
+"take": 16,
+"start": 47.04,
+"end": 47.2
+},
+{
+"word": "officially,",
+"line": 39,
+"take": 16,
+"start": 47.2,
+"end": 47.6
+},
+{
+"word": "he's",
+"line": 39,
+"take": 16,
+"start": 47.78,
+"end": 47.96
+},
+{
+"word": "still",
+"line": 39,
+"take": 16,
+"start": 47.96,
+"end": 48.08
+},
+{
+"word": "ten.",
+"line": 39,
+"take": 16,
+"start": 48.08,
+"end": 48.3
+}
+]
