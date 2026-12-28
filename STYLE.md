@@ -2,6 +2,7 @@
 
 ## The user's notes (newest first; these outrank everything below)
 <!-- the style-note skill adds dated rules here, e.g. "2026-12-01 · Always end on a wide shot." -->
+- 2026-12-28 · **Always deliver a fully animated video** (a real motion render with walking, gestures and camera moves), never a stills animatic. Stills are only for checking shots before the render.
 
 ## Format
 - **9:16, 1080×1920, 60 frames per second**, H.264, levelled to −14 LUFS with peaks under −1.5 dBFS.
