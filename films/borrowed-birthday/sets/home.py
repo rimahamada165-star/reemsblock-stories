@@ -114,19 +114,20 @@ def build(k):
     k.point_light("k_light", (X, -4.0, 11.0), energy=1500, color="#fff1d6", radius=1.5)
 
     # marks around the party table (all facing the camera)
-    party = {"lina": (TX, TY + 2.4, 0), "dad": (TX - 5.6, TY + 2.6, 22), "gma": (TX + 5.4, TY + 2.4, -22),
+    k.add("lina_stool", k.cyl(0.9, 1.2, 24), k.mat("hm_stool", "#3fa0d8", 0.5), (TX, TY + 2.4, 0.6), bevel=0.05)
+    party = {"lina": (TX, TY + 2.4, 0, 1.2), "dad": (TX - 5.6, TY + 2.6, 22), "gma": (TX + 5.4, TY + 2.4, -22),
              "noor": (TX - 3.4, TY - 2.2, 25), "kid": (TX + 3.3, TY - 2.3, -25),
              "guard": (TX - 3.4, TY + 4.8, 12), "guard2": (TX + 3.4, TY + 4.9, -12), "mayor": (TX + 9.0, TY - 1.0, -40)}
     LINA_BED = (-3.8, 2.4, 0, 0.85)
     views = {
         # bedroom
-        "lina": dict(cam=(0.6, -8.0, 3.6), look=(0.3, 1.6, 2.9), lens=36, fstop=2.6, light="indoor",
+        "lina": dict(cam=(0.4, -6.6, 3.2), look=(0.3, 1.6, 2.6), lens=34, fstop=2.6, light="indoor",
                      marks={"lina": (0.3, 1.6, -8), "noor": (-3.4, 2.2, 20), "kid": (4.0, 1.0, -30)}),
         "linaclose": dict(cam=(0.4, -4.6, 3.0), look=(0.3, 1.6, 2.7), lens=40, fstop=2.0, light="indoor",
                           marks={"lina": (0.3, 1.6, -8)}),
         "bed": dict(cam=(-2.0, -6.6, 3.4), look=(-3.6, 2.4, 2.9), lens=40, fstop=2.4, light="indoor",
                     marks={"lina": LINA_BED}, poses={"lina": "sit"}),
-        "desk": dict(cam=(2.4, -2.6, 5.2), look=(4.8, 3.4, 3.4), lens=36, fstop=2.4, light="indoor",
+        "desk": dict(cam=(3.4, -4.8, 3.8), look=(4.6, 2.4, 2.7), lens=34, fstop=2.4, light="indoor",
                      marks={"lina": (4.6, 1.8, 0)}),
         "sisters": dict(cam=(0.2, -9.5, 4.8), look=(0.2, 1.6, 4.0), lens=34, light="indoor",
                         marks={"noor": (-1.6, 1.6, 12), "kid": (1.6, 1.4, -12)}),
@@ -135,7 +136,7 @@ def build(k):
         # kitchen party
         "party": dict(cam=(X, -15.5, 6.8), look=(X, 1.5, 3.6), lens=30, light="indoor", marks=party),
         "cake": dict(cam=(X, -3.6, 4.4), look=(X, 0.2, 2.7), lens=40, fstop=2.2, light="indoor", marks=party),
-        "linaparty": dict(cam=(X, -4.2, 4.0), look=(X, 2.4, 3.0), lens=38, fstop=2.2, light="indoor", marks=party),
+        "linaparty": dict(cam=(X, -4.0, 5.4), look=(X, 2.4, 4.3), lens=38, fstop=2.2, light="indoor", marks=party),
         "cup": dict(cam=(X + 1.4, -3.4, 3.4), look=(X + 1.4, -0.8, 2.6), lens=45, fstop=1.8, light="indoor", marks={}),
         "gma": dict(cam=(X + 3.6, -5.0, 5.0), look=(X + 5.2, 2.4, 4.6), lens=40, fstop=2.2, light="indoor", marks=party),
         "dad": dict(cam=(X - 3.8, -5.0, 5.2), look=(X - 5.4, 2.6, 4.7), lens=40, fstop=2.2, light="indoor", marks=party),

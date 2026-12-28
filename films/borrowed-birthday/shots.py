@@ -133,7 +133,7 @@ def build_shots():
                 "noor": dict(mark="noor", pose="stand", face="gasp"), "kid": dict(mark="kid", pose="shock", face="scared"),
                 "lina": lina_hats("scared"), "guard": dict(mark="guard", pose="stand", face="scared"),
                 "guard2": dict(mark="guard2", pose="stand", face="scared"),
-                "mayor": dict(at=(135.0, -1.0, -90), to=(129.0, -1.0), pose="stand", anim="walk", face="set")}
+                "mayor": dict(at=(131.5, -1.5, -90), to=(125.5, -1.5), pose="stand", anim="walk", face="set")}
     shot((27, 0), "home", "party", everyone, fx=candles(6), cam=dict(push=0.08, shake=(tm, 0.2)))
     shot((28, 0), "home", "cake", fx=candles(6), cam=dict(push=0.14), peek=0.9)
     shot((29, 0), "home", "linaparty", {"lina": lina_hats("touched")}, fx=candles(6), cam=dict(push=0.12))
@@ -147,9 +147,9 @@ def build_shots():
     # ---------------------------------------------------------------- 8 · the world after
     shot((35, 0), "town", "square", walkers, fx=[show("party")], cam=dict(push=0.1))
     shot((36, 0), "town", "square", {"kid": dict(mark="kid", pose="arms_up", anim="hop", face="laugh"),
-                                      "noor": dict(mark="noor", pose="arms_up", face="laugh", balloon=True),
+                                      "noor": dict(mark="noor", pose={"arm_l": (OFFER_FWD, 0), "arm_r": (165, 25)}, face="laugh", balloon=True),
                                       "lina": dict(mark="lina", pose="arms_up", anim="hop", face="laugh", hats=2)},
-         fx=[show("party")], cam=dict(dolly=0.45, push=0.08))
+         fx=[show("party")], cam=dict(dolly=0.25, push=0.08))
     # ---------------------------------------------------------------- 9 · the button
     shot((37, 0), "home", "dad", {"dad": dict(mark="dad", pose="stand", face="smirk")}, fx=candles(7), cam=dict(push=0.1))
     shot((38, 0), "home", "dad", {"dad": dict(mark="dad", pose=SHRUG, face="happy")}, fx=candles(7), cam=dict(dolly=0.2, push=0.1))

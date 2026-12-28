@@ -159,57 +159,6 @@ def build(k):
 
     BAL = (0.0, BAL_Y - 0.4, 0, BAL_Z)
 
-    # ------------------------------------------------------------ the prize stage (a prop: only on prize day)
-    stage = k.group("stage", (0, 0, 0))
-    SZ = 1.6                                   # stage top
-    k.add("stg_deck", k.box(15.0, 6.0, SZ), k.mat_tex("tw_stage", "planks", "#b07a48", "#a26d3e", 1.0, plane="xy", c3="#6b4526"),
-          (0, 15.0, SZ / 2), parent=stage, bevel=0.08)
-    k.add("stg_skirt", k.box(15.2, 0.2, SZ - 0.2), k.mat("tw_skirt", "#c0392b", 0.7), (0, 11.95, (SZ - 0.2) / 2), parent=stage)
-    for sx in (-1, 1):
-        k.add("stg_pole", k.cyl(0.18, 8.0, 12), M["iron"], (sx * 6.8, 17.6, SZ + 4.0), parent=stage)
-    k.add("stg_banner", k.box(13.0, 0.2, 2.0), k.mat("tw_banner", "#2f4f8f", 0.6), (0, 17.6, SZ + 6.6), parent=stage, bevel=0.06)
-    k.text("BEST IDEA PRIZE", 1.0, "#ffd400", (0, 17.47, SZ + 6.55), parent=stage, extrude=0.03)
-    for i in range(7):                       # bunting
-        x = -6.0 + i * 2.0
-        k.add("stg_flag", k.cone(0.55, 0.9, 3), k.mat("tw_flag%d" % (i % 3), ("#ffd400", "#ff8fb1", "#7fd38a")[i % 3], 0.6),
-              (x, 17.45, SZ + 5.0), rot=(90, 0, 180), parent=stage)
-
-    # ------------------------------------------------------------ the ice cream truck (built along -Y; yaw 90 drives +X)
-    truck = k.group("truck", (0, -28.0, 0), rot=(0, 0, 90))
-    pink = k.mat("tk_pink", "#ff8fb1", 0.35)
-    cream = k.mat("tk_cream", "#fff3e0", 0.5)
-    glass = k.mat("tk_glass", "#2c3e55", 0.15)
-    blk = k.mat("tk_black", "#1b1b1f", 0.5)
-    k.add("tk_low", k.box(5.6, 12.0, 3.0), pink, (0, 0, 2.3), parent=truck, bevel=0.3)
-    k.add("tk_box", k.box(5.6, 8.0, 3.4), cream, (0, 1.8, 5.4), parent=truck, bevel=0.25)
-    k.add("tk_cab", k.box(5.2, 3.6, 2.6), pink, (0, -3.9, 4.9), parent=truck, bevel=0.25)
-    k.add("tk_wind", k.box(4.6, 0.2, 1.6), glass, (0, -5.72, 5.0), parent=truck)
-    k.add("tk_side_win", k.box(0.2, 2.4, 1.5), glass, (-2.65, -3.9, 5.1), parent=truck)
-    k.add("tk_serve", k.box(0.2, 4.2, 2.0), k.mat("tk_serve", "#3a2a3a", 0.4), (-2.82, 2.0, 5.6), parent=truck)
-    k.add("tk_awning", k.box(1.2, 4.8, 0.2), k.mat_tex("tk_awn", "stripes", "#ff8fb1", "#ffffff", 2.0, plane="xy"),
-          (-3.3, 2.0, 6.9), rot=(0, -18, 0), parent=truck)
-    k.text("ICE CREAM", 0.85, "#d7266b", (-2.82, 1.4, 3.0), rot=(90, 0, -90), parent=truck, extrude=0.04)
-    for sx in (-1, 1):
-        for sy in (-1, 1):
-            k.add("tk_wheel", k.cyl(1.05, 0.9, 20), blk, (sx * 2.6, sy * 3.8 - 0.4, 1.05), rot=(0, 90, 0), parent=truck, bevel=0.15)
-    # the giant cone on the roof
-    k.add("tk_cone", k.cone(1.0, 2.6, 20), k.mat("tk_waffle", "#d9a35a", 0.7), (0, 2.2, 8.4), rot=(180, 0, 0), parent=truck)
-    k.add("tk_scoop", k.ball(1.25), k.mat("tk_scoop", "#ffd0e0", 0.6), (0, 2.2, 10.1), parent=truck, smooth=True)
-    k.add("tk_cherry", k.ball(0.35), k.mat("tk_cherry", "#d7262b", 0.3), (0, 2.2, 11.4), parent=truck, smooth=True)
-    # the speaker horn (opens forward)
-    k.add("tk_horn", k.cone(0.3, 1.4, 16, r2=0.85), k.mat("tk_horn", "#c8ccd4", 0.3), (0, -1.4, 7.9), rot=(90, 0, 0), parent=truck)
-    mute = k.group("mute", (-1.0, -1.6, 7.9), parent=truck)
-    red = k.mat("tk_red", "#e0262b", 0.4)
-    for a in (45, -45):
-        k.add("tk_x", k.box(0.16, 2.2, 0.34), red, (0, 0, 0), rot=(a, 0, 0), parent=mute)
-    notes = k.group("notes", (-1.6, -0.6, 9.0), parent=truck)
-    nm = k.mat("tk_note", "#2b2b7a", 0.4)
-    for i, (y, z, s) in enumerate(((0.0, 0.0, 1.0), (-1.2, 0.9, 0.8), (-2.3, 0.2, 1.1), (1.2, 1.1, 0.9))):
-        n = k.group("note", (0, y, z), parent=notes)
-        k.add("note_head", k.ball(0.32 * s, 1, 1.3, 0.9), nm, (0, 0, 0), rot=(25, 0, 0), parent=n, smooth=True)
-        k.add("note_stem", k.box(0.08, 0.08, 1.2 * s), nm, (0, 0.28 * s, 0.6 * s), parent=n)
-        k.add("note_flag", k.box(0.08, 0.45 * s, 0.14), nm, (0, 0.5 * s, 1.15 * s), rot=(-30, 0, 0), parent=n)
-
     # ------------------------------------------------------------ the town's one (very small) cake oven, on a plinth east of the fountain
     ox, oy = 9.0, -12.0
     k.add("ov_plinth", k.box(3.2, 3.2, 3.0), M["stone"], (ox, oy, 1.5), bevel=0.1)
@@ -251,6 +200,7 @@ def build(k):
                   rot=(90, 0, 180), parent=party)
         k.add("pt_line", k.box(56, 0.06, 0.06), k.mat("pt_string", "#f2f2f2", 0.6), (0, y, 9.5), parent=party)
 
+    SZ = 1.6
     STAGE = lambda x, y, yaw: (x, y, yaw, SZ)
     crowd = {"c1": (-4.5, 7.6, 180), "c2": (-1.5, 7.6, 180), "dad": (1.5, 7.6, 180), "c4": (4.5, 7.6, 180),
              "c5": (-3.0, 5.0, 180), "kid": (0.0, 5.2, 180), "c7": (3.0, 5.0, 180)}
@@ -282,12 +232,12 @@ def build(k):
         "ovenclose": dict(cam=(8.3, -16.6, 5.2), look=(9.0, -12.0, 3.7), lens=40, fstop=2.0, light="day", marks={}),
         "square": dict(cam=(0, -46.0, 7.5), look=(0, -12.0, 5.0), lens=30, light="day",
                        marks={"p1": (-6.0, -24, 10), "p2": (6.0, -26, -15), "p3": (12.0, -18, 160), "p4": (-12.0, -16, 200),
-                              "kid": (-2.0, -30.5, 0), "noor": (1.2, -30.0, 0), "lina": (-0.4, -32.0, 0)}),
+                              "kid": (-2.2, -22.5, 0), "noor": (1.4, -22.0, 0), "lina": (-0.4, -24.0, 0)}),
         "crowd": dict(cam=(0, 13.0, 6.2), look=(0, 5.0, 3.4), lens=30, light="day", marks=crowd),
         "dadclose": dict(cam=(1.9, 11.4, 4.6), look=(1.5, 7.6, 4.3), lens=42, fstop=2.2, light="day", marks=crowd),
     }
     anchors = {"truck_a": (-52.0, -28.0, 0.0, 90), "truck_b": (52.0, -28.0, 0.0, 90), "truck_park": (0.0, -28.0, 0.0, 90),
                "truck_mid": (-1.0, -28.0, 0.0, 90)}
-    props = {"rule": rule, "fine": fine, "party": party, "stage": stage, "truck": truck, "mute": mute, "notes": notes, "ear": ear}
+    props = {"rule": rule, "fine": fine, "party": party, "ear": ear}
     props.update(clock_hands)
     return {"views": views, "props": props, "anchors": anchors}
