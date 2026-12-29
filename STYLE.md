@@ -3,6 +3,10 @@
 ## The user's notes (newest first; these outrank everything below)
 <!-- the style-note skill adds dated rules here, e.g. "2026-12-01 · Always end on a wide shot." -->
 - 2026-12-28 · **Always deliver a fully animated video** (a real motion render with walking, gestures and camera moves), never a stills animatic. Stills are only for checking shots before the render.
+- 2026-12-29 · **Reem is the white-hijab girl** from the user's own avatar (called Noor in the first films). Keep her look (white hijab, rosy cheeks, happy squeezed-eye smile); her clothes colours may change.
+- 2026-12-29 · **Characters talk.** Tell the story through dialogue as well as narration: each speaking character has their own voice, their mouth moves, and they act while they talk.
+- 2026-12-29 · **New, varied character looks**: different faces, hairstyles, outfits, accessories and heights. Don't reuse the first films' cast designs.
+- 2026-12-29 · **Higher quality** and more lively animation is wanted; render as sharp as the machine allows.
 
 ## Format
 - **9:16, 1080×1920, 60 frames per second**, H.264, levelled to −14 LUFS with peaks under −1.5 dBFS.

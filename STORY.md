@@ -7,7 +7,7 @@ a way of thinking, and write your own world every time.
 ## The shape
 | Part | Share | What happens |
 |---|---|---|
-| **1 · The rule** | line 1 | "In this town / world / school, …" and one absurd rule, stated flatly as a fact |
+| **1 · The hook** | line 1 | A hook that is NOT "In this town…" (user note 2026-12-29): a confession, a line of dialogue, a strange moment. The impossible rule or problem can come in line 2 or 3 |
 | **2 · The mechanic** | line 2 | begins **"You see,"** and says how the rule works. After this line nobody needs anything explained |
 | **3 · The world tour** | to about 30 % | a fast run of gags showing how people live with the rule. Usually three, usually family ("My uncle…", "My little brother…"), each closed by a deadpan aside ("It didn't even stop.", "He's four.") |
 | **4 · The narrator and one person** | to about 45 % | first person, a kid. One friend, sibling or stranger they care about. A deadline arrives ("Tomorrow.") |
