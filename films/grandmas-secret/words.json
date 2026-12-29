@@ -1,0 +1,1241 @@
+[
+{
+"word": "My",
+"line": 0,
+"take": 0,
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "grandma",
+"line": 0,
+"take": 0,
+"start": 0.14,
+"end": 0.48
+},
+{
+"word": "has",
+"line": 0,
+"take": 0,
+"start": 0.48,
+"end": 0.76
+},
+{
+"word": "been",
+"line": 0,
+"take": 0,
+"start": 0.76,
+"end": 0.9
+},
+{
+"word": "lying",
+"line": 0,
+"take": 0,
+"start": 0.9,
+"end": 1.12
+},
+{
+"word": "to",
+"line": 0,
+"take": 0,
+"start": 1.12,
+"end": 1.28
+},
+{
+"word": "us",
+"line": 0,
+"take": 0,
+"start": 1.28,
+"end": 1.44
+},
+{
+"word": "for",
+"line": 0,
+"take": 0,
+"start": 1.44,
+"end": 1.6
+},
+{
+"word": "eleven",
+"line": 0,
+"take": 0,
+"start": 1.6,
+"end": 1.82
+},
+{
+"word": "years.",
+"line": 0,
+"take": 0,
+"start": 1.82,
+"end": 2.22
+},
+{
+"word": "Her",
+"line": 1,
+"take": 1,
+"start": 2.48,
+"end": 2.66
+},
+{
+"word": "cookies",
+"line": 1,
+"take": 1,
+"start": 2.66,
+"end": 2.96
+},
+{
+"word": "come",
+"line": 1,
+"take": 1,
+"start": 2.96,
+"end": 3.22
+},
+{
+"word": "from",
+"line": 1,
+"take": 1,
+"start": 3.22,
+"end": 3.36
+},
+{
+"word": "a",
+"line": 1,
+"take": 1,
+"start": 3.36,
+"end": 3.46
+},
+{
+"word": "box.",
+"line": 1,
+"take": 1,
+"start": 3.46,
+"end": 3.82
+},
+{
+"word": "Reem",
+"line": 2,
+"take": 2,
+"start": 4.1,
+"end": 4.48
+},
+{
+"word": "found",
+"line": 2,
+"take": 2,
+"start": 4.48,
+"end": 4.78
+},
+{
+"word": "the",
+"line": 2,
+"take": 2,
+"start": 4.78,
+"end": 4.9
+},
+{
+"word": "proof",
+"line": 2,
+"take": 2,
+"start": 4.9,
+"end": 5.14
+},
+{
+"word": "in",
+"line": 2,
+"take": 2,
+"start": 5.14,
+"end": 5.28
+},
+{
+"word": "the",
+"line": 2,
+"take": 2,
+"start": 5.28,
+"end": 5.36
+},
+{
+"word": "recycling.",
+"line": 2,
+"take": 2,
+"start": 5.36,
+"end": 5.8
+},
+{
+"word": "\"Granny",
+"line": 3,
+"take": 3,
+"start": 6.18,
+"end": 6.44
+},
+{
+"word": "Bea's",
+"line": 3,
+"take": 3,
+"start": 6.44,
+"end": 6.74
+},
+{
+"word": "Bakery.\"",
+"line": 3,
+"take": 3,
+"start": 6.74,
+"end": 7.02
+},
+{
+"word": "Our",
+"line": 4,
+"take": 3,
+"start": 7.34,
+"end": 7.42
+},
+{
+"word": "grandma's",
+"line": 4,
+"take": 3,
+"start": 7.42,
+"end": 7.88
+},
+{
+"word": "name",
+"line": 4,
+"take": 3,
+"start": 7.88,
+"end": 8.06
+},
+{
+"word": "is",
+"line": 4,
+"take": 3,
+"start": 8.06,
+"end": 8.24
+},
+{
+"word": "Huda.",
+"line": 4,
+"take": 3,
+"start": 8.24,
+"end": 8.44
+},
+{
+"word": "So",
+"line": 5,
+"take": 4,
+"start": 8.72,
+"end": 8.9
+},
+{
+"word": "we",
+"line": 5,
+"take": 4,
+"start": 8.9,
+"end": 9.0
+},
+{
+"word": "planned",
+"line": 5,
+"take": 4,
+"start": 9.0,
+"end": 9.2
+},
+{
+"word": "a",
+"line": 5,
+"take": 4,
+"start": 9.2,
+"end": 9.34
+},
+{
+"word": "stakeout.",
+"line": 5,
+"take": 4,
+"start": 9.34,
+"end": 9.82
+},
+{
+"word": "Walkie-talkies?",
+"line": 6,
+"take": 5,
+"start": 10.08,
+"end": 10.88
+},
+{
+"word": "Check.",
+"line": 7,
+"take": 6,
+"start": 11.14,
+"end": 11.4
+},
+{
+"word": "Fake",
+"line": 8,
+"take": 7,
+"start": 11.74,
+"end": 11.92
+},
+{
+"word": "mustaches?",
+"line": 8,
+"take": 7,
+"start": 11.92,
+"end": 12.46
+},
+{
+"word": "Why?",
+"line": 9,
+"take": 8,
+"start": 12.88,
+"end": 13.18
+},
+{
+"word": "Check.",
+"line": 10,
+"take": 9,
+"start": 13.46,
+"end": 13.7
+},
+{
+"word": "Sunday.",
+"line": 11,
+"take": 10,
+"start": 14.12,
+"end": 14.42
+},
+{
+"word": "Cookie",
+"line": 12,
+"take": 10,
+"start": 14.42,
+"end": 14.66
+},
+{
+"word": "day.",
+"line": 12,
+"take": 10,
+"start": 14.66,
+"end": 14.92
+},
+{
+"word": "Grandma",
+"line": 13,
+"take": 10,
+"start": 15.14,
+"end": 15.4
+},
+{
+"word": "said",
+"line": 13,
+"take": 10,
+"start": 15.4,
+"end": 15.64
+},
+{
+"word": "she",
+"line": 13,
+"take": 10,
+"start": 15.64,
+"end": 15.78
+},
+{
+"word": "was",
+"line": 13,
+"take": 10,
+"start": 15.78,
+"end": 15.88
+},
+{
+"word": "going",
+"line": 13,
+"take": 10,
+"start": 15.88,
+"end": 16.04
+},
+{
+"word": "out",
+"line": 13,
+"take": 10,
+"start": 16.04,
+"end": 16.2
+},
+{
+"word": "for",
+"line": 13,
+"take": 10,
+"start": 16.2,
+"end": 16.34
+},
+{
+"word": "flour.",
+"line": 13,
+"take": 10,
+"start": 16.34,
+"end": 16.64
+},
+{
+"word": "We",
+"line": 14,
+"take": 11,
+"start": 16.9,
+"end": 17.08
+},
+{
+"word": "followed",
+"line": 14,
+"take": 11,
+"start": 17.08,
+"end": 17.4
+},
+{
+"word": "her.",
+"line": 14,
+"take": 11,
+"start": 17.4,
+"end": 17.54
+},
+{
+"word": "Behind",
+"line": 15,
+"take": 11,
+"start": 17.54,
+"end": 17.76
+},
+{
+"word": "a",
+"line": 15,
+"take": 11,
+"start": 17.76,
+"end": 17.9
+},
+{
+"word": "bush.",
+"line": 15,
+"take": 11,
+"start": 17.9,
+"end": 18.12
+},
+{
+"word": "Behind",
+"line": 16,
+"take": 11,
+"start": 18.28,
+"end": 18.42
+},
+{
+"word": "a",
+"line": 16,
+"take": 11,
+"start": 18.42,
+"end": 18.54
+},
+{
+"word": "mailbox.",
+"line": 16,
+"take": 11,
+"start": 18.54,
+"end": 18.88
+},
+{
+"word": "Behind",
+"line": 17,
+"take": 11,
+"start": 19.1,
+"end": 19.24
+},
+{
+"word": "a",
+"line": 17,
+"take": 11,
+"start": 19.24,
+"end": 19.36
+},
+{
+"word": "very",
+"line": 17,
+"take": 11,
+"start": 19.36,
+"end": 19.52
+},
+{
+"word": "confused",
+"line": 17,
+"take": 11,
+"start": 19.52,
+"end": 19.96
+},
+{
+"word": "dog.",
+"line": 17,
+"take": 11,
+"start": 19.96,
+"end": 20.28
+},
+{
+"word": "She",
+"line": 18,
+"take": 12,
+"start": 20.46,
+"end": 20.64
+},
+{
+"word": "walked",
+"line": 18,
+"take": 12,
+"start": 20.64,
+"end": 20.86
+},
+{
+"word": "straight",
+"line": 18,
+"take": 12,
+"start": 20.86,
+"end": 21.14
+},
+{
+"word": "into",
+"line": 18,
+"take": 12,
+"start": 21.14,
+"end": 21.32
+},
+{
+"word": "the",
+"line": 18,
+"take": 12,
+"start": 21.32,
+"end": 21.42
+},
+{
+"word": "bakery.",
+"line": 18,
+"take": 12,
+"start": 21.42,
+"end": 21.78
+},
+{
+"word": "Gotcha!",
+"line": 19,
+"take": 13,
+"start": 22.22,
+"end": 22.56
+},
+{
+"word": "Ahh!",
+"line": 20,
+"take": 14,
+"start": 22.92,
+"end": 23.2
+},
+{
+"word": "Who",
+"line": 21,
+"take": 14,
+"start": 23.2,
+"end": 23.38
+},
+{
+"word": "are",
+"line": 21,
+"take": 14,
+"start": 23.38,
+"end": 23.6
+},
+{
+"word": "you?",
+"line": 21,
+"take": 14,
+"start": 23.6,
+"end": 23.94
+},
+{
+"word": "It's",
+"line": 22,
+"take": 15,
+"start": 24.1,
+"end": 24.38
+},
+{
+"word": "us.",
+"line": 22,
+"take": 15,
+"start": 24.38,
+"end": 24.58
+},
+{
+"word": "Mustaches.",
+"line": 23,
+"take": 15,
+"start": 24.78,
+"end": 25.26
+},
+{
+"word": "Same",
+"line": 24,
+"take": 16,
+"start": 25.62,
+"end": 25.88
+},
+{
+"word": "as",
+"line": 24,
+"take": 16,
+"start": 25.88,
+"end": 26.04
+},
+{
+"word": "always,",
+"line": 24,
+"take": 16,
+"start": 26.04,
+"end": 26.44
+},
+{
+"word": "Huda?",
+"line": 24,
+"take": 16,
+"start": 26.62,
+"end": 26.78
+},
+{
+"word": "Grandma",
+"line": 25,
+"take": 17,
+"start": 26.96,
+"end": 27.3
+},
+{
+"word": "sat",
+"line": 25,
+"take": 17,
+"start": 27.3,
+"end": 27.6
+},
+{
+"word": "down",
+"line": 25,
+"take": 17,
+"start": 27.6,
+"end": 27.82
+},
+{
+"word": "on",
+"line": 25,
+"take": 17,
+"start": 27.82,
+"end": 27.96
+},
+{
+"word": "the",
+"line": 25,
+"take": 17,
+"start": 27.96,
+"end": 28.04
+},
+{
+"word": "bench",
+"line": 25,
+"take": 17,
+"start": 28.04,
+"end": 28.26
+},
+{
+"word": "outside.",
+"line": 25,
+"take": 17,
+"start": 28.26,
+"end": 28.64
+},
+{
+"word": "I",
+"line": 26,
+"take": 18,
+"start": 28.64,
+"end": 29.16
+},
+{
+"word": "can't",
+"line": 26,
+"take": 18,
+"start": 29.16,
+"end": 29.42
+},
+{
+"word": "cook.",
+"line": 26,
+"take": 18,
+"start": 29.42,
+"end": 29.66
+},
+{
+"word": "I",
+"line": 27,
+"take": 18,
+"start": 29.78,
+"end": 29.84
+},
+{
+"word": "never",
+"line": 27,
+"take": 18,
+"start": 29.84,
+"end": 30.02
+},
+{
+"word": "could.",
+"line": 27,
+"take": 18,
+"start": 30.02,
+"end": 30.32
+},
+{
+"word": "I",
+"line": 28,
+"take": 18,
+"start": 30.52,
+"end": 30.64
+},
+{
+"word": "once",
+"line": 28,
+"take": 18,
+"start": 30.64,
+"end": 30.82
+},
+{
+"word": "burned",
+"line": 28,
+"take": 18,
+"start": 30.82,
+"end": 31.1
+},
+{
+"word": "water.",
+"line": 28,
+"take": 18,
+"start": 31.1,
+"end": 31.48
+},
+{
+"word": "But",
+"line": 29,
+"take": 19,
+"start": 31.72,
+"end": 31.88
+},
+{
+"word": "you",
+"line": 29,
+"take": 19,
+"start": 31.88,
+"end": 32.02
+},
+{
+"word": "two",
+"line": 29,
+"take": 19,
+"start": 32.02,
+"end": 32.18
+},
+{
+"word": "loved",
+"line": 29,
+"take": 19,
+"start": 32.18,
+"end": 32.48
+},
+{
+"word": "those",
+"line": 29,
+"take": 19,
+"start": 32.48,
+"end": 32.72
+},
+{
+"word": "cookies",
+"line": 29,
+"take": 19,
+"start": 32.72,
+"end": 33.02
+},
+{
+"word": "so",
+"line": 29,
+"take": 19,
+"start": 33.02,
+"end": 33.28
+},
+{
+"word": "much.",
+"line": 29,
+"take": 19,
+"start": 33.28,
+"end": 33.62
+},
+{
+"word": "And",
+"line": 30,
+"take": 19,
+"start": 33.76,
+"end": 33.96
+},
+{
+"word": "I",
+"line": 30,
+"take": 19,
+"start": 33.96,
+"end": 34.08
+},
+{
+"word": "loved",
+"line": 30,
+"take": 19,
+"start": 34.08,
+"end": 34.36
+},
+{
+"word": "watching",
+"line": 30,
+"take": 19,
+"start": 34.36,
+"end": 34.72
+},
+{
+"word": "you",
+"line": 30,
+"take": 19,
+"start": 34.72,
+"end": 34.88
+},
+{
+"word": "love",
+"line": 30,
+"take": 19,
+"start": 34.88,
+"end": 35.08
+},
+{
+"word": "them.",
+"line": 30,
+"take": 19,
+"start": 35.08,
+"end": 35.3
+},
+{
+"word": "Reem",
+"line": 31,
+"take": 20,
+"start": 35.64,
+"end": 35.96
+},
+{
+"word": "took",
+"line": 31,
+"take": 20,
+"start": 35.96,
+"end": 36.16
+},
+{
+"word": "off",
+"line": 31,
+"take": 20,
+"start": 36.16,
+"end": 36.38
+},
+{
+"word": "her",
+"line": 31,
+"take": 20,
+"start": 36.38,
+"end": 36.46
+},
+{
+"word": "mustache.",
+"line": 31,
+"take": 20,
+"start": 36.46,
+"end": 36.78
+},
+{
+"word": "Then",
+"line": 32,
+"take": 21,
+"start": 37.18,
+"end": 37.38
+},
+{
+"word": "let's",
+"line": 32,
+"take": 21,
+"start": 37.38,
+"end": 37.72
+},
+{
+"word": "make",
+"line": 32,
+"take": 21,
+"start": 37.72,
+"end": 37.88
+},
+{
+"word": "our",
+"line": 32,
+"take": 21,
+"start": 37.88,
+"end": 38.02
+},
+{
+"word": "own.",
+"line": 32,
+"take": 21,
+"start": 38.02,
+"end": 38.26
+},
+{
+"word": "It",
+"line": 33,
+"take": 22,
+"start": 38.5,
+"end": 38.66
+},
+{
+"word": "took",
+"line": 33,
+"take": 22,
+"start": 38.66,
+"end": 38.82
+},
+{
+"word": "four",
+"line": 33,
+"take": 22,
+"start": 38.82,
+"end": 39.06
+},
+{
+"word": "tries.",
+"line": 33,
+"take": 22,
+"start": 39.06,
+"end": 39.44
+},
+{
+"word": "The",
+"line": 34,
+"take": 23,
+"start": 39.72,
+"end": 39.88
+},
+{
+"word": "first",
+"line": 34,
+"take": 23,
+"start": 39.88,
+"end": 40.1
+},
+{
+"word": "batch",
+"line": 34,
+"take": 23,
+"start": 40.1,
+"end": 40.34
+},
+{
+"word": "was",
+"line": 34,
+"take": 23,
+"start": 40.34,
+"end": 40.52
+},
+{
+"word": "black.",
+"line": 34,
+"take": 23,
+"start": 40.52,
+"end": 40.8
+},
+{
+"word": "The",
+"line": 35,
+"take": 23,
+"start": 40.94,
+"end": 41.02
+},
+{
+"word": "second",
+"line": 35,
+"take": 23,
+"start": 41.02,
+"end": 41.24
+},
+{
+"word": "batch",
+"line": 35,
+"take": 23,
+"start": 41.24,
+"end": 41.46
+},
+{
+"word": "was",
+"line": 35,
+"take": 23,
+"start": 41.46,
+"end": 41.62
+},
+{
+"word": "soup.",
+"line": 35,
+"take": 23,
+"start": 41.62,
+"end": 41.88
+},
+{
+"word": "The",
+"line": 36,
+"take": 23,
+"start": 42.04,
+"end": 42.16
+},
+{
+"word": "third",
+"line": 36,
+"take": 23,
+"start": 42.16,
+"end": 42.32
+},
+{
+"word": "batch",
+"line": 36,
+"take": 23,
+"start": 42.32,
+"end": 42.6
+},
+{
+"word": "set",
+"line": 36,
+"take": 23,
+"start": 42.6,
+"end": 42.78
+},
+{
+"word": "off",
+"line": 36,
+"take": 23,
+"start": 42.78,
+"end": 42.9
+},
+{
+"word": "the",
+"line": 36,
+"take": 23,
+"start": 42.9,
+"end": 43.02
+},
+{
+"word": "fire",
+"line": 36,
+"take": 23,
+"start": 43.02,
+"end": 43.22
+},
+{
+"word": "alarm.",
+"line": 36,
+"take": 23,
+"start": 43.22,
+"end": 43.6
+},
+{
+"word": "The",
+"line": 37,
+"take": 24,
+"start": 43.78,
+"end": 43.94
+},
+{
+"word": "fourth",
+"line": 37,
+"take": 24,
+"start": 43.94,
+"end": 44.14
+},
+{
+"word": "batch",
+"line": 37,
+"take": 24,
+"start": 44.14,
+"end": 44.38
+},
+{
+"word": "was...",
+"line": 37,
+"take": 24,
+"start": 44.38,
+"end": 44.64
+},
+{
+"word": "still",
+"line": 38,
+"take": 24,
+"start": 44.64,
+"end": 44.9
+},
+{
+"word": "pretty",
+"line": 38,
+"take": 24,
+"start": 44.9,
+"end": 45.12
+},
+{
+"word": "bad.",
+"line": 38,
+"take": 24,
+"start": 45.12,
+"end": 45.4
+},
+{
+"word": "Best",
+"line": 39,
+"take": 25,
+"start": 45.72,
+"end": 45.98
+},
+{
+"word": "cookies",
+"line": 39,
+"take": 25,
+"start": 45.98,
+"end": 46.4
+},
+{
+"word": "I",
+"line": 39,
+"take": 25,
+"start": 46.4,
+"end": 46.6
+},
+{
+"word": "ever",
+"line": 39,
+"take": 25,
+"start": 46.6,
+"end": 46.82
+},
+{
+"word": "ate.",
+"line": 39,
+"take": 25,
+"start": 46.82,
+"end": 47.18
+},
+{
+"word": "Now",
+"line": 40,
+"take": 26,
+"start": 47.46,
+"end": 47.6
+},
+{
+"word": "it",
+"line": 40,
+"take": 26,
+"start": 47.6,
+"end": 47.76
+},
+{
+"word": "really",
+"line": 40,
+"take": 26,
+"start": 47.76,
+"end": 48.02
+},
+{
+"word": "is",
+"line": 40,
+"take": 26,
+"start": 48.02,
+"end": 48.22
+},
+{
+"word": "a",
+"line": 40,
+"take": 26,
+"start": 48.22,
+"end": 48.32
+},
+{
+"word": "secret",
+"line": 40,
+"take": 26,
+"start": 48.32,
+"end": 48.6
+},
+{
+"word": "family",
+"line": 40,
+"take": 26,
+"start": 48.6,
+"end": 48.92
+},
+{
+"word": "recipe.",
+"line": 40,
+"take": 26,
+"start": 48.92,
+"end": 49.32
+},
+{
+"word": "Step",
+"line": 41,
+"take": 27,
+"start": 49.7,
+"end": 49.9
+},
+{
+"word": "one:",
+"line": 41,
+"take": 27,
+"start": 49.9,
+"end": 50.12
+},
+{
+"word": "buy",
+"line": 42,
+"take": 27,
+"start": 50.12,
+"end": 50.28
+},
+{
+"word": "the",
+"line": 42,
+"take": 27,
+"start": 50.28,
+"end": 50.4
+},
+{
+"word": "box.",
+"line": 42,
+"take": 27,
+"start": 50.4,
+"end": 50.76
+},
+{
+"word": "Just",
+"line": 43,
+"take": 27,
+"start": 50.96,
+"end": 51.24
+},
+{
+"word": "in",
+"line": 43,
+"take": 27,
+"start": 51.24,
+"end": 51.36
+},
+{
+"word": "case.",
+"line": 43,
+"take": 27,
+"start": 51.36,
+"end": 51.54
+}
+]
