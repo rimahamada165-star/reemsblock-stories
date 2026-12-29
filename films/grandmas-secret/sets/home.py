@@ -59,11 +59,13 @@ def build(k):
     k.add("alarm_dot", k.ball(0.16), k.mat("kh_alarmdot", "#5a1010", 0.4), (-1.0, 6.78, 14.2), smooth=True)
     on = k.group("alarm_on", (0, 0, 0))
     k.add("alarm_led", k.ball(0.32), k.mat("kh_led", "#ff2020", 0.3, emit=40.0), (-1.0, 6.72, 14.2), parent=on, smooth=True)
+    props["alarm_on"] = on
+    on = k.group("smoke", (0, 0, 0))
     sm = k.mat("kh_smoke", "#8d8a86", 0.95)
     for i in range(16):
         x = -8 + i * 1.6
         k.add("smoke", k.ball(1.4 + 0.5 * (i % 3), 1.3, 1, 0.8), sm, (x, 4.0 - (i % 4), 11.5 + 1.2 * math.sin(i * 1.3)), parent=on, smooth=True)
-    props["alarm_on"] = on
+    props["smoke"] = on
     # the recycling bin with the shop box poking out
     k.add("bin", k.box(2.6, 2.0, 3.2), k.mat("kh_bin", "#2f7fd8", 0.5), (-4.4, 5.4, 1.6), bevel=0.15)
     k.add("bin_rim", k.box(2.8, 2.2, 0.25), k.mat("kh_binrim", "#2569b8", 0.5), (-4.4, 5.4, 3.2), bevel=0.08)
@@ -107,7 +109,7 @@ def build(k):
         "gma": dict(cam=(0.8, -3.6, 5.6), look=(1.2, 4.6, 4.6), lens=42, fstop=2.2, light="indoor", marks=table),
         "reem": dict(cam=(-3.4, -6.6, 5.0), look=(-4.6, 1.2, 4.5), lens=44, fstop=2.2, light="indoor", marks=table),
         "sami": dict(cam=(3.6, -5.6, 3.9), look=(4.6, 0.8, 3.6), lens=44, fstop=2.2, light="indoor", marks=table),
-        "duo": dict(cam=(0.0, -10.5, 4.8), look=(0.0, -1.4, 3.9), lens=38, fstop=2.6, light="indoor", marks=duo),
+        "duo": dict(cam=(-0.4, -11.5, 4.8), look=(-0.2, -1.4, 3.9), lens=38, fstop=2.6, light="indoor", marks=duo),
         "duo_reem": dict(cam=(-1.2, -6.0, 5.0), look=(-1.9, -1.4, 4.5), lens=46, fstop=2.0, light="indoor", marks=duo),
         "duo_sami": dict(cam=(1.3, -5.2, 3.9), look=(1.9, -1.6, 3.6), lens=46, fstop=2.0, light="indoor", marks=duo),
         "bin": dict(cam=(-3.0, -1.6, 4.8), look=(-4.5, 5.3, 2.9), lens=42, fstop=2.0, light="indoor", marks={}),

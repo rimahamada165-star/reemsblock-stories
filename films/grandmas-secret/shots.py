@@ -25,7 +25,7 @@ CAST = {
 }
 
 # poses this film needs (arm = (forward, sideways lift))
-HOLD_W = {"arm_r": (105, 30), "head": (0, -6, 0)}          # walkie at the face
+HOLD_W = {"arm_r": (100, 0), "arm_l": (0, 6), "head": (4, 0, 0)}          # walkie at the face
 HOLD_C = {"arm_r": (120, 20)}                              # a cookie held out
 HOLD_B = {"arm_r": (80, 0)}                              # the box held out
 SHRUG = {"arm_l": (34, 52), "arm_r": (34, 52), "head": (0, 10, 0)}
@@ -84,9 +84,9 @@ def build_shots():
                                  "sami": dict(mark="sami", pose="proud", face="smirk")},
          cam=dict(dolly=0.15, push=0.14))
     # ---- 6  REEM: Walkie-talkies?
-    shot((6, 0), "home", "duo_reem", {"reem": dict(mark="reem", pose=HOLD_W, face="set", hold="walkie")}, cam=dict(push=0.1))
+    shot((6, 0), "home", "duo", {"reem": dict(mark="reem", pose=HOLD_W, face="set", hold="walkie"), "sami": dict(mark="sami", pose="stand", face="smirk")}, cam=dict(dolly=-0.15, push=0.12))
     # ---- 7  Check.
-    shot((7, 0), "home", "duo_sami", {"sami": dict(mark="sami", pose=HOLD_W, face="set", hold="walkie")}, cam=dict(push=0.08))
+    shot((7, 0), "home", "duo", {"reem": dict(mark="reem", pose=HOLD_W, face="set", hold="walkie"), "sami": dict(mark="sami", pose=HOLD_W, face="set", hold="walkie")}, cam=dict(dolly=-0.05, push=0.1))
     # ---- 8  REEM: Fake mustaches?
     shot((8, 0), "home", "duo_reem", {"reem": dict(mark="reem", pose={"arm_r": (150, 10), "head": (-4, 6, 0)}, face="smirk", **st_on)},
          cam=dict(push=0.1))
@@ -171,11 +171,11 @@ def build_shots():
     # ---- 35 The second batch was soup.
     shot((35, 0), "table", "tray2", cam=dict(push=0.16))
     # ---- 36 The third batch set off the fire alarm.
-    shot((36, 0), "home", "alarm", cam=dict(push=0.1, shake=(T(36, 4), 0.15)), fx=[show("alarm_on", T(36, 4))], peek=0.9)
-    shot((36, 5), "home", "bake", {"huda": dict(mark="gma", pose=HANDS_FACE, anim="tremble", face="scared"),
+    shot((36, 0), "home", "alarm", cam=dict(push=0.1, shake=(T(36, 4), 0.15)), fx=[show("alarm_on", T(36, 3))], peek=0.9)
+    shot((36, 6), "home", "bake", {"huda": dict(mark="gma", pose=HANDS_FACE, anim="tremble", face="scared"),
                                    "reem": dict(mark="reem", pose="panic", anim="hop", face="yell"),
                                    "sami": dict(mark="sami", pose="panic", anim="hop", face="scared")},
-         cam=dict(shake=(T(36, 5), 0.2)), fx=[show("alarm_on", 0)])
+         cam=dict(shake=(T(36, 6), 0.2)), fx=[show("alarm_on", 0), show("smoke", 0)])
     # ---- 37 The fourth batch was...
     shot((37, 0), "table", "tray4", cam=dict(push=0.12))
     # ---- 38 still pretty bad.

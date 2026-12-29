@@ -159,7 +159,7 @@ def dog(D):
 
 
 # ---------------------------------------------------------------- hand props: hold="walkie" | "cookie" | "box" | "bag"
-HOLD_FWD = {"walkie": 105, "cookie": 120, "box": 80, "bag": 0}     # the arm's forward angle the prop is levelled for
+HOLD_FWD = {"walkie": 100, "cookie": 120, "box": 80, "bag": 0}     # the arm's forward angle the prop is levelled for
 
 
 def hand_props(D, who, kinds):
@@ -170,9 +170,9 @@ def hand_props(D, who, kinds):
         hand = av.hand_l if kind == "bag" else av.hand_r
         g = k.group("hold_%s_%s" % (kind, who), (0, 0, 0), rot=(HOLD_FWD[kind], 0, 0), parent=hand)
         if kind == "walkie":
-            k.add("wk_body", k.box(0.55, 0.32, 1.0), k.mat("wk_body", "#ffcf2e", 0.4), (0, -0.35, 0.35), parent=g, bevel=0.08)
-            k.add("wk_grill", k.box(0.4, 0.05, 0.4), k.mat("wk_grill", "#2a2a30", 0.5), (0, -0.53, 0.45), parent=g)
-            k.add("wk_ant", k.cyl(0.05, 0.8, 8), k.mat("wk_ant", "#2a2a30", 0.4), (0.18, -0.35, 1.2), parent=g)
+            k.add("wk_body", k.box(0.42, 0.26, 0.8), k.mat("wk_body", "#ffcf2e", 0.4), (0, -0.35, 0.35), parent=g, bevel=0.08)
+            k.add("wk_grill", k.box(0.3, 0.05, 0.3), k.mat("wk_grill", "#2a2a30", 0.5), (0, -0.53, 0.45), parent=g)
+            k.add("wk_ant", k.cyl(0.04, 0.55, 8), k.mat("wk_ant", "#2a2a30", 0.4), (0.14, -0.35, 1.0), parent=g)
         elif kind == "cookie":
             k.add("hc_dough", k.cyl(0.42, 0.14, 20), k.mat_tex("hc_dough", "noise", "#c98a45", "#d9a35a", 3.0), (0, -0.45, 0.2), rot=(90, 0, 0), parent=g, bevel=0.05)
             for j in range(3):
