@@ -158,6 +158,34 @@ def dog(D):
     PROPS[("dog", "body")] = [g]
 
 
+# ---------------------------------------------------------------- hand props: hold="walkie" | "cookie" | "box" | "bag"
+HOLD_FWD = {"walkie": 125, "cookie": 95, "box": 80, "bag": 0}     # the arm's forward angle the prop is levelled for
+
+
+def hand_props(D, who, kinds):
+    k = D.k
+    av = D.CAST[who]
+    k.use_collection(av.coll)
+    for kind in kinds:
+        hand = av.hand_l if kind == "bag" else av.hand_r
+        g = k.group("hold_%s_%s" % (kind, who), (0, 0, 0), rot=(HOLD_FWD[kind], 0, 0), parent=hand)
+        if kind == "walkie":
+            k.add("wk_body", k.box(0.55, 0.32, 1.0), k.mat("wk_body", "#ffcf2e", 0.4), (0, -0.35, 0.35), parent=g, bevel=0.08)
+            k.add("wk_grill", k.box(0.4, 0.05, 0.4), k.mat("wk_grill", "#2a2a30", 0.5), (0, -0.53, 0.45), parent=g)
+            k.add("wk_ant", k.cyl(0.05, 0.8, 8), k.mat("wk_ant", "#2a2a30", 0.4), (0.18, -0.35, 1.2), parent=g)
+        elif kind == "cookie":
+            k.add("hc_dough", k.cyl(0.42, 0.14, 20), k.mat_tex("hc_dough", "noise", "#c98a45", "#d9a35a", 3.0), (0, -0.45, 0.2), rot=(90, 0, 0), parent=g, bevel=0.05)
+            for j in range(3):
+                k.add("hc_chip", k.ball(0.07), k.mat("hc_chip", "#3a2416", 0.5), (0.2 * (j - 1), -0.54, 0.2 + 0.1 * (j % 2)), parent=g, smooth=True)
+        elif kind == "box":
+            k.add("hb_box", k.box(1.6, 1.2, 0.6), k.mat_tex("hb_pink", "stripes", "#ffb7c9", "#ffffff", 3.0, plane="xz"), (0, -0.7, 0.3), parent=g, bevel=0.04)
+            k.add("hb_label", k.box(0.8, 0.05, 0.35), k.mat("hb_label", "#fffaf0", 0.6), (0, -1.32, 0.3), parent=g)
+        elif kind == "bag":
+            k.add("bag_body", k.box(1.1, 0.5, 0.9), k.mat("bag_body", "#5e2246", 0.5), (0, 0, -0.75), parent=g, bevel=0.12)
+            k.add("bag_strap", k.box(0.08, 0.1, 0.7), k.mat("bag_strap", "#d7b45a", 0.4), (0, 0, -0.15), parent=g)
+        PROPS[(who, "hold_" + kind)] = [g]
+
+
 def build(D):
     hijab(D, "reem", "#f6f3ec", "#e4ddd0")
     cheeks(D, "reem")
@@ -170,11 +198,15 @@ def build(D):
     for who in ("reem", "sami"):
         stache(D, who)
     dog(D)
+    hand_props(D, "reem", ["walkie", "box"])
+    hand_props(D, "sami", ["walkie", "cookie"])
+    hand_props(D, "huda", ["bag", "cookie"])
+    hand_props(D, "baker", ["box"])
 
 
 def begin(D, sh, t):
     for (who, kind), objs in PROPS.items():
-        if kind == "stache":
+        if kind == "stache" or kind.startswith("hold_"):
             for g in objs:
                 D.set_visible(g, False)
 
@@ -199,6 +231,9 @@ def _talking(who, t):
 def char(D, sh, who, cs, av, t):
     if cs.get("stache") and _at(cs["stache"], t) and (who, "stache") in PROPS:
         D.set_visible(PROPS[(who, "stache")][0], True)
+    h = cs.get("hold")
+    if h and (who, "hold_" + h) in PROPS:
+        D.set_visible(PROPS[(who, "hold_" + h)][0], True)
     if cs.get("talk", True) and _talking(who, t):
         av.set_face("talk")
 
