@@ -52,12 +52,17 @@ def hijab(D, who, cloth_col, band_col):
         m = ob.modifiers.new("cut_" + c.name, "BOOLEAN")
         m.operation, m.object, m.solver = "DIFFERENCE", c, "EXACT"
 
+    # The dome is roomy enough that the head's bevelled top and bottom edges stay inside it (at 0.76 they
+    # touched the surface and showed as skin above the brow and at the jaw), and a neck piece under it closes
+    # the gap down to the drape, so no skin or collar shows when the head nods or turns.
     face = cutter("hj_cut_" + who, 0.5, 3.0, -0.8)
-    dome = k.add("hj_dome_" + who, k.ball(0.76, 1.0, 1.0, 1.1), cloth, (0, 0.03, 0.02), parent=g, smooth=True)
+    dome = k.add("hj_dome_" + who, k.ball(0.8, 1.0, 1.0, 1.1), cloth, (0, 0.0, -0.02), parent=g, smooth=True)
     cut(dome, face)
-    rim = k.add("hj_rim_" + who, k.cyl(0.54, 0.12, 64), band, (0, -0.64, -0.03), rot=(90, 0, 0), parent=g)
+    neck = k.add("hj_neck_" + who, k.cyl(0.74, 0.7, 48), cloth, (0, 0.04, -0.93), parent=g, smooth=True)
+    neck.scale = (1.0, 0.88, 1.0)
+    rim = k.add("hj_rim_" + who, k.cyl(0.54, 0.12, 64), band, (0, -0.68, -0.03), rot=(90, 0, 0), parent=g)
     rim.scale = (0.98, 1.1, 1.0)
-    cut(rim, cutter("hj_rimhole_" + who, 0.47, 0.6, -0.64))
+    cut(rim, cutter("hj_rimhole_" + who, 0.47, 0.6, -0.68))
     k.add("hj_drape_" + who, k.ball(1.0, 1.12, 0.78, 0.42), cloth, (0, -0.04, 1.72), parent=av.body, smooth=True)
     k.add("hj_fold_" + who, k.ball(0.62, 1.0, 0.5, 0.75), cloth, (-0.35, -0.42, 1.45), rot=(0, 18, 0), parent=av.body, smooth=True)
 
@@ -100,8 +105,17 @@ def huda_look(D):
     av = D.CAST["huda"]
     k.use_collection(av.coll)
     skirt = k.mat_tex("huda_skirt", "stripes", "#4f6b3a", "#5d7a45", 9.0)
-    k.add("huda_skirt", k.cone(1.3, 2.55, 40, r2=1.08), skirt, (0, 0, -1.05), parent=av.body)
-    k.add("huda_hem", k.cyl(1.32, 0.12, 40), k.mat("huda_hem", "#d7b45a", 0.5), (0, 0, -2.3), parent=av.body)
+    hem_m = k.mat("huda_hem", "#d7b45a", 0.5)
+    stand = [k.add("huda_skirt", k.cone(1.3, 2.55, 40, r2=1.08), skirt, (0, 0, -1.05), parent=av.body),
+             k.add("huda_hem", k.cyl(1.32, 0.12, 40), hem_m, (0, 0, -2.3), parent=av.body)]
+    # sitting: the straight skirt would go down through the seat, so a lap skirt that turns with the legs
+    # (parented to the left hip, wide enough for both legs) takes its place, with a short wrap at the waist
+    hip = av.leg["l"]
+    sit = [k.add("huda_skirt_lap", k.box(2.36, 1.22, 2.0), skirt, (0.5, 0, -0.42), parent=hip, bevel=0.18),
+           k.add("huda_hem_lap", k.box(2.4, 1.26, 0.12), hem_m, (0.5, 0, -1.4), parent=hip, bevel=0.04),
+           k.add("huda_skirt_waist", k.cyl(1.16, 0.7, 40), skirt, (0, 0, -0.15), parent=av.body, smooth=True)]
+    PROPS[("huda", "skirt_stand")] = stand
+    PROPS[("huda", "skirt_sit")] = sit
 
 
 def baker_look(D):
@@ -249,6 +263,13 @@ def _talking(who, t):
 
 
 def char(D, sh, who, cs, av, t):
+    if who == "huda":
+        legs = [abs(math.degrees(av.leg[s].rotation_euler.x)) for s in ("l", "r")]
+        seated = min(legs) > 35
+        for ob in PROPS[("huda", "skirt_stand")]:
+            D.set_visible(ob, not seated)
+        for ob in PROPS[("huda", "skirt_sit")]:
+            D.set_visible(ob, seated)
     if cs.get("stache") and _at(cs["stache"], t) and (who, "stache") in PROPS:
         D.set_visible(PROPS[(who, "stache")][0], True)
     h = cs.get("hold")
