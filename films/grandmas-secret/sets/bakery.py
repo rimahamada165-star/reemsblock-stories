@@ -29,7 +29,7 @@ def build(k):
     k.point_light("bk_light", (X, -4.0, 12.0), energy=1700, color="#fff0d6", radius=1.5)
     k.point_light("bk_case", (X + 2.0, 2.0, 2.8), energy=120, color="#ffe0a0", radius=0.5)
 
-    m = {"baker": (X + 3.0, 5.4, -6), "gma": (X - 1.0, 1.2, -60), "reem": (X - 8.6, -0.8, 50), "sami": (X - 6.2, -2.0, 40)}
+    m = {"baker": (X + 3.0, 5.4, -6), "gma": (X - 1.0, 1.2, 35), "reem": (X - 8.6, -0.8, 50), "sami": (X - 6.2, -2.0, 40)}
     views = {
         "inwide": dict(cam=(X - 2.0, -16.0, 6.6), look=(X - 1.5, 2.0, 4.0), lens=30, light="indoor", marks=m),
         "gotcha": dict(cam=(X - 4.6, -8.2, 4.6), look=(X - 7.4, -1.2, 4.0), lens=40, fstop=2.4, light="indoor", marks=m),

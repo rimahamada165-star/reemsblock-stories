@@ -56,7 +56,7 @@ def build(k):
 
     views = {
         "swide": dict(cam=(-6.0, -24.0, 5.6), look=(-4.0, 1.0, 3.4), lens=30, light="day",
-                      marks={"gma": (-14.0, -2.0, 90), "reem": (-24.0, -2.2, 90), "sami": (-27.0, -2.6, 90)}),
+                      marks={"gma": (-4.0, -1.6, 90), "reem": (-11.0, -2.2, 90), "sami": (-14.0, -2.8, 90)}),
         "bush": dict(cam=(-12.0, -8.5, 3.6), look=(-12.0, 1.2, 2.9), lens=42, fstop=2.6, light="day",
                      marks={"reem": (-13.0, 2.2, 0), "sami": (-10.8, 2.3, 0)}),
         "pbox": dict(cam=(-2.0, -7.8, 3.6), look=(-2.0, 0.8, 2.9), lens=42, fstop=2.6, light="day",

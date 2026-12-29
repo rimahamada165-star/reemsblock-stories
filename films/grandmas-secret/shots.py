@@ -25,8 +25,8 @@ CAST = {
 }
 
 # poses this film needs (arm = (forward, sideways lift))
-HOLD_W = {"arm_r": (125, 4), "head": (0, 0, 0)}          # walkie at the face
-HOLD_C = {"arm_r": (95, 0)}                              # a cookie held out
+HOLD_W = {"arm_r": (105, 30), "head": (0, -6, 0)}          # walkie at the face
+HOLD_C = {"arm_r": (120, 20)}                              # a cookie held out
 HOLD_B = {"arm_r": (80, 0)}                              # the box held out
 SHRUG = {"arm_l": (34, 52), "arm_r": (34, 52), "head": (0, 10, 0)}
 TALK_R = {"arm_r": (55, 10)}                             # a hand gesture while talking
@@ -34,8 +34,8 @@ TALK_L = {"arm_l": (55, 10)}
 POINT_UP = {"arm_r": (165, 6), "head": (-4, 0, 0)}
 CROUCH = {"leg_l": 40, "leg_r": 40, "dz": -0.45, "lean": 10}
 SNEAK = {"lean": 18, "arm_l": (40, 8), "arm_r": (40, 8), "head": (-8, 0, 0)}
-SIT = {"leg_l": 90, "leg_r": 90, "dz": -0.5, "arm_l": (20, 6), "arm_r": (20, 6), "head": (10, 0, 0)}
-SIT_TALK = {"leg_l": 90, "leg_r": 90, "dz": -0.5, "arm_l": (40, 8), "arm_r": (55, 10), "head": (0, 0, 0)}
+SIT = {"leg_l": 55, "leg_r": 55, "dz": -0.5, "arm_l": (20, 6), "arm_r": (20, 6), "head": (10, 0, 0)}
+SIT_TALK = {"leg_l": 55, "leg_r": 55, "dz": -0.5, "arm_l": (40, 8), "arm_r": (55, 10), "head": (0, 0, 0)}
 HANDS_FACE = {"arm_l": (150, 8), "arm_r": (150, 8), "head": (6, 0, 0)}
 HUG_SELF = {"arm_l": (70, 0), "arm_r": (70, 0), "head": (-6, 4, 0)}
 
@@ -64,10 +64,10 @@ def build_shots():
 
     # ---- 0  My grandma has been lying to us for eleven years.
     shot((0, 0), "home", "kwide", {
-        "huda": dict(mark="gma", pose={"arm_r": (80, 0), "arm_l": (40, 6)}, face="happy", hold="cookie"),
+        "huda": dict(mark="gma", pose={"arm_r": (120, 20), "arm_l": (40, 6)}, face="happy", hold="cookie"),
         "reem": dict(mark="reem", pose={"arm_r": (60, 0)}, face="happy"),
         "sami": dict(mark="sami", pose=HOLD_C, face="laugh", hold="cookie")}, cam=dict(push=0.12))
-    shot((0, 4), "home", "gma", {"huda": dict(mark="gma", pose={"arm_r": (95, 0), "head": (0, 8, 0)}, face="happy", hold="cookie")},
+    shot((0, 4), "home", "gma", {"huda": dict(mark="gma", pose={"arm_r": (120, 20), "head": (0, 8, 0)}, face="happy", hold="cookie")},
          cam=dict(push=0.14))
     # ---- 1  REEM: Her cookies come from a box.
     shot((1, 0), "home", "reem", {"reem": dict(mark="reem", pose=gest(T(1, 0), T(2, 0), TALK_R, {"arm_r": (30, 6)}), face="set")},
@@ -77,11 +77,11 @@ def build_shots():
     # ---- 3  REEM: "Granny Bea's Bakery."
     shot((3, 0), "table", "box", cam=dict(push=0.16))
     # ---- 4  REEM: Our grandma's name is Huda.
-    shot((4, 0), "home", "duo", {"reem": dict(mark="reem", pose=gest(T(4, 0), T(5, 0), TALK_R, {"arm_r": (100, 20)}), face="angry", hold="box"),
+    shot((4, 0), "home", "duo", {"reem": dict(mark="reem", pose=gest(T(4, 0), T(5, 0), TALK_R, {"arm_r": (100, 20)}), face="angry"),
                                  "sami": dict(mark="sami", pose="shock", face="gasp")}, cam=dict(push=0.12))
     # ---- 5  So we planned a stakeout.
-    shot((5, 0), "home", "duo", {"reem": dict(mark="reem", pose={"arm_l": (60, 10), "arm_r": (60, 10)}, face="smirk"),
-                                 "sami": dict(mark="sami", pose={"arm_l": (60, 10), "arm_r": (60, 10)}, face="smirk")},
+    shot((5, 0), "home", "duo", {"reem": dict(mark="reem", pose="proud", face="smirk"),
+                                 "sami": dict(mark="sami", pose="proud", face="smirk")},
          cam=dict(dolly=0.15, push=0.14))
     # ---- 6  REEM: Walkie-talkies?
     shot((6, 0), "home", "duo_reem", {"reem": dict(mark="reem", pose=HOLD_W, face="set", hold="walkie")}, cam=dict(push=0.1))
@@ -120,7 +120,7 @@ def build_shots():
     # ---- 18 She walked straight into the bakery.
     shot((18, 0), "street", "front", {"huda": dict(mark="gma", to=(22.6, 5.4), face="happy", hold="bag", anim="walk")}, cam=dict(push=0.1))
     # ---- 19 REEM: Gotcha!
-    shot((19, 0), "bakery", "gotcha", {"reem": dict(mark="reem", pose="point", face="yell", **st_on),
+    shot((19, 0), "bakery", "gotcha", {"reem": dict(mark="reem", pose="arms_up", face="yell", **st_on),
                                        "sami": dict(mark="sami", pose="arms_up", face="yell", **st_on)},
          cam=dict(shake=(T(19, 0), 0.25), push=0.1))
     # ---- 20 GRANDMA: Ahh!
@@ -179,20 +179,20 @@ def build_shots():
     # ---- 37 The fourth batch was...
     shot((37, 0), "table", "tray4", cam=dict(push=0.12))
     # ---- 38 still pretty bad.
-    shot((38, 0), "home", "bake_sami", {"sami": dict(mark="sami", pose=HOLD_C, face="flat", hold="cookie")}, cam=dict(push=0.1))
+    shot((38, 0), "home", "bake_sami", {"sami": dict(mark="sami", pose={"arm_r": (120, 20)}, face="flat", hold="cookie")}, cam=dict(dolly=-0.3, push=0.1))
     # ---- 39 GRANDMA: Best cookies I ever ate.
-    shot((39, 0), "home", "bake_gma", {"huda": dict(mark="gma", pose=HOLD_C, face="touched", hold="cookie")}, cam=dict(push=0.14))
+    shot((39, 0), "home", "bake_gma", {"huda": dict(mark="gma", pose={"arm_r": (120, 20)}, face="touched", hold="cookie")}, cam=dict(dolly=-0.3, push=0.14))
     # ---- 40 Now it really is a secret family recipe.
     shot((40, 0), "home", "bake", {"huda": dict(mark="gma", pose={"arm_l": (40, 30), "arm_r": (40, 30)}, face="laugh"),
                                    "reem": dict(mark="reem", pose="arms_up", face="laugh"),
                                    "sami": dict(mark="sami", pose="arms_up", face="laugh")}, cam=dict(dolly=0.1, push=0.12))
     shot((40, 4), "table", "recipe", cam=dict(push=0.12), fx=[dict(fx="hide", obj="step1"), dict(fx="hide", obj="justin")])
     # ---- 41 REEM: Step one:
-    shot((41, 0), "home", "reem", {"reem": dict(mark="reem", pose=POINT_UP, face="set")}, cam=dict(push=0.1))
+    shot((41, 0), "home", "reem", {"reem": dict(mark="reem", pose=POINT_UP, face="set")}, cam=dict(dolly=-0.45, push=0.1))
     # ---- 42 buy the box.
     shot((42, 0), "table", "recipe", cam=dict(push=0.1), fx=[show("step1", T(42, 0), slam=True), show("justin", T(43, 0))], peek=0.4)
     # ---- 43 Just in case.
-    shot((43, 0), "home", "reem", {"reem": dict(mark="reem", pose=HOLD_B, face="smirk", hold="box")}, cam=dict(push=0.08), peek=0.7)
+    shot((43, 0), "home", "reem", {"reem": dict(mark="reem", pose=HOLD_B, face="smirk", hold="box")}, cam=dict(dolly=-0.45, push=0.1), peek=0.7)
 
     for i, sh in enumerate(S):
         sh["t1"] = S[i + 1]["t0"] if i + 1 < len(S) else END

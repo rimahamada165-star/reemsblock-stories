@@ -159,7 +159,7 @@ def dog(D):
 
 
 # ---------------------------------------------------------------- hand props: hold="walkie" | "cookie" | "box" | "bag"
-HOLD_FWD = {"walkie": 125, "cookie": 95, "box": 80, "bag": 0}     # the arm's forward angle the prop is levelled for
+HOLD_FWD = {"walkie": 105, "cookie": 120, "box": 80, "bag": 0}     # the arm's forward angle the prop is levelled for
 
 
 def hand_props(D, who, kinds):

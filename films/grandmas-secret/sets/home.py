@@ -58,8 +58,7 @@ def build(k):
     k.add("alarm", k.cyl(0.9, 0.35, 32), k.mat("kh_alarm", "#f4f4f0", 0.4), (-1.0, 7.0, 14.2), rot=(90, 0, 0), bevel=0.1)
     k.add("alarm_dot", k.ball(0.16), k.mat("kh_alarmdot", "#5a1010", 0.4), (-1.0, 6.78, 14.2), smooth=True)
     on = k.group("alarm_on", (0, 0, 0))
-    k.add("alarm_led", k.ball(0.26), k.mat("kh_led", "#ff2020", 0.3, emit=40.0), (-1.0, 6.72, 14.2), parent=on, smooth=True)
-    k.point_light("alarm_glow", (-1.0, 5.5, 13.6), energy=900, color="#ff3030", radius=0.5, parent=on)
+    k.add("alarm_led", k.ball(0.32), k.mat("kh_led", "#ff2020", 0.3, emit=40.0), (-1.0, 6.72, 14.2), parent=on, smooth=True)
     sm = k.mat("kh_smoke", "#8d8a86", 0.95)
     for i in range(16):
         x = -8 + i * 1.6
@@ -117,6 +116,6 @@ def build(k):
         "bake": dict(cam=(6.0, -13.0, 6.4), look=(6.0, 2.6, 3.8), lens=32, light="indoor", marks=bake),
         "bake_sami": dict(cam=(8.9, -3.6, 3.8), look=(9.4, 1.4, 3.6), lens=46, fstop=2.0, light="indoor", marks=bake),
         "bake_gma": dict(cam=(5.6, -3.8, 5.3), look=(6.0, 2.6, 4.6), lens=46, fstop=2.0, light="indoor", marks=bake),
-        "alarm": dict(cam=(-0.2, -1.5, 7.0), look=(-1.0, 7.0, 13.4), lens=32, light="indoor", marks=bake),
+        "alarm": dict(cam=(-0.6, 2.2, 10.2), look=(-1.0, 7.0, 13.9), lens=34, light="indoor", marks=bake),
     }
     return {"views": views, "props": props, "anchors": anchors}
