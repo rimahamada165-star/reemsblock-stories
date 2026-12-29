@@ -7,6 +7,7 @@
 - 2026-12-29 · **Characters talk.** Tell the story through dialogue as well as narration: each speaking character has their own voice, their mouth moves, and they act while they talk.
 - 2026-12-29 · **New, varied character looks**: different faces, hairstyles, outfits, accessories and heights. Don't reuse the first films' cast designs.
 - 2026-12-29 · **Higher quality** and more lively animation is wanted; render as sharp as the machine allows.
+- 2026-12-29 · **The narrator is a guy's voice** (Kokoro "am_eric", as in Don't Look Up and The Quiet Hour). Characters who talk get their own voices.
 
 ## Format
 - **9:16, 1080×1920, 60 frames per second**, H.264, levelled to −14 LUFS with peaks under −1.5 dBFS.
