@@ -42,10 +42,12 @@ SPEAKERS = ["narrator", "reem", "narrator", "reem", "narrator", "reem", "narrato
 # who says each caption LINE (flattened), for talking mouths and caption colours
 LINE_SPEAKER = [s for take, s in zip(TAKES, SPEAKERS) for _ in take]
 # Kokoro voices (free, local). The narrator is a guy's voice (user note 2026-12-29).
-VOICES = {"narrator": "am_eric", "reem": "af_heart", "grandma": "bf_emma", "baker": "am_michael"}
-# tape speed-up per speaker (raises pitch with speed) and Kokoro generation speed
-TAPE = {"narrator": 1.28, "reem": 1.12, "grandma": 1.04, "baker": 1.06}
-GEN = {"narrator": 0.86, "reem": 1.05, "grandma": 1.0, "baker": 1.02}
+# Grandma: af_sarah taped down (lower and slower, so she sounds older), chosen by the user from six samples on
+# 2026-12-29 (bf_emma sounded too young and too much like AI). Her takes were replaced in vo.wav on their own.
+VOICES = {"narrator": "am_eric", "reem": "af_heart", "grandma": "af_sarah", "baker": "am_michael"}
+# tape speed-up per speaker (raises pitch with speed; below 1 lowers it) and Kokoro generation speed
+TAPE = {"narrator": 1.28, "reem": 1.12, "grandma": 0.92, "baker": 1.06}
+GEN = {"narrator": 0.86, "reem": 1.05, "grandma": 1.06, "baker": 1.02}
 SAY = {"Huda": "Hooda"}
 KEEP = {"Reem", "Huda", "Bea's"}
 WPM = 230

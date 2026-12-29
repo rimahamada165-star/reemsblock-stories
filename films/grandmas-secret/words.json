@@ -53,13 +53,13 @@
 "line": 0,
 "take": 0,
 "start": 1.44,
-"end": 1.6
+"end": 1.58
 },
 {
 "word": "eleven",
 "line": 0,
 "take": 0,
-"start": 1.6,
+"start": 1.58,
 "end": 1.82
 },
 {
@@ -73,7 +73,7 @@
 "word": "Her",
 "line": 1,
 "take": 1,
-"start": 2.48,
+"start": 2.46,
 "end": 2.66
 },
 {
@@ -95,13 +95,13 @@
 "line": 1,
 "take": 1,
 "start": 3.22,
-"end": 3.36
+"end": 3.38
 },
 {
 "word": "a",
 "line": 1,
 "take": 1,
-"start": 3.36,
+"start": 3.38,
 "end": 3.46
 },
 {
@@ -116,20 +116,20 @@
 "line": 2,
 "take": 2,
 "start": 4.1,
-"end": 4.48
+"end": 4.46
 },
 {
 "word": "found",
 "line": 2,
 "take": 2,
-"start": 4.48,
-"end": 4.78
+"start": 4.46,
+"end": 4.8
 },
 {
 "word": "the",
 "line": 2,
 "take": 2,
-"start": 4.78,
+"start": 4.8,
 "end": 4.9
 },
 {
@@ -179,13 +179,13 @@
 "line": 3,
 "take": 3,
 "start": 6.74,
-"end": 7.02
+"end": 7.06
 },
 {
 "word": "Our",
 "line": 4,
 "take": 3,
-"start": 7.34,
+"start": 7.24,
 "end": 7.42
 },
 {
@@ -249,20 +249,20 @@
 "line": 5,
 "take": 4,
 "start": 9.34,
-"end": 9.82
+"end": 10.11
 },
 {
 "word": "Walkie-talkies?",
 "line": 6,
 "take": 5,
-"start": 10.08,
+"start": 10.11,
 "end": 10.88
 },
 {
 "word": "Check.",
 "line": 7,
 "take": 6,
-"start": 11.14,
+"start": 11.12,
 "end": 11.4
 },
 {
@@ -277,7 +277,7 @@
 "line": 8,
 "take": 7,
 "start": 11.92,
-"end": 12.46
+"end": 12.44
 },
 {
 "word": "Why?",
@@ -298,13 +298,13 @@
 "line": 11,
 "take": 10,
 "start": 14.12,
-"end": 14.42
+"end": 14.44
 },
 {
 "word": "Cookie",
 "line": 12,
 "take": 10,
-"start": 14.42,
+"start": 14.44,
 "end": 14.66
 },
 {
@@ -431,7 +431,7 @@
 "line": 16,
 "take": 11,
 "start": 18.54,
-"end": 18.88
+"end": 18.84
 },
 {
 "word": "Behind",
@@ -501,13 +501,13 @@
 "line": 18,
 "take": 12,
 "start": 21.32,
-"end": 21.42
+"end": 21.44
 },
 {
 "word": "bakery.",
 "line": 18,
 "take": 12,
-"start": 21.42,
+"start": 21.44,
 "end": 21.78
 },
 {
@@ -521,721 +521,721 @@
 "word": "Ahh!",
 "line": 20,
 "take": 14,
-"start": 22.92,
-"end": 23.2
+"start": 22.9,
+"end": 23.14
 },
 {
 "word": "Who",
 "line": 21,
 "take": 14,
-"start": 23.2,
-"end": 23.38
+"start": 23.24,
+"end": 23.28
 },
 {
 "word": "are",
 "line": 21,
 "take": 14,
-"start": 23.38,
-"end": 23.6
+"start": 23.28,
+"end": 23.44
 },
 {
 "word": "you?",
 "line": 21,
 "take": 14,
-"start": 23.6,
-"end": 23.94
+"start": 23.44,
+"end": 23.64
 },
 {
 "word": "It's",
 "line": 22,
 "take": 15,
-"start": 24.1,
-"end": 24.38
+"start": 23.9,
+"end": 24.16
 },
 {
 "word": "us.",
 "line": 22,
 "take": 15,
-"start": 24.38,
-"end": 24.58
+"start": 24.16,
+"end": 24.38
 },
 {
 "word": "Mustaches.",
 "line": 23,
 "take": 15,
-"start": 24.78,
-"end": 25.26
+"start": 24.56,
+"end": 25.02
 },
 {
 "word": "Same",
 "line": 24,
 "take": 16,
-"start": 25.62,
-"end": 25.88
+"start": 25.38,
+"end": 25.66
 },
 {
 "word": "as",
 "line": 24,
 "take": 16,
-"start": 25.88,
-"end": 26.04
+"start": 25.66,
+"end": 25.82
 },
 {
 "word": "always,",
 "line": 24,
 "take": 16,
-"start": 26.04,
-"end": 26.44
+"start": 25.82,
+"end": 26.22
 },
 {
 "word": "Huda?",
 "line": 24,
 "take": 16,
-"start": 26.62,
-"end": 26.78
+"start": 26.4,
+"end": 26.56
 },
 {
 "word": "Grandma",
 "line": 25,
 "take": 17,
-"start": 26.96,
-"end": 27.3
+"start": 26.74,
+"end": 27.08
 },
 {
 "word": "sat",
 "line": 25,
 "take": 17,
-"start": 27.3,
-"end": 27.6
+"start": 27.08,
+"end": 27.38
 },
 {
 "word": "down",
 "line": 25,
 "take": 17,
-"start": 27.6,
-"end": 27.82
+"start": 27.38,
+"end": 27.62
 },
 {
 "word": "on",
 "line": 25,
 "take": 17,
-"start": 27.82,
-"end": 27.96
+"start": 27.62,
+"end": 27.74
 },
 {
 "word": "the",
 "line": 25,
 "take": 17,
-"start": 27.96,
-"end": 28.04
+"start": 27.74,
+"end": 27.82
 },
 {
 "word": "bench",
 "line": 25,
 "take": 17,
-"start": 28.04,
-"end": 28.26
+"start": 27.82,
+"end": 28.04
 },
 {
 "word": "outside.",
 "line": 25,
 "take": 17,
-"start": 28.26,
-"end": 28.64
+"start": 28.04,
+"end": 28.32
 },
 {
 "word": "I",
 "line": 26,
 "take": 18,
-"start": 28.64,
-"end": 29.16
+"start": 28.42,
+"end": 28.52
 },
 {
 "word": "can't",
 "line": 26,
 "take": 18,
-"start": 29.16,
-"end": 29.42
+"start": 28.52,
+"end": 28.76
 },
 {
 "word": "cook.",
 "line": 26,
 "take": 18,
-"start": 29.42,
-"end": 29.66
+"start": 28.76,
+"end": 29.0
 },
 {
 "word": "I",
 "line": 27,
 "take": 18,
-"start": 29.78,
-"end": 29.84
+"start": 29.12,
+"end": 29.2
 },
 {
 "word": "never",
 "line": 27,
 "take": 18,
-"start": 29.84,
-"end": 30.02
+"start": 29.2,
+"end": 29.4
 },
 {
 "word": "could.",
 "line": 27,
 "take": 18,
-"start": 30.02,
-"end": 30.32
+"start": 29.4,
+"end": 29.68
 },
 {
 "word": "I",
 "line": 28,
 "take": 18,
-"start": 30.52,
-"end": 30.64
+"start": 30.0,
+"end": 30.08
 },
 {
 "word": "once",
 "line": 28,
 "take": 18,
-"start": 30.64,
-"end": 30.82
+"start": 30.08,
+"end": 30.26
 },
 {
 "word": "burned",
 "line": 28,
 "take": 18,
-"start": 30.82,
-"end": 31.1
+"start": 30.26,
+"end": 30.54
 },
 {
 "word": "water.",
 "line": 28,
 "take": 18,
-"start": 31.1,
-"end": 31.48
+"start": 30.54,
+"end": 30.88
 },
 {
 "word": "But",
 "line": 29,
 "take": 19,
-"start": 31.72,
-"end": 31.88
+"start": 30.98,
+"end": 31.24
 },
 {
 "word": "you",
 "line": 29,
 "take": 19,
-"start": 31.88,
-"end": 32.02
+"start": 31.24,
+"end": 31.4
 },
 {
 "word": "two",
 "line": 29,
 "take": 19,
-"start": 32.02,
-"end": 32.18
+"start": 31.4,
+"end": 31.58
 },
 {
 "word": "loved",
 "line": 29,
 "take": 19,
-"start": 32.18,
-"end": 32.48
+"start": 31.58,
+"end": 31.98
 },
 {
 "word": "those",
 "line": 29,
 "take": 19,
-"start": 32.48,
-"end": 32.72
+"start": 31.98,
+"end": 32.22
 },
 {
 "word": "cookies",
 "line": 29,
 "take": 19,
-"start": 32.72,
-"end": 33.02
+"start": 32.22,
+"end": 32.56
 },
 {
 "word": "so",
 "line": 29,
 "take": 19,
-"start": 33.02,
-"end": 33.28
+"start": 32.56,
+"end": 32.82
 },
 {
 "word": "much.",
 "line": 29,
 "take": 19,
-"start": 33.28,
-"end": 33.62
+"start": 32.82,
+"end": 33.14
 },
 {
 "word": "And",
 "line": 30,
 "take": 19,
-"start": 33.76,
-"end": 33.96
+"start": 33.28,
+"end": 33.5
 },
 {
 "word": "I",
 "line": 30,
 "take": 19,
-"start": 33.96,
-"end": 34.08
+"start": 33.5,
+"end": 33.62
 },
 {
 "word": "loved",
 "line": 30,
 "take": 19,
-"start": 34.08,
-"end": 34.36
+"start": 33.62,
+"end": 34.0
 },
 {
 "word": "watching",
 "line": 30,
 "take": 19,
-"start": 34.36,
-"end": 34.72
+"start": 34.0,
+"end": 34.44
 },
 {
 "word": "you",
 "line": 30,
 "take": 19,
-"start": 34.72,
-"end": 34.88
+"start": 34.44,
+"end": 34.64
 },
 {
 "word": "love",
 "line": 30,
 "take": 19,
-"start": 34.88,
-"end": 35.08
+"start": 34.64,
+"end": 34.86
 },
 {
 "word": "them.",
 "line": 30,
 "take": 19,
-"start": 35.08,
-"end": 35.3
+"start": 34.86,
+"end": 35.1
 },
 {
 "word": "Reem",
 "line": 31,
 "take": 20,
-"start": 35.64,
-"end": 35.96
+"start": 35.42,
+"end": 35.78
 },
 {
 "word": "took",
 "line": 31,
 "take": 20,
-"start": 35.96,
-"end": 36.16
+"start": 35.78,
+"end": 36.0
 },
 {
 "word": "off",
 "line": 31,
 "take": 20,
-"start": 36.16,
-"end": 36.38
+"start": 36.0,
+"end": 36.2
 },
 {
 "word": "her",
 "line": 31,
 "take": 20,
-"start": 36.38,
-"end": 36.46
+"start": 36.2,
+"end": 36.3
 },
 {
 "word": "mustache.",
 "line": 31,
 "take": 20,
-"start": 36.46,
-"end": 36.78
+"start": 36.3,
+"end": 36.62
 },
 {
 "word": "Then",
 "line": 32,
 "take": 21,
-"start": 37.18,
-"end": 37.38
+"start": 36.96,
+"end": 37.24
 },
 {
 "word": "let's",
 "line": 32,
 "take": 21,
-"start": 37.38,
-"end": 37.72
+"start": 37.24,
+"end": 37.56
 },
 {
 "word": "make",
 "line": 32,
 "take": 21,
-"start": 37.72,
-"end": 37.88
+"start": 37.56,
+"end": 37.7
 },
 {
 "word": "our",
 "line": 32,
 "take": 21,
-"start": 37.88,
-"end": 38.02
+"start": 37.7,
+"end": 37.84
 },
 {
 "word": "own.",
 "line": 32,
 "take": 21,
-"start": 38.02,
-"end": 38.26
+"start": 37.84,
+"end": 38.1
 },
 {
 "word": "It",
+"line": 33,
+"take": 22,
+"start": 38.28,
+"end": 38.5
+},
+{
+"word": "took",
 "line": 33,
 "take": 22,
 "start": 38.5,
 "end": 38.66
 },
 {
-"word": "took",
-"line": 33,
-"take": 22,
-"start": 38.66,
-"end": 38.82
-},
-{
 "word": "four",
 "line": 33,
 "take": 22,
-"start": 38.82,
-"end": 39.06
+"start": 38.66,
+"end": 38.88
 },
 {
 "word": "tries.",
 "line": 33,
 "take": 22,
-"start": 39.06,
-"end": 39.44
+"start": 38.88,
+"end": 39.28
 },
 {
 "word": "The",
 "line": 34,
 "take": 23,
-"start": 39.72,
-"end": 39.88
+"start": 39.52,
+"end": 39.72
 },
 {
 "word": "first",
 "line": 34,
 "take": 23,
-"start": 39.88,
-"end": 40.1
+"start": 39.72,
+"end": 39.92
 },
 {
 "word": "batch",
 "line": 34,
 "take": 23,
-"start": 40.1,
-"end": 40.34
+"start": 39.92,
+"end": 40.16
 },
 {
 "word": "was",
 "line": 34,
 "take": 23,
-"start": 40.34,
-"end": 40.52
+"start": 40.16,
+"end": 40.34
 },
 {
 "word": "black.",
 "line": 34,
 "take": 23,
-"start": 40.52,
-"end": 40.8
+"start": 40.34,
+"end": 40.64
 },
 {
 "word": "The",
 "line": 35,
 "take": 23,
-"start": 40.94,
-"end": 41.02
+"start": 40.76,
+"end": 40.86
 },
 {
 "word": "second",
 "line": 35,
 "take": 23,
-"start": 41.02,
-"end": 41.24
+"start": 40.86,
+"end": 41.06
 },
 {
 "word": "batch",
 "line": 35,
 "take": 23,
-"start": 41.24,
-"end": 41.46
+"start": 41.06,
+"end": 41.3
 },
 {
 "word": "was",
 "line": 35,
 "take": 23,
-"start": 41.46,
-"end": 41.62
+"start": 41.3,
+"end": 41.46
 },
 {
 "word": "soup.",
 "line": 35,
 "take": 23,
-"start": 41.62,
-"end": 41.88
+"start": 41.46,
+"end": 41.7
 },
 {
 "word": "The",
 "line": 36,
 "take": 23,
-"start": 42.04,
-"end": 42.16
+"start": 41.86,
+"end": 41.98
 },
 {
 "word": "third",
 "line": 36,
 "take": 23,
-"start": 42.16,
-"end": 42.32
+"start": 41.98,
+"end": 42.16
 },
 {
 "word": "batch",
 "line": 36,
 "take": 23,
-"start": 42.32,
-"end": 42.6
+"start": 42.16,
+"end": 42.44
 },
 {
 "word": "set",
 "line": 36,
 "take": 23,
-"start": 42.6,
-"end": 42.78
+"start": 42.44,
+"end": 42.6
 },
 {
 "word": "off",
 "line": 36,
 "take": 23,
-"start": 42.78,
-"end": 42.9
+"start": 42.6,
+"end": 42.74
 },
 {
 "word": "the",
 "line": 36,
 "take": 23,
-"start": 42.9,
-"end": 43.02
+"start": 42.74,
+"end": 42.84
 },
 {
 "word": "fire",
 "line": 36,
 "take": 23,
-"start": 43.02,
-"end": 43.22
+"start": 42.84,
+"end": 43.08
 },
 {
 "word": "alarm.",
 "line": 36,
 "take": 23,
-"start": 43.22,
-"end": 43.6
+"start": 43.08,
+"end": 43.42
 },
 {
 "word": "The",
 "line": 37,
 "take": 24,
-"start": 43.78,
-"end": 43.94
+"start": 43.6,
+"end": 43.76
 },
 {
 "word": "fourth",
 "line": 37,
 "take": 24,
-"start": 43.94,
-"end": 44.14
+"start": 43.76,
+"end": 43.96
 },
 {
 "word": "batch",
 "line": 37,
 "take": 24,
-"start": 44.14,
-"end": 44.38
+"start": 43.96,
+"end": 44.22
 },
 {
 "word": "was...",
 "line": 37,
 "take": 24,
-"start": 44.38,
-"end": 44.64
+"start": 44.22,
+"end": 44.5
 },
 {
 "word": "still",
 "line": 38,
 "take": 24,
-"start": 44.64,
-"end": 44.9
+"start": 44.5,
+"end": 44.72
 },
 {
 "word": "pretty",
 "line": 38,
 "take": 24,
-"start": 44.9,
-"end": 45.12
+"start": 44.72,
+"end": 44.96
 },
 {
 "word": "bad.",
 "line": 38,
 "take": 24,
-"start": 45.12,
-"end": 45.4
+"start": 44.96,
+"end": 45.26
 },
 {
 "word": "Best",
 "line": 39,
 "take": 25,
-"start": 45.72,
-"end": 45.98
+"start": 45.46,
+"end": 45.76
 },
 {
 "word": "cookies",
 "line": 39,
 "take": 25,
-"start": 45.98,
-"end": 46.4
+"start": 45.76,
+"end": 46.12
 },
 {
 "word": "I",
 "line": 39,
 "take": 25,
-"start": 46.4,
-"end": 46.6
+"start": 46.12,
+"end": 46.34
 },
 {
 "word": "ever",
 "line": 39,
 "take": 25,
-"start": 46.6,
-"end": 46.82
+"start": 46.34,
+"end": 46.6
 },
 {
 "word": "ate.",
 "line": 39,
 "take": 25,
-"start": 46.82,
-"end": 47.18
+"start": 46.6,
+"end": 46.92
 },
 {
 "word": "Now",
 "line": 40,
 "take": 26,
-"start": 47.46,
-"end": 47.6
+"start": 47.16,
+"end": 47.36
 },
 {
 "word": "it",
 "line": 40,
 "take": 26,
-"start": 47.6,
-"end": 47.76
+"start": 47.36,
+"end": 47.54
 },
 {
 "word": "really",
 "line": 40,
 "take": 26,
-"start": 47.76,
-"end": 48.02
+"start": 47.54,
+"end": 47.78
 },
 {
 "word": "is",
 "line": 40,
 "take": 26,
-"start": 48.02,
-"end": 48.22
+"start": 47.78,
+"end": 47.98
 },
 {
 "word": "a",
 "line": 40,
 "take": 26,
-"start": 48.22,
-"end": 48.32
+"start": 47.98,
+"end": 48.08
 },
 {
 "word": "secret",
 "line": 40,
 "take": 26,
-"start": 48.32,
-"end": 48.6
+"start": 48.08,
+"end": 48.36
 },
 {
 "word": "family",
 "line": 40,
 "take": 26,
-"start": 48.6,
-"end": 48.92
+"start": 48.36,
+"end": 48.7
 },
 {
 "word": "recipe.",
 "line": 40,
 "take": 26,
-"start": 48.92,
-"end": 49.32
+"start": 48.7,
+"end": 49.08
 },
 {
 "word": "Step",
 "line": 41,
 "take": 27,
-"start": 49.7,
-"end": 49.9
+"start": 49.4,
+"end": 49.68
 },
 {
 "word": "one:",
 "line": 41,
 "take": 27,
-"start": 49.9,
-"end": 50.12
+"start": 49.68,
+"end": 49.88
 },
 {
 "word": "buy",
 "line": 42,
 "take": 27,
-"start": 50.12,
-"end": 50.28
+"start": 49.88,
+"end": 50.04
 },
 {
 "word": "the",
 "line": 42,
 "take": 27,
-"start": 50.28,
-"end": 50.4
+"start": 50.04,
+"end": 50.16
 },
 {
 "word": "box.",
 "line": 42,
 "take": 27,
-"start": 50.4,
-"end": 50.76
+"start": 50.16,
+"end": 50.52
 },
 {
 "word": "Just",
 "line": 43,
 "take": 27,
-"start": 50.96,
-"end": 51.24
+"start": 50.7,
+"end": 51.0
 },
 {
 "word": "in",
 "line": 43,
 "take": 27,
-"start": 51.24,
-"end": 51.36
+"start": 51.0,
+"end": 51.12
 },
 {
 "word": "case.",
 "line": 43,
 "take": 27,
-"start": 51.36,
-"end": 51.54
+"start": 51.12,
+"end": 51.34
 }
 ]

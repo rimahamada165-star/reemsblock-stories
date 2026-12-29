@@ -114,8 +114,16 @@ EXPRESSIONS = {
 }
 
 
-def draw_face(name):
+# Talking: the mouth each expression flaps to while its character speaks. The eyes and brows stay those of the
+# expression, so a talking face never looks like two different faces. Saved as faces/talk/<name>.png.
+TALK_MOUTH = {"smile": "o", "frown": "o", "flat": "o", "smirk": "o", "grin": "o",
+              "open": "o", "scream": "open", "o": "flat"}
+
+
+def draw_face(name, talk=False):
     e, b, m = EXPRESSIONS[name]
+    if talk:
+        m = TALK_MOUTH.get(m, "o")
     im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     d._image = im
@@ -140,6 +148,11 @@ def main(out_dir):
     for name in EXPRESSIONS:
         faces[name] = draw_face(name)
         faces[name].save(out / f"{name}.png")
+    (out / "talk").mkdir(exist_ok=True)
+    talk = {}
+    for name in EXPRESSIONS:
+        talk[name] = draw_face(name, talk=True)
+        talk[name].save(out / "talk" / f"{name}.png")
     # reference sheet on a skin-coloured tile
     cols, tile, pad = 4, 240, 20
     rows = math.ceil(len(faces) / cols)
@@ -160,7 +173,20 @@ def main(out_dir):
         sheet.paste(face, (x, y), face)
         sd.text((x + tile / 2, y + tile + 8), name, fill=(30, 30, 30), font=font, anchor="ma")
     sheet.save(out / "_sheet.png")
+    # the same sheet with each face's talking mouth beside it, to check the pairs
+    pairs = Image.new("RGB", (pad + 4 * (tile + pad), pad + math.ceil(len(faces) / 2) * (tile + pad + 40)), (245, 245, 245))
+    pd = ImageDraw.Draw(pairs)
+    for i, name in enumerate(faces):
+        for j, im in enumerate((faces[name], talk[name])):
+            x = pad + ((i % 2) * 2 + j) * (tile + pad)
+            y = pad + (i // 2) * (tile + pad + 40)
+            pd.rounded_rectangle([x, y, x + tile, y + tile], radius=70, fill=(248, 200, 96))
+            face = im.resize((tile, tile), Image.LANCZOS)
+            pairs.paste(face, (x, y), face)
+            pd.text((x + tile / 2, y + tile + 8), name + (" (talk)" if j else ""), fill=(30, 30, 30), font=font, anchor="ma")
+    pairs.save(out / "talk" / "_pairs.png")
     print("faces:", ", ".join(faces))
+    print("talking mouths: faces/talk/ (see faces/talk/_pairs.png)")
 
 
 if __name__ == "__main__":

@@ -6,8 +6,9 @@ stand-in avatar; the dog follows it).
 Per-character keys used in shots.py:
     stache=True | [(time, bool), ...]     a fake black mustache on the face (the stakeout)
     talk=False                            switch the talking mouth off for this character in this shot
-Talking: while a character's own words are spoken (story.LINE_SPEAKER + words.json), their mouth flaps between the
-"talk" face and their shot face. The narrator's words never move a mouth.
+Talking: while a character's own words are spoken (story.LINE_SPEAKER + words.json), their mouth flaps between their
+shot face and the same face with a talking mouth (faces/talk/<face>.png: the eyes and brows don't change), under 4
+times a second. The narrator's words never move a mouth.
 """
 import json
 import math
@@ -221,10 +222,29 @@ def _at(spec, t):
     return spec
 
 
+TALK_OPEN, TALK_CYCLE = 0.15, 0.27     # mouth open 0.15 s, closed 0.12 s: under 4 flaps a second
+TALK_JOIN = 0.25                        # words closer than this count as one stretch of talking
+
+
+def _stretches(spans):
+    out = []
+    for a, b in sorted(spans):
+        if out and a - out[-1][1] < TALK_JOIN:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return out
+
+
+TALK_STRETCH = {who: _stretches(sp) for who, sp in SPOKEN.items()}
+
+
 def _talking(who, t):
-    for a, b in SPOKEN.get(who, ()):
+    # the clock runs from the start of a stretch of talking, not from each word, so short words never
+    # make the mouth snap open and shut faster than the cycle
+    for a, b in TALK_STRETCH.get(who, ()):
         if a - 0.02 <= t <= b:
-            return (t - a) % 0.17 < 0.105       # open, closed, open ... about 6 times a second
+            return (t - a) % TALK_CYCLE < TALK_OPEN
     return False
 
 
@@ -235,7 +255,8 @@ def char(D, sh, who, cs, av, t):
     if h and (who, "hold_" + h) in PROPS:
         D.set_visible(PROPS[(who, "hold_" + h)][0], True)
     if cs.get("talk", True) and _talking(who, t):
-        av.set_face("talk")
+        # same eyes and brows as the shot face, only the mouth changes (engine/faces_gen.py → faces/talk/)
+        av.set_face("talk/" + _at(cs.get("face", "happy"), t))
 
 
 FX = {}
