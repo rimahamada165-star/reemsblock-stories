@@ -1,0 +1,21 @@
+# break-the-rules
+
+Started 2026-12-31. A music video to the user's own song (audio/music.mp3, not in the repo yet).
+
+## Idea
+Four block kids face a squad of soldiers in a ruined, burning city; the kids don't back down and charge. The soldiers'
+riot shields say SCHOOL (the song: not wanting to go to school, wanting to break the rules). Cartoon standoff: smoke,
+embers, anime faces, no blood.
+
+## Cast and sets
+- Kids: Jay (red hoodie, spiky hair, red bandana, backpack, amber eyes), Mira (teal hijab, yellow jacket, violet
+  eyes), Tobi (tall, blue ballcap, glasses, green tee, backpack, green eyes), Pip (small, curly ginger, orange
+  raincoat, teal eyes).
+- Squad: s1..s7 in camo (new `camo` fabric) with helmets + goggles, vests, rifles slung on the back, two SCHOOL
+  shields; s3 is the commander (red beret, sunglasses, mustache, badge).
+- Set `warzone`: views standoff, squad, boss, leader, crew, charge. Light preset `warzone` (dim, smoky, backlit).
+- Faces: the new anime set, `anime/<iris>/<expr>` (engine/faces_gen.py → ANIME).
+
+## Log
+- 2026-12-31: 4-second test (6 shots). Rendered as a draft (540×960, 30 fps) in the cloud: full quality there is
+  about 5 min a frame on the CPU.

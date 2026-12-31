@@ -20,7 +20,8 @@ look keys (all optional):
   style    hair: short | messy | quiff | spiky | curly | side | bob | bun | hood | cap | ballcap | bald | none
   top      hoodie | sweater | cardigan | tee | shirt | jacket | uniform | raincoat
   bottom   jeans | trousers | shorts
-  fabric   override the top fabric: knit | cotton | plaid | denim | twill | rain
+  fabric   override the top fabric: knit | cotton | plaid | denim | twill | rain | camo
+  camo     True: camouflage trousers too (the top takes fabric="camo")
   sleeves  sleeve colour, stripes  second colour -> horizontal stripes on the top
   inner    colour of the tee under a jacket / shirt under a cardigan
   accent   drawstrings, toggles, plaid line colour      sole   shoe sole colour
@@ -401,6 +402,24 @@ def _f_twill(g, slot):
     g.finish(col, tw * 0.15 + n * 0.2 + crease * 0.8 - seam * 0.6 - fold * 0.7, strength=0.5, dist=0.03, rough=0.8, sheen=0.15)
 
 
+def _f_camo(g, slot):
+    """Woodland camouflage: the colour as the base, dark and sand blotches from two noise fields, on twill."""
+    x, y, z = g.obj
+    c = g.attr(slot)[0]
+    u = x + y
+    b1 = g.noise(g.vec(x * 1.3, y * 1.3, z * 0.9), scale=1.6, detail=1.5, rough=0.4, dist=0.6).ss(0.53, 0.56)
+    b2 = g.noise(g.vec(x * 1.7 + 7.0, y * 1.7, z * 1.2 + 3.0), scale=1.4, detail=1.5, rough=0.4, dist=0.5).ss(0.58, 0.61)
+    b3 = g.noise(g.vec(x * 2.4 + 2.0, y * 2.4 + 5.0, z * 1.8), scale=1.5, detail=1.0, rough=0.4, dist=0.4).ss(0.62, 0.65)
+    col = g.mix(b1, c, g.cscale(c, 0.45))
+    col = g.mix(b2 * 0.95, col, g.cadd(g.cscale(c, 1.15), (0.10, 0.08, 0.03)))
+    col = g.mix(b3, col, (0.018, 0.016, 0.012))
+    tw = (((u + z) * 40.0).fract() - 0.5).abs() * 2.0
+    n = g.noise(scale=30.0, detail=2.0)
+    col = g.cscale(col, 0.9 + 0.1 * tw + 0.08 * n)
+    col, fold = _folds(g, col)
+    g.finish(col, tw * 0.15 + n * 0.2 - fold * 0.7, strength=0.5, dist=0.03, rough=0.85, sheen=0.1)
+
+
 def _f_denim(g, slot, inside=False):
     x, y, z = g.obj
     nx, ny, nz = g.nrm
@@ -485,7 +504,7 @@ def _f_badge(g, slot):
 
 
 _FABRICS = {"knit": _f_knit, "rib": _f_rib, "cotton": _f_cotton, "plaid": _f_plaid, "twill": _f_twill,
-            "denim": _f_denim, "denim_in": lambda g, s: _f_denim(g, s, inside=True), "rain": _f_rain,
+            "denim": _f_denim, "camo": _f_camo, "denim_in": lambda g, s: _f_denim(g, s, inside=True), "rain": _f_rain,
             "leather": _f_leather, "sole": _f_sole, "plain": _f_plain, "skin": _f_plain, "hair": _f_hair,
             "gloss": lambda g, s: _f_plain(g, s, 0.25), "badge": _f_badge}
 
@@ -851,7 +870,7 @@ class Avatar:
             top=_fab(fabric, "top"), sleeve=_fab(fabric, "sleeve"),
             rib=_fab("rib", "top"), rib_sleeve=_fab("rib", "sleeve") if knitty else _fab(fabric, "sleeve"),
             inner=_fab("cotton", "inner"), accent=_fab("cotton", "accent"),
-            bot=_fab("denim" if L["bottom"] == "jeans" else "twill", "bot"), bot_in=_fab("denim_in", "bot"),
+            bot=_fab("camo" if look.get("camo") else "denim" if L["bottom"] == "jeans" else "twill", "bot"), bot_in=_fab("denim_in", "bot"),
             skin=_fab("skin", "skin"), shoe=_fab("leather", "shoe"), sole=_fab("sole", "sole"), sock=_fab("rib", "sock"),
             belt=_fab("leather", "belt"), button=_fab("gloss", "button"), hair=_fab("hair", "hair"),
             hat=_fab("twill", "hat"), hood=_fab("cotton" if top != "raincoat" else "rain", "hood"),
