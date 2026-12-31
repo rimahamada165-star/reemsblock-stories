@@ -6,8 +6,9 @@ stand-in avatar; the dog follows it).
 Per-character keys used in shots.py:
     stache=True | [(time, bool), ...]     a fake black mustache on the face (the stakeout)
     talk=False                            switch the talking mouth off for this character in this shot
-Talking: while a character's own words are spoken (story.LINE_SPEAKER + words.json), their mouth flaps between the
-"talk" face and their shot face. The narrator's words never move a mouth.
+Talking: while a character's own words are spoken (story.LINE_SPEAKER + words.json), their mouth flaps between their
+shot face and the same face with a talking mouth (faces/talk/<face>.png: the eyes and brows don't change), under 4
+times a second. The narrator's words never move a mouth.
 """
 import json
 import math
@@ -51,12 +52,17 @@ def hijab(D, who, cloth_col, band_col):
         m = ob.modifiers.new("cut_" + c.name, "BOOLEAN")
         m.operation, m.object, m.solver = "DIFFERENCE", c, "EXACT"
 
+    # The dome is roomy enough that the head's bevelled top and bottom edges stay inside it (at 0.76 they
+    # touched the surface and showed as skin above the brow and at the jaw), and a neck piece under it closes
+    # the gap down to the drape, so no skin or collar shows when the head nods or turns.
     face = cutter("hj_cut_" + who, 0.5, 3.0, -0.8)
-    dome = k.add("hj_dome_" + who, k.ball(0.76, 1.0, 1.0, 1.1), cloth, (0, 0.03, 0.02), parent=g, smooth=True)
+    dome = k.add("hj_dome_" + who, k.ball(0.8, 1.0, 1.0, 1.1), cloth, (0, 0.0, -0.02), parent=g, smooth=True)
     cut(dome, face)
-    rim = k.add("hj_rim_" + who, k.cyl(0.54, 0.12, 64), band, (0, -0.64, -0.03), rot=(90, 0, 0), parent=g)
+    neck = k.add("hj_neck_" + who, k.cyl(0.74, 0.7, 48), cloth, (0, 0.04, -0.93), parent=g, smooth=True)
+    neck.scale = (1.0, 0.88, 1.0)
+    rim = k.add("hj_rim_" + who, k.cyl(0.54, 0.12, 64), band, (0, -0.68, -0.03), rot=(90, 0, 0), parent=g)
     rim.scale = (0.98, 1.1, 1.0)
-    cut(rim, cutter("hj_rimhole_" + who, 0.47, 0.6, -0.64))
+    cut(rim, cutter("hj_rimhole_" + who, 0.47, 0.6, -0.68))
     k.add("hj_drape_" + who, k.ball(1.0, 1.12, 0.78, 0.42), cloth, (0, -0.04, 1.72), parent=av.body, smooth=True)
     k.add("hj_fold_" + who, k.ball(0.62, 1.0, 0.5, 0.75), cloth, (-0.35, -0.42, 1.45), rot=(0, 18, 0), parent=av.body, smooth=True)
 
@@ -99,8 +105,17 @@ def huda_look(D):
     av = D.CAST["huda"]
     k.use_collection(av.coll)
     skirt = k.mat_tex("huda_skirt", "stripes", "#4f6b3a", "#5d7a45", 9.0)
-    k.add("huda_skirt", k.cone(1.3, 2.55, 40, r2=1.08), skirt, (0, 0, -1.05), parent=av.body)
-    k.add("huda_hem", k.cyl(1.32, 0.12, 40), k.mat("huda_hem", "#d7b45a", 0.5), (0, 0, -2.3), parent=av.body)
+    hem_m = k.mat("huda_hem", "#d7b45a", 0.5)
+    stand = [k.add("huda_skirt", k.cone(1.3, 2.55, 40, r2=1.08), skirt, (0, 0, -1.05), parent=av.body),
+             k.add("huda_hem", k.cyl(1.32, 0.12, 40), hem_m, (0, 0, -2.3), parent=av.body)]
+    # sitting: the straight skirt would go down through the seat, so a lap skirt that turns with the legs
+    # (parented to the left hip, wide enough for both legs) takes its place, with a short wrap at the waist
+    hip = av.leg["l"]
+    sit = [k.add("huda_skirt_lap", k.box(2.36, 1.22, 2.0), skirt, (0.5, 0, -0.42), parent=hip, bevel=0.18),
+           k.add("huda_hem_lap", k.box(2.4, 1.26, 0.12), hem_m, (0.5, 0, -1.4), parent=hip, bevel=0.04),
+           k.add("huda_skirt_waist", k.cyl(1.16, 0.7, 40), skirt, (0, 0, -0.15), parent=av.body, smooth=True)]
+    PROPS[("huda", "skirt_stand")] = stand
+    PROPS[("huda", "skirt_sit")] = sit
 
 
 def baker_look(D):
@@ -221,21 +236,48 @@ def _at(spec, t):
     return spec
 
 
+TALK_OPEN, TALK_CYCLE = 0.15, 0.27     # mouth open 0.15 s, closed 0.12 s: under 4 flaps a second
+TALK_JOIN = 0.25                        # words closer than this count as one stretch of talking
+
+
+def _stretches(spans):
+    out = []
+    for a, b in sorted(spans):
+        if out and a - out[-1][1] < TALK_JOIN:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return out
+
+
+TALK_STRETCH = {who: _stretches(sp) for who, sp in SPOKEN.items()}
+
+
 def _talking(who, t):
-    for a, b in SPOKEN.get(who, ()):
+    # the clock runs from the start of a stretch of talking, not from each word, so short words never
+    # make the mouth snap open and shut faster than the cycle
+    for a, b in TALK_STRETCH.get(who, ()):
         if a - 0.02 <= t <= b:
-            return (t - a) % 0.17 < 0.105       # open, closed, open ... about 6 times a second
+            return (t - a) % TALK_CYCLE < TALK_OPEN
     return False
 
 
 def char(D, sh, who, cs, av, t):
+    if who == "huda":
+        legs = [abs(math.degrees(av.leg[s].rotation_euler.x)) for s in ("l", "r")]
+        seated = min(legs) > 35
+        for ob in PROPS[("huda", "skirt_stand")]:
+            D.set_visible(ob, not seated)
+        for ob in PROPS[("huda", "skirt_sit")]:
+            D.set_visible(ob, seated)
     if cs.get("stache") and _at(cs["stache"], t) and (who, "stache") in PROPS:
         D.set_visible(PROPS[(who, "stache")][0], True)
     h = cs.get("hold")
     if h and (who, "hold_" + h) in PROPS:
         D.set_visible(PROPS[(who, "hold_" + h)][0], True)
     if cs.get("talk", True) and _talking(who, t):
-        av.set_face("talk")
+        # same eyes and brows as the shot face, only the mouth changes (engine/faces_gen.py → faces/talk/)
+        av.set_face("talk/" + _at(cs.get("face", "happy"), t))
 
 
 FX = {}
