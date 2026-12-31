@@ -19,3 +19,4 @@ embers, anime faces, no blood.
 ## Log
 - 2026-12-31: 4-second test (6 shots). Rendered as a draft (540×960, 30 fps) in the cloud: full quality there is
   about 5 min a frame on the CPU.
+- 2026-12-31: draft finished: 540×960, 30 fps, 4.00 s, −14.3 LUFS (tense placeholder bed + effects). Blender ran out of memory twice on 2 processes in the cloud; finished on 1.
