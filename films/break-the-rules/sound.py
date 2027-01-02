@@ -1,17 +1,11 @@
-"""The film's sound (read by tools/py/mix.py). The user's song goes in audio/music.mp3 and replaces the mood."""
-MUSIC = "tense"           # placeholder bed for the test until the song arrives
-MUSIC_UNDER = 6           # no narration: the music is the main sound
+"""The film's sound (read by tools/py/mix.py). audio/music.mp3 is the user's song (the trend cut of the chorus)."""
+MUSIC = None              # the song file in audio/music.mp3 is used
+MUSIC_UNDER = 0           # no narration: the song is the sound
 
 
 def cues(T):
-    """(sound, time, peak dBFS), in seconds for this test."""
+    """(sound, time, peak dBFS). Only two hits, under the song, on the two "break"s."""
     return [
-        ("boom", 0.02, -6),        # the standoff
-        ("thud", 0.85, -9),        # the squad stomps
-        ("thud", 1.15, -10),
-        ("pop", 1.86, -10),        # the anger mark
-        ("sparkle", 2.2, -12),     # star eyes
-        ("gulp", 2.95, -10),       # the commander sweats
-        ("whoosh", 3.2, -8),       # the charge
-        ("boom", 3.25, -7),
+        ("boom", T(1, 3), -16),
+        ("boom", T(3, 3), -14),
     ]

@@ -88,9 +88,9 @@ def shield(D, who):
     g = k.group("shield_" + who, (0, 0, 0), parent=av.hand_l)
     clear = k.mat("shield_clear", "#5a6a78", 0.15)
     rim = k.mat("shield_rim", "#121316", 0.4)
-    k.add("shield_plate_" + who, k.box(1.9, 0.12, 3.2), clear, (0.55, -0.55, 0.3), parent=g, bevel=0.08)
-    k.add("shield_rim_" + who, k.box(2.0, 0.08, 0.2), rim, (0.55, -0.6, 1.9), parent=g, bevel=0.04)
-    k.text("SCHOOL", 0.42, "#ffffff", (0.55, -0.63, 0.75), rot=(90, 0, 0), parent=g, font="black", extrude=0.02)
+    k.add("shield_plate_" + who, k.box(1.9, 0.12, 3.2), clear, (0.5, -1.0, 0.3), parent=g, bevel=0.08)
+    k.add("shield_rim_" + who, k.box(2.0, 0.08, 0.2), rim, (0.5, -1.05, 1.9), parent=g, bevel=0.04)
+    k.text("SCHOOL", 0.42, "#ffffff", (0.5, -1.08, 0.75), rot=(90, 0, 0), parent=g, font="black", extrude=0.02)
 
 
 def beret_and_shades(D, who):

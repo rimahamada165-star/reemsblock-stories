@@ -177,6 +177,9 @@ def build(k):
                       (x + j * 0.75 * s + rnd.uniform(-1.0, 1.0) * s, y + rnd.uniform(-1.0, 1.0) * s, z + rnd.uniform(-0.5, 0.5)),
                       rot=(0, 0, rnd.uniform(0, 90)), smooth=True)
 
+    # a low warm fill from the burning street in front of the squad, so their faces read against the bright sky
+    k.point_light("squad_fill", (0.0, 7.0, 3.2), energy=4200, color="#ff9a52", radius=3.0)
+
     # floating embers (moved every frame by film.py)
     ember = k.mat("wz_ember", "#ffb45a", 0.5, emit=30.0)
     embers = k.group("embers", (0, 0, 0))
@@ -207,5 +210,11 @@ def build(k):
         # ground level in no-man's land: the kids charge at the lens
         "charge": dict(cam=(0.4, -0.6, 1.5), look=(-0.2, -11.0, 3.2), lens=22, fstop=2.8, light=LIGHT,
                        marks={"k1": (-1.6, -9.6, 180), "k2": (1.0, -8.8, 180), "k3": (3.2, -10.2, 182), "k4": (-3.6, -10.6, 178)}),
+        # an insert: the SCHOOL riot shield of s2, close
+        "shield": dict(cam=(-3.6, 8.4, 2.9), look=(-3.8, 13.2, 2.6), lens=36, fstop=2.0, light=LIGHT,
+                       marks={"s2": (-3.0, 14.2, 0), "s1": (-6.0, 15.0, 0), "s3": (0.0, 13.6, 0)}),
+        # the last picture: the kids jump for joy, seen from the ground
+        "victory": dict(cam=(0.5, -3.0, 0.9), look=(0.3, -13.0, 4.0), lens=21, fstop=2.8, light=LIGHT,
+                        marks={"k1": (-1.2, -13.0, 178), "k2": (1.1, -12.6, 182), "k3": (3.2, -13.6, 190), "k4": (-3.2, -12.4, 170)}),
     }
     return {"views": views, "props": {"embers": embers}, "anchors": {}}

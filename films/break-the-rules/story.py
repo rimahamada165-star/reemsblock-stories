@@ -1,11 +1,13 @@
-"""Break the Rules: a music video (the user's own song goes in audio/music.mp3). No narration.
-
-This 4-second test has no words: one placeholder line gives the timing module a start, and TAIL makes the film
-exactly 4 seconds long. Shots are cued in seconds in shots.py.
+"""Break the Rules: a music video to the chorus of the user's song (audio/music.mp3, the trend cut: the line sung
+twice, 7.8 s). There is no narration: words.json holds the SUNG words' times (measured from the clip), so every cut
+is cued on a sung word with T(line, word). Captions are off (the lyrics are the song's).
 """
-TAKES = [["Go"]]
+TAKES = [
+    ["I don't wanna go to school,", "I just wanna break the rules"],        # lines 0, 1
+    ["I don't wanna go to school,", "I just wanna break the rules"],        # lines 2, 3
+]
 SAY = {}
-KEEP = set()
+KEEP = {"I"}
 WPM = 250
-TAIL = 3.5              # 0.5 s (the placeholder word) + 3.5 s = 4.0 s
+TAIL = 0.06             # the clip ends 0.06 s after the last "rules"
 LINES = [line for take in TAKES for line in take]

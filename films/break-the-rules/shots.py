@@ -1,11 +1,11 @@
-"""Break the Rules, 4-second test: a squad of soldiers marches on four kids in a ruined city; the kids don't back
-down; the commander sweats; the kids charge. Cued in seconds (a music video: the cuts go on the song's beats once
-the song is in).
+"""Break the Rules: four kids against a squad of soldiers in a ruined, burning city, cut to the chorus of the user's
+song ("I don't wanna go to school, I just wanna break the rules", sung twice, 7.8 s). Every cut sits on a sung word:
+T(line, word) from words.json (the clip's measured word times).
 """
 from timing import load
 
 TL = load(__file__)
-END = 4.0
+T, END = TL.T, TL.END
 
 SETS = ["warzone"]
 
@@ -35,50 +35,74 @@ CAST = {
     "s6": dict(SOLDIER, skin="#5e3c28"),
     "s7": dict(SOLDIER, skin="#d9a074"),
 }
+KIDS = ("jay", "mira", "tobi", "pip")
+MEN = ("s1", "s2", "s4", "s5", "s6", "s7")
 
 
 def build_shots():
     S = []
 
-    def shot(t0, view, chars=None, cam=None, fx=None, peek=0.7):
-        S.append(dict(cue=(0, 0), t0=t0, set="warzone", view=view, chars=chars or {}, cam=cam or {}, fx=fx or [], light=None, peek=peek))
+    def shot(cue, view, chars=None, cam=None, fx=None, peek=0.7, at=None):
+        t0 = at if at is not None else max(0.0, T(*cue) - 0.05)
+        S.append(dict(cue=cue, t0=t0, set="warzone", view=view, chars=chars or {}, cam=cam or {}, fx=fx or [], light=None, peek=peek))
 
-    squad = lambda face="glare", anim="walk": {w: dict(mark=w, anim=anim, face=F(w, face)) for w in ("s1", "s2", "s4", "s5", "s6", "s7")}
+    squad = lambda face="glare", anim="walk": {w: dict(mark=w, anim=anim, face=F(w, face)) for w in MEN}
 
-    # 1 · the standoff: the kids' backs, the squad marching out of the smoke, the tank behind them
-    shot(0.0, "standoff", {**squad(), "s3": dict(mark="s3", anim="walk", face=F("s3", "glare")),
-                           "jay": dict(mark="k1", pose="proud", face=F("jay", "glare")), "mira": dict(mark="k2", face=F("mira", "glare")),
-                           "tobi": dict(mark="k3", face=F("tobi", "glare")), "pip": dict(mark="k4", face=F("pip", "scared"))},
-         cam=dict(push=0.1), peek=0.6)
+    # "I don't wanna" · the standoff: the kids' backs, the squad marching out of the smoke, the tank behind them
+    shot((0, 0), "standoff", {**squad(), "s3": dict(mark="s3", anim="walk", face=F("s3", "glare")),
+                              "jay": dict(mark="k1", pose="proud", face=F("jay", "glare")), "mira": dict(mark="k2", face=F("mira", "glare")),
+                              "tobi": dict(mark="k3", face=F("tobi", "glare")), "pip": dict(mark="k4", face=F("pip", "scared"))},
+         cam=dict(push=0.14), peek=0.6, at=0.0)
 
-    # 2 · low angle up at the squad: boots stomp, the commander out in front
-    shot(0.8, "squad", {**squad(), "s3": dict(mark="s3", anim="walk", face=F("s3", "glare"))},
-         cam=dict(push=0.12, shake=(0.85, 0.05)), peek=0.6)
+    # "go to" · low angle up at the squad: boots stomp
+    shot((0, 3), "squad", {**squad(), "s3": dict(mark="s3", anim="walk", face=F("s3", "glare"))},
+         cam=dict(push=0.12, shake=(T(0, 3), 0.05)), peek=0.6)
 
-    # 3 · Jay close: the glare, then the anger mark and a finger pointed right at them
-    t = 1.85
-    shot(1.45, "leader", {"jay": dict(mark="k1", pose=[(0, "stand"), (t, "point")], face=[(0, F("jay", "glare")), (t, F("jay", "vein"))]),
-                          "mira": dict(mark="k2", face=F("mira", "glare"))},
-         cam=dict(push=0.16), peek=0.85)
+    # "school" · the word on the riot shield
+    shot((0, 5), "shield", {"s2": dict(mark="s2", pose="stand", face=F("s2", "glare")), "s1": dict(mark="s1", face=F("s1", "glare")),
+                            "s3": dict(mark="s3", face=F("s3", "glare"))},
+         cam=dict(push=0.2), peek=0.6)
 
-    # 4 · the crew: star eyes, a wink, a sweat drop that turns into >< courage
-    shot(2.15, "crew", {"jay": dict(mark="k1", pose="proud", face=F("jay", "vein")),
-                        "mira": dict(mark="k2", pose="arms_up", anim="wave2", face=F("mira", "star")),
-                        "tobi": dict(mark="k3", pose="proud", face=F("tobi", "wink")),
-                        "pip": dict(mark="k4", pose=[(0, "stand"), (2.45, "arms_up")], face=[(0, F("pip", "sweat")), (2.45, F("pip", "xd"))])},
+    # "I just wanna" · Jay close, glaring
+    shot((1, 0), "leader", {"jay": dict(mark="k1", pose="stand", face=F("jay", "glare")), "mira": dict(mark="k2", face=F("mira", "glare"))},
+         cam=dict(push=0.12), peek=0.7)
+
+    # "break the rules" · the anger mark pops, a finger pointed right at them
+    shot((1, 3), "leader", {"jay": dict(mark="k1", pose="point", face=F("jay", "vein")), "mira": dict(mark="k2", face=F("mira", "glare"))},
+         cam=dict(dolly=0.22, push=0.1, shake=(T(1, 3), 0.06)), peek=0.6)
+
+    # "I don't wanna" · the crew: star eyes, a wink, a sweat drop that turns into >< courage
+    t = T(2, 3)
+    shot((2, 0), "crew", {"jay": dict(mark="k1", pose="proud", face=F("jay", "vein")),
+                          "mira": dict(mark="k2", pose="arms_up", anim="wave2", face=F("mira", "star")),
+                          "tobi": dict(mark="k3", pose="proud", face=F("tobi", "wink")),
+                          "pip": dict(mark="k4", pose=[(0, "stand"), (t, "arms_up")], face=[(0, F("pip", "sweat")), (t, F("pip", "xd"))])},
          cam=dict(push=0.1), peek=0.75)
 
-    # 5 · the commander close: his glare drops into shock, then a sweat drop
-    shot(2.75, "boss", {"s3": dict(mark="s3", face=[(0, F("s3", "glare")), (2.88, F("s3", "shock")), (3.0, F("s3", "sweat"))]),
-                        "s2": dict(mark="s2", face=F("s2", "shock")), "s4": dict(mark="s4", face=F("s4", "sweat"))},
-         cam=dict(push=0.14), peek=0.8)
+    # "school" · the commander close: his glare drops into shock, then a sweat drop
+    t = T(2, 5)
+    shot((2, 4), "boss", {"s3": dict(mark="s3", face=[(0, F("s3", "glare")), (t, F("s3", "shock")), (t + 0.2, F("s3", "sweat"))]),
+                          "s2": dict(mark="s2", face=F("s2", "shock")), "s4": dict(mark="s4", face=F("s4", "sweat"))},
+         cam=dict(push=0.16), peek=0.8)
 
-    # 6 · the charge: the kids run straight at the lens
-    shot(3.15, "charge", {"jay": dict(mark="k1", anim="run", pose="run", face=F("jay", "yell")),
-                          "mira": dict(mark="k2", anim="run", pose="run", face=F("mira", "yell")),
-                          "tobi": dict(mark="k3", anim="run", pose="run", face=F("tobi", "vein")),
-                          "pip": dict(mark="k4", anim="run", pose="run", face=F("pip", "xd"))},
-         cam=dict(push=0.08, shake=(3.22, 0.12)), peek=0.6)
+    # "I just wanna" · the charge: the kids run straight at the lens
+    shot((3, 0), "charge", {"jay": dict(mark="k1", anim="run", pose="run", face=F("jay", "yell")),
+                            "mira": dict(mark="k2", anim="run", pose="run", face=F("mira", "yell")),
+                            "tobi": dict(mark="k3", anim="run", pose="run", face=F("tobi", "vein")),
+                            "pip": dict(mark="k4", anim="run", pose="run", face=F("pip", "xd"))},
+         cam=dict(push=0.08, shake=(T(3, 0), 0.1)), peek=0.6)
+
+    # "break" · the squad breaks: dizzy eyes, panic, a big shake
+    shot((3, 3), "squad", {**{w: dict(mark=w, pose="panic", anim="tremble", face=F(w, "dizzy" if i % 2 else "cry")) for i, w in enumerate(MEN)},
+                           "s3": dict(mark="s3", pose="shock", anim="tremble", face=F("s3", "dizzy"))},
+         cam=dict(dolly=0.05, push=0.1, shake=(T(3, 3), 0.16)), peek=0.5)
+
+    # "the rules" · the kids jump for joy
+    shot((3, 4), "victory", {"jay": dict(mark="k1", pose="arms_up", anim="hop", face=F("jay", "grin")),
+                             "mira": dict(mark="k2", pose="arms_up", anim="wave2", face=F("mira", "wink")),
+                             "tobi": dict(mark="k3", pose="proud", anim="hop", face=F("tobi", "tongue")),
+                             "pip": dict(mark="k4", pose="arms_up", anim="hop", face=F("pip", "star"))},
+         cam=dict(push=0.06), peek=0.7)
 
     for i, sh in enumerate(S):
         sh["t1"] = S[i + 1]["t0"] if i + 1 < len(S) else END

@@ -20,3 +20,7 @@ embers, anime faces, no blood.
 - 2026-12-31: 4-second test (6 shots). Rendered as a draft (540×960, 30 fps) in the cloud: full quality there is
   about 5 min a frame on the CPU.
 - 2026-12-31: draft finished: 540×960, 30 fps, 4.00 s, −14.3 LUFS (tense placeholder bed + effects). Blender ran out of memory twice on 2 processes in the cloud; finished on 1.
+- 2027-01-02: the user's song arrived. audio/music.mp3 = 0:55.0–1:02.8 of it (the line sung twice, 7.8 s; not in git).
+  words.json = the sung words' times (faster-whisper on the clip). 10 shots cut on sung words: standoff, squad stomp,
+  SCHOOL shield on "school", Jay glare, Jay anger mark on "break", the crew, the commander's shock on "school",
+  the charge, the squad panics on "break", the kids jump on "the rules". A warm fill light added in front of the squad.

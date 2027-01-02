@@ -1,0 +1,170 @@
+[
+ {
+  "word": "I",
+  "line": 0,
+  "take": 0,
+  "start": 0.1,
+  "end": 0.54
+ },
+ {
+  "word": "don't",
+  "line": 0,
+  "take": 0,
+  "start": 0.54,
+  "end": 0.84
+ },
+ {
+  "word": "wanna",
+  "line": 0,
+  "take": 0,
+  "start": 0.84,
+  "end": 1.12
+ },
+ {
+  "word": "go",
+  "line": 0,
+  "take": 0,
+  "start": 1.12,
+  "end": 1.44
+ },
+ {
+  "word": "to",
+  "line": 0,
+  "take": 0,
+  "start": 1.44,
+  "end": 1.66
+ },
+ {
+  "word": "school",
+  "line": 0,
+  "take": 0,
+  "start": 1.66,
+  "end": 1.96
+ },
+ {
+  "word": "I",
+  "line": 1,
+  "take": 0,
+  "start": 2.16,
+  "end": 2.42
+ },
+ {
+  "word": "just",
+  "line": 1,
+  "take": 0,
+  "start": 2.42,
+  "end": 2.7
+ },
+ {
+  "word": "wanna",
+  "line": 1,
+  "take": 0,
+  "start": 2.7,
+  "end": 3.06
+ },
+ {
+  "word": "break",
+  "line": 1,
+  "take": 0,
+  "start": 3.06,
+  "end": 3.42
+ },
+ {
+  "word": "the",
+  "line": 1,
+  "take": 0,
+  "start": 3.42,
+  "end": 3.62
+ },
+ {
+  "word": "rules",
+  "line": 1,
+  "take": 0,
+  "start": 3.62,
+  "end": 4.0
+ },
+ {
+  "word": "I",
+  "line": 2,
+  "take": 1,
+  "start": 4.0,
+  "end": 4.38
+ },
+ {
+  "word": "don't",
+  "line": 2,
+  "take": 1,
+  "start": 4.38,
+  "end": 4.7
+ },
+ {
+  "word": "wanna",
+  "line": 2,
+  "take": 1,
+  "start": 4.7,
+  "end": 5.04
+ },
+ {
+  "word": "go",
+  "line": 2,
+  "take": 1,
+  "start": 5.04,
+  "end": 5.32
+ },
+ {
+  "word": "to",
+  "line": 2,
+  "take": 1,
+  "start": 5.32,
+  "end": 5.54
+ },
+ {
+  "word": "school",
+  "line": 2,
+  "take": 1,
+  "start": 5.54,
+  "end": 5.88
+ },
+ {
+  "word": "I",
+  "line": 3,
+  "take": 1,
+  "start": 6.04,
+  "end": 6.26
+ },
+ {
+  "word": "just",
+  "line": 3,
+  "take": 1,
+  "start": 6.26,
+  "end": 6.56
+ },
+ {
+  "word": "wanna",
+  "line": 3,
+  "take": 1,
+  "start": 6.56,
+  "end": 6.94
+ },
+ {
+  "word": "break",
+  "line": 3,
+  "take": 1,
+  "start": 6.94,
+  "end": 7.28
+ },
+ {
+  "word": "the",
+  "line": 3,
+  "take": 1,
+  "start": 7.28,
+  "end": 7.52
+ },
+ {
+  "word": "rules",
+  "line": 3,
+  "take": 1,
+  "start": 7.52,
+  "end": 7.74
+ }
+]
