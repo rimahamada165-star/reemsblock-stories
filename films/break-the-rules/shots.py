@@ -82,8 +82,8 @@ def build_shots():
 
     # ── "Boys and girls across the world" ─────────────────────────────────────────────────────────────────────
     # "Boys" · Jay and Tobi strike a pose
-    shot((2, 0), "crew", {"jay": dict(mark="k1", pose="proud", face="smirk"), "tobi": dict(mark="k3", pose="proud", face="grin")},
-         cam=dict(dolly=0.12, push=0.1), peek=0.6)
+    shot((2, 0), "crew", {"jay": dict(mark="k1", pose="proud", face="smirk"), "tobi": dict(mark="k2", pose="proud", face="grin")},
+         cam=dict(dolly=0.4, push=0.1), peek=0.6)
     # "girls" · Mira steps up, Pip beside her
     shot((2, 2), "leader", {"mira": dict(mark="k1", pose="proud", face="smirk"), "pip": dict(mark="k2", pose="arms_up", face="grin")},
          cam=dict(push=0.12), peek=0.6)
@@ -152,11 +152,10 @@ def build_shots():
 
     # ── "I just wanna break the rules" ────────────────────────────────────────────────────────────────────────
     # "I just wanna" · the commander gives up
-    shot((7, 0), "boss", {"s3": dict(mark="s3", pose="slump", face="sad"),
-                          "s2": dict(mark="s2", pose="slump", face="sad"), "s4": dict(mark="s4", pose="shock", face="shock")},
+    shot((7, 0), "boss", {"s3": dict(mark="s3", pose="stand", face="sad"), "s2": dict(mark="s2", face="sad")},
          cam=dict(push=0.14), peek=0.6)
     # "break" · Jay, close: the grin of a kid who won
-    shot((7, 3), "leader", {"jay": dict(mark="k1", pose="point", face="grin"), "mira": dict(mark="k2", pose="arms_up", face="laugh")},
+    shot((7, 3), "leader", {"jay": dict(mark="k1", pose="point", face="grin"), "mira": dict(mark="k2", face="laugh")},
          cam=dict(dolly=0.22, push=0.1, shake=(T(7, 3), 0.08)), peek=0.5)
     # "rules" · the kids jump for joy to the end
     shot((7, 5), "victory", {"jay": dict(mark="k1", pose="arms_up", anim="hop", face=F("jay", "grin")),
