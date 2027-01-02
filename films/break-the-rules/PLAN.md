@@ -24,3 +24,5 @@ embers, anime faces, no blood.
   words.json = the sung words' times (faster-whisper on the clip). 10 shots cut on sung words: standoff, squad stomp,
   SCHOOL shield on "school", Jay glare, Jay anger mark on "break", the crew, the commander's shock on "school",
   the charge, the squad panics on "break", the kids jump on "the rules". A warm fill light added in front of the squad.
+
+- 2027-01-02 · song preview draft (540×960, 30 fps, 7.80 s, 234 frames) rendered in the cloud on CPU; -14.1 LUFS, true peak -5 dBFS, no captions. Flicker high points are embers passing the lens (shot 1, 0.8 s) and the charge/panic action (shots 8–9). Measured and frame-checked, not listened to.
