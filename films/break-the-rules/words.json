@@ -3,168 +3,308 @@
   "word": "I",
   "line": 0,
   "take": 0,
-  "start": 0.1,
-  "end": 0.54
+  "start": 0.74,
+  "end": 1.34
  },
  {
   "word": "don't",
   "line": 0,
   "take": 0,
-  "start": 0.54,
-  "end": 0.84
- },
- {
-  "word": "wanna",
-  "line": 0,
-  "take": 0,
-  "start": 0.84,
-  "end": 1.12
- },
- {
-  "word": "go",
-  "line": 0,
-  "take": 0,
-  "start": 1.12,
-  "end": 1.44
- },
- {
-  "word": "to",
-  "line": 0,
-  "take": 0,
-  "start": 1.44,
+  "start": 1.34,
   "end": 1.66
  },
  {
-  "word": "school",
+  "word": "wanna",
   "line": 0,
   "take": 0,
   "start": 1.66,
-  "end": 1.96
- },
- {
-  "word": "I",
-  "line": 1,
-  "take": 0,
-  "start": 2.16,
-  "end": 2.42
- },
- {
-  "word": "just",
-  "line": 1,
-  "take": 0,
-  "start": 2.42,
-  "end": 2.7
- },
- {
-  "word": "wanna",
-  "line": 1,
-  "take": 0,
-  "start": 2.7,
-  "end": 3.06
- },
- {
-  "word": "break",
-  "line": 1,
-  "take": 0,
-  "start": 3.06,
-  "end": 3.42
- },
- {
-  "word": "the",
-  "line": 1,
-  "take": 0,
-  "start": 3.42,
-  "end": 3.62
- },
- {
-  "word": "rules",
-  "line": 1,
-  "take": 0,
-  "start": 3.62,
-  "end": 4.0
- },
- {
-  "word": "I",
-  "line": 2,
-  "take": 1,
-  "start": 4.0,
-  "end": 4.38
- },
- {
-  "word": "don't",
-  "line": 2,
-  "take": 1,
-  "start": 4.38,
-  "end": 4.7
- },
- {
-  "word": "wanna",
-  "line": 2,
-  "take": 1,
-  "start": 4.7,
-  "end": 5.04
+  "end": 1.92
  },
  {
   "word": "go",
-  "line": 2,
-  "take": 1,
-  "start": 5.04,
-  "end": 5.32
+  "line": 0,
+  "take": 0,
+  "start": 1.92,
+  "end": 2.26
  },
  {
   "word": "to",
-  "line": 2,
-  "take": 1,
-  "start": 5.32,
-  "end": 5.54
+  "line": 0,
+  "take": 0,
+  "start": 2.26,
+  "end": 2.48
  },
  {
   "word": "school",
-  "line": 2,
-  "take": 1,
-  "start": 5.54,
-  "end": 5.88
+  "line": 0,
+  "take": 0,
+  "start": 2.48,
+  "end": 2.82
  },
  {
   "word": "I",
-  "line": 3,
-  "take": 1,
-  "start": 6.04,
-  "end": 6.26
+  "line": 1,
+  "take": 0,
+  "start": 2.92,
+  "end": 3.2
  },
  {
   "word": "just",
-  "line": 3,
-  "take": 1,
-  "start": 6.26,
-  "end": 6.56
+  "line": 1,
+  "take": 0,
+  "start": 3.2,
+  "end": 3.52
  },
  {
   "word": "wanna",
-  "line": 3,
-  "take": 1,
-  "start": 6.56,
-  "end": 6.94
+  "line": 1,
+  "take": 0,
+  "start": 3.52,
+  "end": 3.88
  },
  {
   "word": "break",
-  "line": 3,
-  "take": 1,
-  "start": 6.94,
-  "end": 7.28
+  "line": 1,
+  "take": 0,
+  "start": 3.88,
+  "end": 4.24
  },
  {
   "word": "the",
-  "line": 3,
-  "take": 1,
-  "start": 7.28,
-  "end": 7.52
+  "line": 1,
+  "take": 0,
+  "start": 4.24,
+  "end": 4.46
  },
  {
   "word": "rules",
+  "line": 1,
+  "take": 0,
+  "start": 4.46,
+  "end": 4.78
+ },
+ {
+  "word": "Boys",
+  "line": 2,
+  "take": 1,
+  "start": 4.78,
+  "end": 5.26
+ },
+ {
+  "word": "and",
+  "line": 2,
+  "take": 1,
+  "start": 5.26,
+  "end": 5.52
+ },
+ {
+  "word": "girls",
+  "line": 2,
+  "take": 1,
+  "start": 5.52,
+  "end": 5.74
+ },
+ {
+  "word": "across",
+  "line": 2,
+  "take": 1,
+  "start": 5.74,
+  "end": 6.1
+ },
+ {
+  "word": "the",
+  "line": 2,
+  "take": 1,
+  "start": 6.1,
+  "end": 6.4
+ },
+ {
+  "word": "world",
+  "line": 2,
+  "take": 1,
+  "start": 6.4,
+  "end": 6.72
+ },
+ {
+  "word": "put",
   "line": 3,
   "take": 1,
-  "start": 7.52,
-  "end": 7.74
+  "start": 7.0,
+  "end": 7.2
+ },
+ {
+  "word": "it",
+  "line": 3,
+  "take": 1,
+  "start": 7.2,
+  "end": 7.46
+ },
+ {
+  "word": "on",
+  "line": 3,
+  "take": 1,
+  "start": 7.46,
+  "end": 7.68
+ },
+ {
+  "word": "our",
+  "line": 3,
+  "take": 1,
+  "start": 7.68,
+  "end": 7.92
+ },
+ {
+  "word": "Johnson",
+  "line": 3,
+  "take": 1,
+  "start": 7.92,
+  "end": 8.18
+ },
+ {
+  "word": "shoes",
+  "line": 3,
+  "take": 1,
+  "start": 8.18,
+  "end": 8.64
+ },
+ {
+  "word": "Going",
+  "line": 4,
+  "take": 2,
+  "start": 8.64,
+  "end": 9.24
+ },
+ {
+  "word": "to",
+  "line": 4,
+  "take": 2,
+  "start": 9.24,
+  "end": 9.54
+ },
+ {
+  "word": "the",
+  "line": 4,
+  "take": 2,
+  "start": 9.54,
+  "end": 9.8
+ },
+ {
+  "word": "discotheque",
+  "line": 4,
+  "take": 2,
+  "start": 9.8,
+  "end": 10.62
+ },
+ {
+  "word": "getting",
+  "line": 5,
+  "take": 2,
+  "start": 10.88,
+  "end": 11.14
+ },
+ {
+  "word": "high",
+  "line": 5,
+  "take": 2,
+  "start": 11.14,
+  "end": 11.6
+ },
+ {
+  "word": "getting",
+  "line": 5,
+  "take": 2,
+  "start": 11.86,
+  "end": 12.12
+ },
+ {
+  "word": "wrecked",
+  "line": 5,
+  "take": 2,
+  "start": 12.12,
+  "end": 12.52
+ },
+ {
+  "word": "I",
+  "line": 6,
+  "take": 3,
+  "start": 12.52,
+  "end": 12.94
+ },
+ {
+  "word": "don't",
+  "line": 6,
+  "take": 3,
+  "start": 12.94,
+  "end": 13.26
+ },
+ {
+  "word": "wanna",
+  "line": 6,
+  "take": 3,
+  "start": 13.26,
+  "end": 13.62
+ },
+ {
+  "word": "go",
+  "line": 6,
+  "take": 3,
+  "start": 13.62,
+  "end": 13.88
+ },
+ {
+  "word": "to",
+  "line": 6,
+  "take": 3,
+  "start": 13.88,
+  "end": 14.1
+ },
+ {
+  "word": "school",
+  "line": 6,
+  "take": 3,
+  "start": 14.1,
+  "end": 14.42
+ },
+ {
+  "word": "I",
+  "line": 7,
+  "take": 3,
+  "start": 14.74,
+  "end": 14.86
+ },
+ {
+  "word": "just",
+  "line": 7,
+  "take": 3,
+  "start": 14.86,
+  "end": 15.14
+ },
+ {
+  "word": "wanna",
+  "line": 7,
+  "take": 3,
+  "start": 15.14,
+  "end": 15.54
+ },
+ {
+  "word": "break",
+  "line": 7,
+  "take": 3,
+  "start": 15.54,
+  "end": 15.86
+ },
+ {
+  "word": "the",
+  "line": 7,
+  "take": 3,
+  "start": 15.86,
+  "end": 16.04
+ },
+ {
+  "word": "rules",
+  "line": 7,
+  "take": 3,
+  "start": 16.04,
+  "end": 16.46
  }
 ]
