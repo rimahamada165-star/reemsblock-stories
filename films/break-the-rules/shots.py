@@ -9,13 +9,18 @@ T, END = TL.T, TL.END
 
 SETS = ["warzone"]
 
-# iris colour of each character's anime face: faces are "anime/<iris>/<expression>"
+# iris colour of each character's anime face (kept for the anime faces, unused while KIT faces are on)
 IRIS = {"jay": "amber", "mira": "violet", "tobi": "green", "pip": "teal",
         "s1": "grey", "s2": "grey", "s3": "brown", "s4": "grey", "s5": "grey", "s6": "grey", "s7": "grey"}
 
 
+# the user chose the kit's original faces for everyone (2027-01-02): each planned expression maps to a kit face
+KIT = {"happy": "happy", "grin": "grin", "wink": "smirk", "star": "laugh", "xd": "wish", "dizzy": "shock", "cry": "sad",
+       "sweat": "scared", "vein": "angry", "glare": "set", "shock": "shock", "tongue": "laugh", "yell": "yell", "scared": "scared"}
+
+
 def F(who, expr):
-    return f"anime/{IRIS[who]}/{expr}"
+    return KIT[expr]
 
 
 SOLDIER = dict(shirt="#566040", fabric="camo", camo=True, top="jacket", bottom="trousers", pants="#566040",
